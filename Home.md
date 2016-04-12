@@ -5,6 +5,8 @@ Recommended reading for C++11/C++14/C++17:
 * Where is Vectorization in C++ http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0193r1.html
 
 
+Guidelines:
+* https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md
 
 Important Decisions:
 
