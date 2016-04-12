@@ -1,0 +1,16 @@
+Recommended reading for C++11/C++14/C++17:
+
+* C++17 and TSs https://isocpp.org/blog/2016/04/2016-03-post-jacksonville-mailing-available
+* C++17 STL: http://llvm.org/devmtg/2016-03/Presentations/Clang-LibCPlusPlus-CPlusPlusStandard.pdf
+* Where is Vectorization in C++ http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0193r1.html
+
+
+
+Important Decisions:
+
+* Use Concepts TS or "Concepts without Concepts"
+  - https://en.wikipedia.org/wiki/Concepts_(C%2B%2B)
+  - http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/n4377.pdf
+  - "Concepts without Concepts" https://akrzemi1.wordpress.com/2016/03/21/concepts-without-concepts/
+
+* Depend on Boost or not?
