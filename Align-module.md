@@ -35,6 +35,6 @@ DynamikGaps
  
 # Execution Policies
 
- + Many-vs-Many + Vectorial
- + One-vs-Many + Vectorial
- + One-vs-One + {Sequential, Parallel, Sequential + Vectorial, Parallel + Vectorial}
+ + One-vs-One: Sequential | Parallel + Vectorised | Vectorised (AntiDiagonals)?
+ + Many-vs-Many: Vectorised
+ + One-vs-Many: Vectorised
