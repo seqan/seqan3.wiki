@@ -9,23 +9,23 @@ inline void align(Container<AlignRow>Concept & vTargets, Container<AlignRow>Conc
 
 ## Possible Alignment Algorithms:
 
-GlobalAlignment + FreeEndGaps (add runtime option?) + LinearSpace (Hirschbergs variant)?
-LocalAlignment + SubOptimal | LinearSpace
-SplitAlingment + LinearSpace
-BandedChainAlignment + LinearSpace
-ExtendAlignment
+ + GlobalAlignment + FreeEndGaps (add runtime option?) + LinearSpace (Hirschbergs variant)?
+ + LocalAlignment + SubOptimal | LinearSpace
+ + SplitAlingment + LinearSpace
+ + BandedChainAlignment + LinearSpace
+ + ExtendAlignment
 
 ## Possible Traceback Options:
 
-NoTrace
-SingleTrace + GapsLeft | GapsRight
-FullTrace + GapsLeft | GapsRight
+ + NoTrace
+ + SingleTrace + GapsLeft | GapsRight
+ + FullTrace + GapsLeft | GapsRight
 
 ## Possible Gap Options:
 
-LinearGaps
-AffineGaps
-DynamikGaps
+ + LinearGaps
+ + AffineGaps
+ + DynamikGaps
 
 # Alignment Config
 
