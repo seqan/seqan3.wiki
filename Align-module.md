@@ -1,4 +1,4 @@
-proposed interface
+# Proposed align interface
 
 ```c++
 inline void align(AlignRowConcept & vTarget, AlignRowConcept & hTarget, ContainerConcept const & vSource,  ContainerConcept const & hSource, ScoringConcept const & score, AlignConfig<Traits> const & config, ExecutionPolicy const & /*policy*/);
