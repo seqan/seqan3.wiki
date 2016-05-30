@@ -8,6 +8,10 @@ Recommended reading for C++11/C++14/C++17:
 Guidelines:
 * https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md
 
+Use this testing framework instead of rolling our own:
+* https://github.com/onqtam/doctest
+* also look at other ones
+
 Important Decisions:
 
 * Use Concepts TS or "Concepts without Concepts"
