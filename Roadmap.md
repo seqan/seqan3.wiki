@@ -35,4 +35,4 @@ Idea:
   * sequence_io
   * align_io
   * annotation_io und rna_struct_io
-* external libraries (GSL, Boost(subset)?, SIMD lib?, test or doc libs?)
+* external libraries (GSL-like lib with correct license, Boost(subset)?, SIMD lib?, test or doc libs?)
