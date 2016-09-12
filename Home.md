@@ -22,3 +22,9 @@ Important Decisions:
   - "Concepts without Concepts" https://akrzemi1.wordpress.com/2016/03/21/concepts-without-concepts/
 
 * Depend on Boost or not?
+
+Boost modules that would make sense to use:
+* hana (metaprogramming and constexpr voodoo): http://boostorg.github.io/hana/
+* iostreams (iostreams, memory mapping and optional compression) but minus the regex-part and compression optional: http://www.boost.org/doc/libs/1_61_0/libs/iostreams/doc/index.html
+* ...?
+* definitely nothing that is now in the STL!
