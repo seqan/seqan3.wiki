@@ -3,7 +3,7 @@
 ### Sessions
 * [05.09.] Introduction to Modern C++ [R]
 * [19.09.] Construction, Initialisation, Destruction [H]
-* [26,09.] Memory Management: RAII, pointer types, ... [R]
+* [26.09.] Memory Management: RAII, pointer types, ... [R]
 * [10.10.] References/Move Semantics: rule-of-five, ... [H]
 * [17.10.] Variable Templates (replace Value-Metafunctions), constexpr, if-constexpr [H]
 * [24.10.] Type Traits vs Metafunctions [H]
