@@ -1,17 +1,17 @@
 ## Modern C++
 
 ### Sessions
-* Introduction to Modern C++ [R]
-* Construction, Initialisation, Destruction, Function interfaces [H]
-* References/Move Semantics: rule-of-five, ... [H]
-* Memory Management: RAII, pointer types, ... [R]
-* Variable Templates (replace Value-Metafunctions), constexpr, if-constexpr [H]
-* Type Traits vs Metafunctions [H]
-* Algorithms Library [R]
-* Functional Programming: Lambda, Variadic Templates, Folding [R]
-* Exceptions, exception-safety [R]
-* Parallelism: SIMD, atomic, threads, OMP, TBB, ... [M+R]
-* Concepts [H]
+* [05.09.] Introduction to Modern C++ [R]
+* [19.09.] Construction, Initialisation, Destruction [H]
+* [26,09.] Memory Management: RAII, pointer types, ... [R]
+* [10.10.] References/Move Semantics: rule-of-five, ... [H]
+* [17.10.] Variable Templates (replace Value-Metafunctions), constexpr, if-constexpr [H]
+* [24.10.] Type Traits vs Metafunctions [H]
+* [31.10.] Algorithms Library [R]
+* [07.11.] Functional Programming: Lambda, Variadic Templates, Folding [R]
+* [14.11.] Exceptions, exception-safety [R]
+* [21.11.] Parallelism: SIMD, atomic, threads, OMP, TBB, ... [M+R]
+* [28.11.] Concepts [H]
 
 Idea: 
 * Monday 11 o'clock session with 15-30min presentation and Q&A
