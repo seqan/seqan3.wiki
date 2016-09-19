@@ -23,6 +23,7 @@ Benefits to SDSL:
 Necessary changes to SDSL so we can use it:
 * switch to MIT License
 * support all seqan compilers + platforms (especially VS, icc...)
+* same warning/pedantic level
 
 Political questions:
 * formally announce cooperation?
