@@ -7,6 +7,7 @@ Open Questions regarding SDSL features:
 * mmapped vectors and data structures?
 * bi-directional index?
 * construction algorithms? We have fully parallelized in-place SA construction
+* how does serialization work?
 
 Future of SeqAn indexing module:
 * hard dependency on SDSL
