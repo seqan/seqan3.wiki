@@ -25,13 +25,3 @@ Other discussions:
 * [[Use Concepts or not?]]
 
 
-Use this testing framework instead of rolling our own:
-* https://github.com/onqtam/doctest
-* also look at other ones
-
-Important Decisions:
-
-* 
-
-* Depend on Boost or not?
-
