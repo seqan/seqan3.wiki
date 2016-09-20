@@ -23,4 +23,4 @@
 
 ## Session
 
-Slides, see comment.
+[slides](../cppsession_slides_initialization.pdf)
