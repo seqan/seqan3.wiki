@@ -10,8 +10,8 @@ More details on C++17:
 
 External library discussions:
 * [[Boost]] which modules will we depend on?
-* [[SDSL]]
-*
+* [[SDSL|SDSL-Analysis]]
+* ...?
 
 Cpp Sessions:
   1. [[Roadmap]]
