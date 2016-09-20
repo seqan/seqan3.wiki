@@ -1,6 +1,6 @@
 Recommended reading:
 * [CppCoreGuidelines](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md)
-* [Easy start to C++17]() [in German]
+* [Easy start to C++17](http://www.heise.de/developer/artikel/C-17-Kleinvieh-macht-auch-Mist-3324790.html) [in German]
 
 More details on C++17:
 * [C++17 and TSs](https://isocpp.org/blog/2016/04/2016-03-post-jacksonville-mailing-available)
@@ -39,9 +39,3 @@ Important Decisions:
 
 * Depend on Boost or not?
 
-Boost modules that would make sense to use:
-* hana (metaprogramming and constexpr voodoo): http://boostorg.github.io/hana/
-* iostreams (iostreams, memory mapping and optional compression) but minus the regex-part and compression optional: http://www.boost.org/doc/libs/1_61_0/libs/iostreams/doc/index.html
-* cannot use boost::serialization because it is not header-only, maybe use cereal instead?
-* ...?
-* definitely nothing that is now in the STL!
