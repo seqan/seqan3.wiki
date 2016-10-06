@@ -23,6 +23,7 @@ Other discussions:
 * [[Documentation]]
 * [[Testing]]
 * [[Use Concepts or not?]]
+* [[Coding Style]]
 
 
 Drafts for new modules:
