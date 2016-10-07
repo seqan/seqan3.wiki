@@ -23,4 +23,4 @@
 
 ## Session
 
-[slides](../cppsession_slides_initialization.pdf)
+[slides](cppsession_slides_initialization.pdf)
