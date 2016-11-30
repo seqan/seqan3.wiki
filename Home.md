@@ -11,6 +11,7 @@ More details on C++17:
 External library discussions:
 * [[Boost]] which modules will we depend on?
 * [[SDSL|SDSL-Analysis]]
+* [Cereal](https://github.com/USCiLab/cereal) for serialization?
 * ...?
 
 Cpp Sessions:
