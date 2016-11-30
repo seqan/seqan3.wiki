@@ -12,6 +12,7 @@ External library discussions:
 * [[Boost]] which modules will we depend on?
 * [[SDSL|SDSL-Analysis]]
 * [Cereal](https://github.com/USCiLab/cereal) for serialization?
+* How do we deal with different namespaces? Import to `seqan3` or import to sub-namespace like `seqan3::sup`?
 * ...?
 
 Cpp Sessions:
