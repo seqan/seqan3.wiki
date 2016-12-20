@@ -12,6 +12,7 @@ External library discussions:
 * [[Boost]] which modules will we depend on?
 * [[SDSL|SDSL-Analysis]]
 * [Cereal](https://github.com/USCiLab/cereal) for serialization?
+* [RangeV3](https://github.com/ericniebler/range-v3) we definitely want this as replacement for infixes, modifiers...
 * How do we deal with different namespaces? Import to `seqan3` or import to sub-namespace like `seqan3::sup`?
 * ...?
 
