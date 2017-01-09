@@ -10,13 +10,15 @@
 * [31.10.] Algorithms Library [R]
 * [07.11.] Functional Programming: Lambda, Variadic Templates, Folding [R]
 * [14.11.] Exceptions, exception-safety [R]
-* [21.11.] Parallelism: SIMD, atomic, threads, OMP, TBB, ... [M+R]
-* [28.11.] Concepts [H]
+* [11.01.] Ranges [H]
+* [17.01.] Parallelism: SIMD, atomic, threads, OMP, TBB, ... [M+R]
+* [24.01.] Concepts [H]
+* [31.01.] Documentation [JoK]
+* [07.02.] Test System [SM], Continues Integration/Deployment, Static Code Analysis, Test Coverage, Memory Check, Performance Test [RR]
+* [14.02.] Build System [ME]
+* [21.02.] General Library Design [HH, RR]
 
-Idea: 
-* Monday 11 o'clock session with 15-30min presentation and Q&A
-* mandatory for all SeqAn team members, optional for OpenMS
-* Presumably start on 22nd of August.
+* **[06.03. - 10.03]** Modul Sessions in small teams: Task Forces will be announced soon.
 
 ## SeqAn 3 design
 
