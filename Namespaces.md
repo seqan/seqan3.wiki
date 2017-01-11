@@ -6,4 +6,4 @@
 * `sdsl`: SDSL code...
 * `boost::$MODULE`: boost code
 * `$OTHERLIB`
-* `seqan3::sup`: supplementary namespace which is **using** `seqan3::view`, `seqan3::action`, `seqan3::literals` and all the dependencies' namespaces so that app developers get easy access.
+* `seqan3::sup`: supplementary namespace which is **using** `seqan3::view`, `seqan3::action`, `seqan3::literals` and all the dependencies' namespaces so that app developers get easy access. *Obviously not used inside the library for safety reasons!*
