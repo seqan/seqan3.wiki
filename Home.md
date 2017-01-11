@@ -1,6 +1,6 @@
 # General information
 
-[[Modern Cpp]
+[[Modern Cpp]]
 
 # Ongoing discussions
 
