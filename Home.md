@@ -23,6 +23,7 @@ Other discussions:
 ## Meta
 
 * [[Git Repository Structure]]
+* [[File Naming and include conventions]]
 * [[Initial requirements]] (dependencies, compilers, platforms)
 
 ## Code general
