@@ -35,15 +35,15 @@ Other discussions:
 
 ## Modules
 
-* [[Alphabets]] `seqan3/alph`
-* [[Containers]] `seqan3/containers`
-* [[Alignments]] `seqan3/align`
-* [[Indexes]] `seqan3/index`
+* [[Alphabets|Module:-Alphabets]] `seqan3/alph`
+* [[Containers|Module:-Containers]] `seqan3/containers`
+* [[Alignments|Module:-Alignments]] `seqan3/align`
+* [[Indexes|Module:-Indexes]] `seqan3/index`
 * Input/Output `seqan3/io`
-  * [[General]] (filesystem, compression...)
-  * [[Sequence]] (fasta, fastq...)
-  * [[Alignments]] (sam, bam, blast, ...)
-  * [[RNA-Structure]]
+  * [[IO-General|Module:-IO-General]] (filesystem, compression...)
+  * [[IO-Sequence|Module:-IO-Sequence]] (fasta, fastq...)
+  * [[IO-Alignments|Module:-IO-Alignments]] (sam, bam, blast, ...)
+  * [[IO-RNA-Structure|Module:-IO-RNA-Structure]]
 
 Drafts for new modules:
 * [[Align module]]
