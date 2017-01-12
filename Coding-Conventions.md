@@ -1,6 +1,6 @@
 ## Every function shall specify
 
-# Thread-Safety
+**Thread-Safety**
 
 1. not thread-safe or unknown
 2. re-entrant (safe if called with different parameters)
@@ -8,7 +8,7 @@
 
 Every function starts with 1., but should at least guarantee 2.
 
-# Exception-Safety
+**Exception-Safety**
 
 Safety-Guarantee
 
