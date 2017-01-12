@@ -1,6 +1,7 @@
 # General information
 
-[[Modern Cpp]]
+* [[Modern Cpp]] recommended reading and video links
+* [[CppSessions]]
 
 # Ongoing discussions
 
