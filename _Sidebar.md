@@ -1,11 +1,11 @@
 **General information**
-* [[Modern Cpp]] recommended reading and video links
+* [[Modern Cpp]]
 * [[CppSessions]]
 
 **Draft documents and design proposals**
 * [[Git Repository Structure]]
 * [[File Naming and include conventions]]
-* [[Initial requirements]] (dependencies, compilers, platforms)
+* [[Initial requirements]]
 * [[Namespaces]]
 * [[Coding Conventions]] 
 * [[Syntax]]
