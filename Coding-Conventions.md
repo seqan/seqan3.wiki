@@ -36,10 +36,10 @@ std::tie(out, out2) = foobar( ...);
 auto [out, out2] = foobar( ...);
 ```
 
-This is now possible because we have "named return value optimization" (NRVO) or guaranteed copy elision of return values with C++17.
+This is now possible because we have "named return value optimization" (NRVO) or "guaranteed copy elision" of return values with C++17.
 
 
-## Every function shall specify
+## Every function shall guarantee and be documented in regard to
 
 **Thread-Safety**
 
