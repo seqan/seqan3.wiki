@@ -1,3 +1,7 @@
+**In general  follow the CppCoreGuidelines!** 
+
+These are some concrete adaptions to SeqAn and might sometimes deviate slightly.
+
 ## Function parameters
 
 SeqAn2:
