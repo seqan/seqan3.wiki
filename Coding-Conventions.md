@@ -1,3 +1,44 @@
+## Function parameters
+
+SeqAn2:
+```c++
+void foobar(T & out1, T2 & out2, T3 & inOut, T4 const & in, TTag const & /**/)
+{
+  // ...
+}
+
+// ...
+
+T out;
+T2 out2;
+foobar(out, out2, ...);
+```
+
+SeqAn3:
+```c++
+auto  foobar(T3 & inOut, T4 const & in, TTag const & /**/)
+{
+  T out1;
+  T2 out2;
+
+  // ...
+
+  return { out1, out2 };
+}
+
+// ...
+
+T out;
+T2 out2;
+std::tie(out, out2) = foobar( ...);
+
+// ... OR via structured bindings:
+auto [out, out2] = foobar( ...);
+```
+
+This is now possible because we have "named return value optimization" (NRVO) or guaranteed copy elision of return values with C++17.
+
+
 ## Every function shall specify
 
 **Thread-Safety**
