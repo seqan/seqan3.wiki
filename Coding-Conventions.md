@@ -16,7 +16,7 @@ foobar(out, out2, ...);
 
 SeqAn3:
 ```c++
-auto  foobar(T3 & inOut, T4 const & in, TTag const & /**/)
+auto foobar(T3 & inOut, T4 const & in, TTag const & /**/)
 {
   T out1;
   T2 out2;
