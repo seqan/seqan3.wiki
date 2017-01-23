@@ -35,6 +35,7 @@ Other discussions:
 
 ## Modules
 
+* [[Argument Parser|Module:-Argument-Parser]] `seqan3/arg_parse`
 * [[Alphabets|Module:-Alphabets]] `seqan3/alph`
 * [[Containers|Module:-Containers]] `seqan3/containers`
 * [[Alignments|Module:-Alignments]] `seqan3/align`
