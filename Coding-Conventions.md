@@ -69,10 +69,10 @@ auto foobar(T3 & inOut, T4 const & in, TTag const & /**/)
 
 T out;
 T2 out2;
-std::tie(out, out2) = foobar( ...);
+std::tie(out, out2) = foobar( ...); // move assignment
 
 // ... OR via structured bindings:
-auto [out, out2] = foobar( ...);
+auto [out, out2] = foobar( ...);    // (N)RVO
 ```
 
 This is now possible because we have "named return value optimization" (NRVO) or "guaranteed copy elision" of return values with C++17.
