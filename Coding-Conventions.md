@@ -33,7 +33,7 @@ void (T in)
 ```
 ## In-out parameters shall be `&`
 
-In-Parameters shall be passed as `T &` except if they are POD, in which case you may use`T`.
+In-Parameters shall be passed as `T &`.
 
 ## Out parameters shall be return values
 
