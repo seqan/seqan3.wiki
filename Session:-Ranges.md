@@ -327,3 +327,9 @@ int main()
 }
 ```
 </p></detail>
+
+The last code generates:
+```
+[[T,F,M,F,T,X],[R,L,C,L,R],[V,Y,V,Y,X],[T,*,T,*,T,X],[R,K,H,K,R],[V,N,I,N,X]]
+[[T,*,R,H,T,X],[L,S,G,I,R],[L,A,A,Y,X],[T,*,A,A,K,X],[R,K,P,L,S],[V,S,R,*,X]]
+```
