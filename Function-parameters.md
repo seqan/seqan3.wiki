@@ -1,13 +1,6 @@
-**In general  follow the CppCoreGuidelines!** 
+## In parameters shall be `const &`
 
-These are some concrete adaptions to SeqAn and might sometimes deviate slightly.
-
-
-# Function parameters
-
-## In parameter shall be `const &`
-
-In-Parameters shall be passed as `T const &` except if they are POD, in which case you may use`T const`.
+In-Parameters (those that come with a value that may not be modified) shall be passed as `T const &` except if they are POD, in which case you may use `T const`.
 
 ### There is one exception!
 
@@ -33,7 +26,7 @@ void (T in)
 ```
 ## In-out parameters shall be `&`
 
-In-Parameters shall be passed as `T &`.
+In-Out-Parameters (those that come with a value which will be modified) shall be passed as `T &`.
 
 ## Out parameters shall be return values
 
@@ -77,6 +70,18 @@ auto [out, out2] = foobar( ...);    // (N)RVO
 
 This is now possible because we have "named return value optimization" (NRVO) or "guaranteed copy elision" of return values with C++17.
 
+## Ordering
+
+The parameter order in function definitions should be
+
+1. in-out
+2. in
+3. in (tags and pure type parameters)
+
+e.g.
+```c++
+auto foobar(T3 & inOut, T4 const & in, TTag const & /**/)
+```
 
 # Every function shall guarantee and be documented in regard to
 
@@ -88,13 +93,3 @@ This is now possible because we have "named return value optimization" (NRVO) or
 
 Every function starts with 1., but should at least guarantee 2.
 
-**Exception-Safety**
-
-Safety-Guarantee
-
-1. none or unknown
-2. basic (invariants of the component are preserved, and no resources are leaked)
-3. strong (if an exception is thrown there are no effects)
-2. no-throw (the code will never ever throw)
-
-Every function starts with 1., but should at least guarantee 2.
