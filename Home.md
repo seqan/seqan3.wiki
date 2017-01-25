@@ -29,7 +29,9 @@ Other discussions:
 
 ## Code general
 * [[Namespaces]]
-* [[Coding Conventions]] 
+* [[Coding Conventions]]
+* [[Thread Safety]]
+* [[Exceptions]]
 * [[Syntax]]
 
 
