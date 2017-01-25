@@ -83,13 +83,3 @@ e.g.
 auto foobar(T3 & inOut, T4 const & in, TTag const & /**/)
 ```
 
-# Every function shall guarantee and be documented in regard to
-
-**Thread-Safety**
-
-1. not thread-safe or unknown
-2. re-entrant (safe if called with different parameters)
-3. thread-safe (always safe)
-
-Every function starts with 1., but should at least guarantee 2.
-
