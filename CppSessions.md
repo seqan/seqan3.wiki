@@ -11,9 +11,10 @@
 * [11.01.] [[Ranges|Session:-Ranges]] [H]
 * [17.01.] Parallelism: SIMD, atomic, threads, OMP, TBB, ... [M+R]
 * [24.01.] Concepts [H]
-* [31.01.] Documentation [JoK]
+* [31.01.] Serialization [ME+CP]
 * [07.02.] Test System [SM], Continues Integration/Deployment, Static Code Analysis, Test Coverage, Memory Check, Performance Test [RR]
-* [14.02.] Build System [ME]
+* [14.01.] Documentation [JoK]
+* [21.02.] Build System [ME]
 * [21.02.] General Library Design [HH, RR]
 
 * **[06.03. - 10.03]** Modul Sessions in small teams: Task Forces will be announced soon.
