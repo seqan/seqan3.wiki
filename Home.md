@@ -29,7 +29,7 @@ Other discussions:
 
 ## Code general
 * [[Namespaces]]
-* [[Coding Conventions]]
+* [[Function parameters]]
 * [[Thread Safety]]
 * [[Exceptions]]
 * [[Syntax]]
