@@ -61,3 +61,9 @@ Should we use abbreviations or spell out, i.e. `alphabet/nucleotide/`?
   * [x] explicit conversion to char
   * [ ] implicit conversion to char
 * (my tendency checked)
+
+
+## Prototype implementation
+
+* [[alphabet.hpp|Prototypes:alphabet.hpp]]
+* [[dna.hpp|Prototypes:dna.hpp]]
