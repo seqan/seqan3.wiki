@@ -1,4 +1,4 @@
-`dna.hpp`
+## dna.hpp
 ```c++
 #pragma once
 
@@ -109,3 +109,67 @@ static_assert(dna{'A'} < dna{'C'});
 * if yes, should the base type be the enum?
 * or do we want to use a strongly typed enum **instead** of the char constructor?
 * if yes, we need to keep in mind that this always implies another scope, makes it harder to read
+
+
+## dna4_container.hpp
+
+```c++
+#pragma once
+
+#include <iostream>
+#include <string>
+#include <vector>
+
+#include "alphabet.hpp"
+#include "alphabet_container.hpp"
+#include "dna.hpp"
+
+// ------------------------------------------------------------------
+// traits
+// ------------------------------------------------------------------
+
+namespace std
+{
+
+template<>
+struct char_traits<seqan3::dna> : public seqan3::alphabet_traits<seqan3::dna>
+{
+};
+
+} // namespace std
+
+// ------------------------------------------------------------------
+// containers
+// -----------------------------------------------------------------
+
+namespace seqan3
+{
+
+using dna_string = std::basic_string<dna, alphabet_traits<dna>>;
+
+using dna_vector = std::vector<dna>;
+
+} // namespace seqan3
+
+// ------------------------------------------------------------------
+// literals
+// -----------------------------------------------------------------
+
+namespace seqan3::literal
+{
+
+inline dna_string operator "" _dna(const char * s, std::size_t n)
+{
+    dna_string r;
+    r.resize(n);
+
+    std::transform(s, s + n, r.begin(), [] (const char & c)
+    {
+        return dna{c};
+    });
+
+    return r;
+}
+
+} // namespace seqan3::literal
+```
