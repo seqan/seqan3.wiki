@@ -19,18 +19,15 @@ concept bool Alphabet = requires (T t1, T t2)
     requires std::is_pod_v<T> == true;
     requires std::is_swappable_v<T> == true;
 
-    // required types
-    typename T::inner_type;
-    typename T::val;
-
     // actual data member
     t1.value;
-    requires std::is_same_v<decltype(t1.value), typename T::inner_type> == true;
+    requires std::is_same_v<decltype(t1.value), char> == true;
 
     // required static members //TODO more details
     T::value_size;
-    T::value_to_char;
-    T::char_to_value;
+    T::rank_to_value;
+    T::value_to_rank;
+//     T::convert(char const) -> char;
 
     // conversion from/to char
     //TODO
@@ -45,6 +42,7 @@ concept bool Alphabet = requires (T t1, T t2)
 };
 
 } // namespace seqan3
+
 ```
 
 `alphabet_container.hpp`:
@@ -65,7 +63,7 @@ namespace seqan3
 // ------------------------------------------------------------------
 
 template <Alphabet TSeqanAlphabet>
-struct alphabet_traits
+struct alphabet_traits : public std::char_traits<char>
 {
     using char_type = TSeqanAlphabet;
     using int_type = uint8_t;
@@ -122,7 +120,7 @@ struct alphabet_traits
     static constexpr std::size_t length(const char_type* s)
     {
         for (std::size_t i = 0; true; ++i)
-            if (s[i] == 255) //WARNING THIS IS A HACK
+            if (s[i] == 0)
                 return i;
     }
 
@@ -133,30 +131,30 @@ struct alphabet_traits
                 return p[i];
     }
 
-    static constexpr char_type to_char_type(int_type c) noexcept
+    static constexpr char_type to_char_type(int_type i) noexcept
     {
-        return char_type{c};
+        return char_type::rank_to_value(i);
     }
 
     static constexpr int_type to_int_type(char_type c) noexcept
     {
-        return c.value;
+        return char_type::value_to_rank(c);
     }
 
-    static constexpr bool eq_int_type(int_type c1, int_type c2) noexcept
+    static constexpr bool eq_int_type(int_type i1, int_type i2) noexcept
     {
-        return c1== c2;
+        return i1 == i2;
     }
 
     static constexpr int_type eof() noexcept
     {
-        return 255; //WARNING THIS IS A HACK
+        return 0;
     }
 
-    static constexpr int_type not_eof(int_type e) noexcept
+    static constexpr int_type not_eof(int_type i) noexcept
     {
-        if (e < char_type::value_size) //WARNING THIS IS A HACK
-            return e;
+        if (i < char_type::value_size)
+            return i;
         else
             return 0;
     }
@@ -170,7 +168,15 @@ template <Alphabet TSeqanAlphabet, typename TTraits>
 std::ostream& operator<<(std::ostream & os, std::basic_string<TSeqanAlphabet, TTraits> const & str)
 {
     for (auto c : str)
-        os << TSeqanAlphabet::value_to_char[static_cast<typename TSeqanAlphabet::inner_type>(c.value)];
+        os << c;
+    return os;
+}
+
+template <Alphabet TSeqanAlphabet>
+std::ostream& operator<<(std::ostream & os, std::vector<TSeqanAlphabet> const & str)
+{
+    for (auto c : str)
+        os << c;
     return os;
 }
 
