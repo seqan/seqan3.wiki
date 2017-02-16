@@ -17,3 +17,4 @@ addOption(char const shortID,         // -o
 
 Wishlist from h-2:
 * also support enums as TValue and offer a validator that accepts the enum labels as valid strings. This will be a little tricky to implement, but one could check how e.g. Cereal get string values from enum labels.
+* the `input_file_validator` (and output_file_validator and directory...) shall check via http://en.cppreference.com/w/cpp/filesystem that the file/directory exists / is readable / writeable et cetera.
