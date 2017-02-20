@@ -33,9 +33,9 @@ Fr 10.03.
  * Sequence IO workgroup meeting
  * Participants: Hannes, Rene, Temesgen, Svenja
 
-Mo 12.03. 
+Mo 13.03. 
  * Alignment IO (SAM, BAM, Blast..) workgroup meeting
- * Participants: Temesgen, Hannes, Rene, Jörg
+ * Participants: Temesgen, Hannes, Rene, Jörg, Kerstin
 
 ## wrap-up and retreat planning
 
