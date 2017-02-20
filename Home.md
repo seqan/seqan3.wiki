@@ -29,6 +29,7 @@ Other discussions:
 
 ## Code general
 * [[Namespaces]]
+* [[Classes and Structs]]
 * [[Function parameters]]
 * [[Thread Safety]]
 * [[Exceptions]]
