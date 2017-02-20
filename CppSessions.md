@@ -27,12 +27,11 @@
 * Build System (external Apps) [H+M]
 
 ### Module sessions (3-5 people) [] -> people who do take part in this session
-* alphabet module and container module session [H+R+C+S
-* align module session(s) [H+R+M
-* index module session(s) [H+R+C+
+* alphabet module and container module session [H+R+C+S] Mo
+* align module session(s) [H+R+M+Jö] Di
+* index module session(s) [H+R+C+M] Mi
 * io sessions
-  * system io (mmap, compression..) [H+R+T+S
-  * sequence_io [H+R+S
-  * align_io [H+R+T
-  * annotation_io und rna_struct_io [H+R+Jö
-* external libraries (GSL-like lib with correct license, Boost(subset)?, SIMD lib?, test or doc libs?) [
+  * ~~system io (mmap, compression..)~~
+  * sequence_io [H+R+T+S] Do
+  * align_io [H+R+T+Jö] Fr
+  * ~~annotation_io und rna_struct_io~~
