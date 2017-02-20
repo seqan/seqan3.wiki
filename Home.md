@@ -2,6 +2,7 @@
 
 * [[Modern Cpp]] recommended reading and video links
 * [[CppSessions]]
+* [[Pre-retreat schedule]]
 
 # Ongoing discussions
 
