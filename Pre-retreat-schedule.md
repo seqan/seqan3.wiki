@@ -39,6 +39,6 @@ Mo 13.03.
 
 ## wrap-up and retreat planning
 
-Di 13.03. – Mi 14.03.
+Di 14.03. – Mi 15.03.
  * Final preparation of retreat, including detailed schedule
  * by Hannes and Rene and hopefully at least two volunteers
