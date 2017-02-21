@@ -42,5 +42,3 @@
 Drafts for new modules:
 * [[Align module]]
 
-# Developer Retreat
-
