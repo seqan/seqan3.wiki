@@ -4,6 +4,9 @@
 * [Good Concepts](http://www.stroustrup.com/good_concepts.pdf) by the inventor of C++ on why concepts are one of the best things since C++ (must read!)
 * [Current draft for Standard](http://open-std.org/JTC1/SC22/WG21/docs/papers/2016/n4630.pdf) (if you are interested in the details)
 
+Other stuff:
+  - http://cplusplus.github.io/concepts-ts/
+  - "Concepts without Concepts" https://akrzemi1.wordpress.com/2016/03/21/concepts-without-concepts/
 
 # Code example and tasks
 
