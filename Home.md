@@ -3,7 +3,7 @@
 * [[Modern Cpp]] recommended reading and video links
 * [[CppSessions]]
 * [[Pre-retreat schedule]]
-* [[Schedule|Retreat Schedule]]
+* [[Retreat Schedule]]
 
 * [[SDSL|SDSL-Analysis]]
 
