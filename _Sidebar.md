@@ -22,4 +22,5 @@
   * [[IO-RNA-Structure|Module:-IO-RNA-Structure]]
 
 **Developer Retreat**
+* [[Pre retreat schedule|Pre Retreat Schedule]]
 * [[Schedule|Retreat Schedule]]
