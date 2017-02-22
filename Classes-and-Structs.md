@@ -71,5 +71,43 @@ int main()
 }
 ```
 
+# Dynamic polymorphism (via inheritance and virtual functions)
 
-# Dynamic polymorphism
+In some cases you just don't know which function can be picked at compile-time, e.g. the exact input-file type cannot be known. In these cases we will use a general class that delegates certain calls to an "internal" class which in turn can be specialized via virtual functions and inheritance.
+
+```c++
+class AlignFileInnerBase
+{
+    virtual void writeRecord() = 0;
+    virtual void writeRecords() = 0;
+};
+
+class AlignFileInnerSam : public AlignFileInnerBase
+{
+    virtual void writeRecord();
+    virtual void writeRecords();
+};
+
+class AlignFileInnerBam : public AlignFileInnerBase
+{
+    virtual void writeRecord();
+    virtual void writeRecords();
+};
+
+class AlignFile
+{
+    AlignFileInnerBase *inner = nullptr;
+
+    void writeRecord()
+    {
+        assert(inner != nullptr); 
+        inner->writeRecord();
+    }
+
+    void writeRecords() // only one vtable lookup per batch
+    {
+        assert(inner != nullptr); 
+        inner->writeRecords();
+    }
+};
+```
