@@ -73,26 +73,32 @@ int main()
 
 # Dynamic polymorphism (via inheritance and virtual functions)
 
-In some cases you just don't know which function can be picked at compile-time, e.g. the exact input-file type cannot be known. In these cases we will use a general class that delegates certain calls to an "internal" class which in turn can be specialized via virtual functions and inheritance.
+In some cases you just don't know which function can be picked at compile-time, e.g. the exact input-file type cannot be known. In these cases we will use a general class that delegates certain calls to an "internal" abstract class which in turn can be specialized via virtual functions and inheritance.
 
 ```c++
-class AlignFileInnerBase
+class Align_file_inner_base
 {
 public:
-    virtual void writeRecord() = 0;
-    virtual void writeRecords() = 0;
+    void write_record()
+    {
+        write_record_impl();
+    }
+protected:
+    // virtual function shall be protected
+    // pure virtual (= 0) forces base class to abstract
+    virtual void write_record_impl() = 0;
 };
 
-class AlignFileInnerSam : public AlignFileInnerBase
+class Align_file_inner_sam : public Align_file_inner_base
 {
-public:
-    virtual void writeRecord() { /*...*/ }
+protected:
+    virtual void write_record_impl() { /*...*/ }
 };
 
-class AlignFileInnerBam : public AlignFileInnerBase
+class Align_file_inner_bam : public Align_file_inner_base
 {
-public:
-    virtual void writeRecord() { /*...*/ }
+protected:
+    virtual void write_record_impl() { /*...*/ }
 };
 
 class AlignFile
