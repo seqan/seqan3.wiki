@@ -14,6 +14,5 @@
 * [01.02.] [[Serialization|Session:-Serialization]] [CP]
 * [08.02.] Test System [ME], Continues Integration/Deployment, Static Code Analysis, Test Coverage, Memory Check, Performance Test [RR]
 * [15.02.] Documentation [JoK]
-* [22.02.] General Library Design [HH, RR]
 
 * **[06.03. - 10.03]** Modul Sessions in small teams: Task Forces will be announced soon.
