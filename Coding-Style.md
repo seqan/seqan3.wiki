@@ -10,4 +10,4 @@ Filenames:
 * use `.hpp` instead of `.h`
 
 Constructors/Initialization:
-* use `{}` instead of `()`
+* always and strictly use `{}` instead of `()`
