@@ -1,7 +1,7 @@
 Recommended reading:
 * [CppCoreGuidelines](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md)
 * [Easy start to C++17](http://www.heise.de/developer/artikel/C-17-Kleinvieh-macht-auch-Mist-3324790.html) [in German]
-* [Virtuality](http://www.gotw.ca/publications/mill18.htm)
+* [Virtuality](http://www.gotw.ca/publications/mill18.htm) It might be useful to know, though it is from 2001.
 
 More details on C++17:
 * [C++17 and TSs](https://isocpp.org/blog/2016/04/2016-03-post-jacksonville-mailing-available)
