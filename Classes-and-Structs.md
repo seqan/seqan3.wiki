@@ -28,8 +28,48 @@ private:
 };
 ```
 
-
-
 # Static polymorphism (via concepts)
+
+We always use static polymorphism, unless we actually require run-time decisions (more on this in the section below).
+
+Static polymorphism is implemented via C++ concepts. Instead of designing a class, you first abstract the class's public interface and make a concept of it. Algorithms and other free function than work on general types (as templates) that are constrained via more or less specialized concepts.
+
+```c++
+#include <iostream>
+#include <type_traits>
+
+template<typename T>
+concept bool Number = std::is_arithmetic<T>::value;
+
+template<typename T>
+concept bool Integral = Number<T> && std::is_integral<T>::value;
+
+Number doubleTheValue(Number const in)
+{
+    std::cerr << "general funcion!\n";
+    return in * 2;
+}
+
+Integral doubleTheValue(Integral const in)
+{
+    std::cerr << "special funcion!\n";
+    return (in << 1);
+}
+
+void print2(Number const & v)
+{
+    std::cout << doubleTheValue(v) << '\n';
+}
+
+int main()
+{
+    print2(double{0.2}); // general case
+    print2(int{2});      // specialized case
+    print2(long{2});     // specialized case
+
+    return 0;
+}
+```
+
 
 # Dynamic polymorphism
