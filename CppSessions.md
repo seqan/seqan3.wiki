@@ -9,11 +9,11 @@
 * [07.11.] [[Functional Programming: Lambda, Variadic Templates, Folding|Session:-Functional-programming-with-C++]] [R]
 * [14.11.] [[Exceptions, exception-safety|Session:-Exception-Safe-Code]] [R]
 * [11.01.] [[Ranges|Session:-Ranges]] [H]
-* [17.01.] Parallelism: SIMD, atomic, threads, OMP, TBB, ... [M+R]
-* [24.01.] [[Concepts|Session:-Concepts]] [H]
-* [31.01.] [[Serialization|Session:-Serialization]] [CP]
-* [07.02.] Test System [ME], Continues Integration/Deployment, Static Code Analysis, Test Coverage, Memory Check, Performance Test [RR]
-* [14.02.] Documentation [JoK]
-* [21.02.] General Library Design [HH, RR]
+* [18.01.] Parallelism: SIMD, atomic, threads, OMP, TBB, ... [M+R]
+* [25.01.] [[Concepts|Session:-Concepts]] [H]
+* [01.02.] [[Serialization|Session:-Serialization]] [CP]
+* [08.02.] Test System [ME], Continues Integration/Deployment, Static Code Analysis, Test Coverage, Memory Check, Performance Test [RR]
+* [15.02.] Documentation [JoK]
+* [22.02.] General Library Design [HH, RR]
 
 * **[06.03. - 10.03]** Modul Sessions in small teams: Task Forces will be announced soon.
