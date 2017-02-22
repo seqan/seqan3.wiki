@@ -78,36 +78,32 @@ In some cases you just don't know which function can be picked at compile-time, 
 ```c++
 class AlignFileInnerBase
 {
+public:
     virtual void writeRecord() = 0;
     virtual void writeRecords() = 0;
 };
 
 class AlignFileInnerSam : public AlignFileInnerBase
 {
-    virtual void writeRecord();
-    virtual void writeRecords();
+public:
+    virtual void writeRecord() { /*...*/ }
 };
 
 class AlignFileInnerBam : public AlignFileInnerBase
 {
-    virtual void writeRecord();
-    virtual void writeRecords();
+public:
+    virtual void writeRecord() { /*...*/ }
 };
 
 class AlignFile
 {
-    AlignFileInnerBase *inner = nullptr;
-
+public:
     void writeRecord()
     {
         assert(inner != nullptr); 
         inner->writeRecord();
     }
-
-    void writeRecords() // only one vtable lookup per batch
-    {
-        assert(inner != nullptr); 
-        inner->writeRecords();
-    }
+private:
+    AlignFileInnerBase *inner = nullptr;
 };
 ```
