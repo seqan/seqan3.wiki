@@ -73,9 +73,22 @@ int main()
 
 # Dynamic polymorphism (via inheritance and virtual functions)
 
-In some cases you just don't know which function can be picked at compile-time, e.g. the exact input-file type cannot be known. In these cases we will use a general class that delegates certain calls to an "internal" abstract class which in turn can be specialized via virtual functions and inheritance.
+In some cases you just don't know which function can be picked at compile-time, e.g. the exact input-file type cannot be known. **We only use this for IO-format detection in SeqAn.**
+In these cases we will use a general class that delegates certain calls to an "internal" abstract class which in turn can be specialized via virtual functions and inheritance.
 
 ```c++
+class Align_file
+{
+public:
+    void writeRecord()
+    {
+        assert(inner != nullptr); 
+        inner->writeRecord();
+    }
+private:
+    Align_file_inner_base *inner = nullptr;
+};
+
 class Align_file_inner_base
 {
 public:
@@ -99,17 +112,5 @@ class Align_file_inner_bam : public Align_file_inner_base
 {
 protected:
     virtual void write_record_impl() { /*...*/ }
-};
-
-class AlignFile
-{
-public:
-    void writeRecord()
-    {
-        assert(inner != nullptr); 
-        inner->writeRecord();
-    }
-private:
-    AlignFileInnerBase *inner = nullptr;
 };
 ```
