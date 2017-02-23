@@ -1,12 +1,13 @@
 ## c++ language and features
 
 * C++17
-* Concepts(?)
+* Concepts ts
 * *optionally* OpenMP
 
 ## compilers
 
 * GCC >= 7
+* possibly clang >= 5 (2017Q3) or clang >= 6 (2018Q1)
 
 ## operating systems
 
