@@ -23,8 +23,8 @@ SeqAn3 will not work without:
 * range-v3
   * meta (tiny metaprogramming library included with range-v3)
 * cereal
-  * rapidjson (tiny json library included with range-v3)
-  * rapidxml (tiny xml library included with range-v3)
+  * rapidjson (tiny json library included with cereal)
+  * rapidxml (tiny xml library included with cereal)
 
 ### optional dependencies
 
