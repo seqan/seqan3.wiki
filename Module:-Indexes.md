@@ -13,3 +13,31 @@
 
 * Hash-table concept
   * Q_gram_index
+
+## Virtual_suffix_trie_concept
+
+```c++
+
+template <typename T>
+concept bool Virtual_suffix_trie_concept (T t)
+{
+    t.root();
+    requires Virtual_suffix_trie_top_down_iterator_concept<decltype(t.root()>;
+
+
+};
+
+template <typename rev_fm_index_traits>
+    requires Rev_fm_index_traits_concept<rev_fm_index_traits>
+class Rev_fm_index
+{
+     using vector_type = sdsl::interleaved_vector;
+     using int_type = uint32_t;
+
+};
+
+class MyFm : public Rev_fm_index
+{
+     using int_type = uint16_t;
+};
+```
