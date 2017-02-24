@@ -3,7 +3,7 @@
 * Virtual_suffix_trie_concept
   * Suffix_array class
   * Compressed_suffix_array class
-  * Rev_Fm_index class
+  * Rev_fm_index class
 * Virtual_prefix_tree_concept
 * Virtual_prefix_trie_concept
   * Fm_index class
