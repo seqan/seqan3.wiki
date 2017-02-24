@@ -19,7 +19,7 @@ The workgroups will discuss ideas for the given module and draft requirements. T
 
 Tu 07.03.
  * Alphabets module and container module workgroup meeting
- * Participants: Hannes, Rene, Svenja, Christopher
+ * Participants: Hannes, Rene, Svenja, Christopher, Sara
 
 We 08.03.
  * Index module workgroup meeting
