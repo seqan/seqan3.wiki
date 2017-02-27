@@ -11,7 +11,7 @@
 * Virtual_suffix_trie_concept && Virtual_prefix_trie_concept:
   * Bidirectional_fm_index class
 
-* Hash-table concept
+* Hash_table_concept
   * Q_gram_index
 
 ## Virtual_suffix_trie_concept
