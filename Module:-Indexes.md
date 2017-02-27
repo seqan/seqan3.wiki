@@ -22,7 +22,7 @@ template <typename T>
 concept bool Virtual_suffix_trie_concept (T t)
 {
     t.root();
-    requires Virtual_suffix_trie_top_down_iterator_concept<decltype(t.root()>;
+    requires Virtual_suffix_trie_top_down_iterator_concept<decltype(t.root())>;
 
 
 };
@@ -41,3 +41,7 @@ class MyFm : public Rev_fm_index
      using int_type = uint16_t;
 };
 ```
+
+## open questions
+* sdsl vs seqan3 namespace
+* traits vs. inheritance
