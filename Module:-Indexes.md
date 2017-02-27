@@ -45,3 +45,5 @@ class MyFm : public Rev_fm_index
 ## open questions
 * sdsl vs seqan3 namespace
 * traits vs. inheritance
+* complete concept example above
+* which iterators do we want/need?
