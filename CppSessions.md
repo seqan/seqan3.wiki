@@ -5,7 +5,7 @@
 * [10.10.] [[References/Move Semantics: rule-of-five, ...|Session:-Move-semantics,-Reference-types,-Rule-of-5]] [H]
 * [17.10.] [[Variable Templates (replace Value-Metafunctions), constexpr, if-constexpr|Session:-Compile-time-constants-and-constexpr]] [H]
 * [24.10.] [[Type Traits vs Metafunctions|Session:-Traits-VS-Metafunction]] [H]
-* [31.10.] Algorithms Library [R]
+* [31.10.] [[Algorithms Library|Session:-Algorithms Library]] [R]
 * [07.11.] [[Functional Programming: Lambda, Variadic Templates, Folding|Session:-Functional-programming-with-C++]] [R]
 * [14.11.] [[Exceptions, exception-safety|Session:-Exception-Safe-Code]] [R]
 * [11.01.] [[Ranges|Session:-Ranges]] [H]
