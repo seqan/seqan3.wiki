@@ -283,7 +283,7 @@ int main()
 
 # Folding and other C++17 Features
 
-Many things are added to C++ or the STL with the upcoming C++17 release, which makes the helper functions apply and apply_each obsolete. Here are some links for reading. You can try to replace the initialiser_list trick with a fold expression.
+Many things are added to C++ or the STL with the upcoming C++17 release, which makes the helper functions apply and apply_each obsolete. Here are some links for reading. You can try to replace the initialiser_list trick with a fold expression (Code will follow).
 
  * http://en.cppreference.com/w/cpp/utility/apply
  * http://en.cppreference.com/w/cpp/language/fold
