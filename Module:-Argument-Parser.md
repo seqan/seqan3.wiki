@@ -1,6 +1,7 @@
 Links:
   * Boost: http://www.boost.org/doc/libs/1_58_0/doc/html/program_options.html
   * follow POSIX guidelines: http://bioportal.weizmann.ac.il/course/prog2/tutorial/essential/attributes/_posix.html
+  * a modern c++ standalone arg-parser: https://github.com/adishavit/argh
 
 
 Possible interface:
