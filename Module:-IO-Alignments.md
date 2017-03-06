@@ -166,3 +166,53 @@ inline void align_file_out::select_format(std::string const & ext)
 
 } // namespace seqan
 ```
+
+`align_file_out_format.hpp`:
+```c++
+#pragma once
+
+namespace seqan3
+{
+
+template <typename t>
+concept bool align_file_out_format_concept = requires (t v)
+{
+    t::file_extensions();
+
+    v.write_record();
+    v.write_records();
+};
+
+} // namespace seqan3
+```
+
+`align_file_out_format_sam.hpp`:
+```c++
+#pragma once
+
+#include <vector>
+#include <string>
+
+namespace seqan3
+{
+
+class align_file_out_format_sam
+{
+public:
+    static constexpr std::vector<std::string> file_extensions
+    {
+        {"sam"}
+    };
+
+    void write_record();
+    void write_records();
+};
+
+static_assert(align_file_out_format_concept<align_file_out_format_sam>,
+              "align_file_out_format_sam does not satisfy align_file_out_format_concept");
+
+/** implementations **/
+
+
+} // namespace seqan3
+```
