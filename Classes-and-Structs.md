@@ -3,26 +3,26 @@
 POD/Aggregate preferred (shall be `struct`, otherwise shall be `class` and always specify rule of 5/6 constructors (ok to `= default` or `= deleted`, but always make explicit).
 
 ```c++
-struct My_aggregate_type
+struct my_aggregate_type
 {
   int my_member{7}; // use direct member initializers if necessary
 };
 
-class My_non_aggregate_type
+class my_non_aggregate_type
 {
 // always specify public, protected, private in this order
 public: 
     // Rule-of-six is usually desired
-    My_non_aggregate_type() = default;
+    my_non_aggregate_type() = default;
     // Rule-of-five    
-    constexpr My_non_aggregate_type(My_non_aggregate_type const &) = default;
-    constexpr My_non_aggregate_type(My_non_aggregate_type &&) = default;
-    constexpr My_non_aggregate_type & operator =(My_non_aggregate_type const &) = default;
-    constexpr My_non_aggregate_type & operator =(My_non_aggregate_type &&) = default;
+    constexpr my_non_aggregate_type(my_non_aggregate_type const &) = default;
+    constexpr my_non_aggregate_type(my_non_aggregate_type &&) = default;
+    constexpr my_non_aggregate_type & operator =(my_non_aggregate_type const &) = default;
+    constexpr my_non_aggregate_type & operator =(my_non_aggregate_type &&) = default;
 
 protected:
     // make destructor protected to prevent dynamic polymorphism (unless explicitly desired)
-    constexpr ~My_non_aggregate_type() = default;
+    constexpr ~my_non_aggregate_type() = default;
 private:
     int my_member{7}; // use direct member initializers if necessary
 };
@@ -36,25 +36,31 @@ Static polymorphism is implemented via C++ concepts. Instead of designing a clas
 #include <iostream>
 #include <type_traits>
 
-template<typename T>
-concept bool Number = std::is_arithmetic<T>::value;
+template<typename number_type>
+concept bool number_concept = std::is_arithmetic<T>::value;
 
-template<typename T>
-concept bool Integral = Number<T> && std::is_integral<T>::value;
+template<typename number_type>
+concept bool integral_concept = Number<T> && std::is_integral<T>::value;
 
-Number doubleTheValue(Number const in)
+template<typename number_type>
+    requires number_concept<number_type>
+number_type double_the_value(number_type const in)
 {
     std::cerr << "general funcion!\n";
     return in * 2;
 }
 
-Integral doubleTheValue(Integral const in)
+template<typename number_type>
+    requires integral_concept<number_type>
+number_type doubleTheValue(number_type const in)
 {
     std::cerr << "special funcion!\n";
     return (in << 1);
 }
 
-void print2(Number const & v)
+template<typename number_type>
+    requires number_concept<number_type>
+void print2(number_type const & v)
 {
     std::cout << doubleTheValue(v) << '\n';
 }
