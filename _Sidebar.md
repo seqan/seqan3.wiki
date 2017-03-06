@@ -8,13 +8,14 @@
 * [[Git Repository Structure]]
 * [[File Naming and include conventions]]
 * [[Initial requirements]]
+* [[Style-Guide]]
 * [[Coding Style]]
 * [[Namespaces]]
 * [[Classes and Structs]]
 * [[Function parameters]]
 * [[Thread Safety]]
 * [[Exceptions]]
-* [[Syntax]]
+
 
 **Modules**
 * [[Argument Parser|Module:-Argument-Parser]]
