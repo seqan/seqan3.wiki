@@ -10,10 +10,15 @@ While we still will offer free-functions, which implement algorithms over contai
 Instead the public interface of a data structure is defined by a concept.
 Since concept checking allows us to write generic algorithms it is also possible to now use _real_ member functions instead.
 
-Here is a small example of how this could be defined.
+Here is a small example of how this could look like.
 ```cpp
-template <typename host_type, typename gaps_traits>
-class gaps...
+template <typename host_type, typename gaps_storage = default_gaps_storage<host_type>>
+class gaps
+{
+...
+protected: 
+    gaps_storage   _storage;
+}
 ```
 
 ## Replacing meta-functions
