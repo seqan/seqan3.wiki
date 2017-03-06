@@ -8,7 +8,7 @@ If you need to copy an in-parameter inside your function, instead do this in the
 
 This always involves a copy:
 ```c++
-void (my_type const & in)
+void foo(my_type const & in)
 {
   my_type my_copy{in};
   my_copy.foo = 7;
@@ -18,7 +18,7 @@ void (my_type const & in)
 
 This otoh might use the move-constructor of T to prevent a copy:
 ```c++
-void (my_type in)
+void foo(my_type in)
 {
   in.foo = 3;
   // ...
