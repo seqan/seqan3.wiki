@@ -30,8 +30,6 @@ private:
 
 # Static polymorphism (via concepts)
 
-We always use static polymorphism, unless we actually require run-time decisions (more on this in the section below).
-
 Static polymorphism is implemented via C++ concepts. Instead of designing a class, you first abstract the class's public interface and make a concept of it. Algorithms and other free function than work on general types (as templates) that are constrained via more or less specialized concepts.
 
 ```c++
