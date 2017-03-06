@@ -6,7 +6,7 @@ Let us use define classes with zero or more template parameters or functions wit
 ### Recommended Reading/Viewing
 
  * http://en.cppreference.com/w/cpp/language/parameter_pack
- * https://www.youtube.com/watch?v=VXi0AOQ0PF0&index=4&list=PLs3KjaCtOwSZ2tbuV1hx8Xz-rFZTan2J1
+ * https://www.youtube.com/watch?v=VXi0AOQ0PF0&list=PLs3KjaCtOwSZ2tbuV1hx8Xz-rFZTan2J1&index=4
  * http://eli.thegreenplace.net/2014/variadic-templates-in-c/
 
 So let's start with implementing a generic zip iterator, which allows us to zip multiple iterators into one and to simultaneously iterate over a set of containers in one iteration loop.
