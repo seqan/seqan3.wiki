@@ -18,7 +18,7 @@ struct dna
     constexpr dna & operator =(dna const &) = default;
     constexpr dna & operator =(dna &&) = default;
 
-    // implicitly compatibility to char
+    // implicit compatibility to char
     constexpr dna(char const c) :
         value{convert(c)}
     {}
@@ -82,8 +82,7 @@ struct dna
 };
 
 // shall fulfill Alphabet concept
-static_assert(Alphabet<dna>);
-// static_assert(dna{'A'} == dna{});
+static_assert(alphabet_concept<dna>);
 static_assert(static_cast<char>(dna{'A'}) == 'A');
 static_assert(dna{'A'} == 'A');
 static_assert(dna{'N'} == dna{'A'});
@@ -132,7 +131,7 @@ struct char_traits<seqan3::dna> : seqan3::alphabet_traits<seqan3::dna>
 
 // ------------------------------------------------------------------
 // containers
-// -----------------------------------------------------------------
+// ------------------------------------------------------------------
 
 namespace seqan3
 {
@@ -163,6 +162,6 @@ inline dna_string operator "" _dna(const char * s, std::size_t n)
     return r;
 }
 
-
 } // namespace seqan3::literal
+
 ```
