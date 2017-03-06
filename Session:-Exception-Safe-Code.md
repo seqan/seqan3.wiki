@@ -21,4 +21,4 @@ Here is his website with many useful information: http://exceptionsafecode.com
 * http://en.cppreference.com/w/cpp/language/noexcept_spec
 
 ### Slides
-... will follow soon.
+[here](https://github.com/cpockrandt/seqan3/wiki/cppsession_exception_slides.pdf)
