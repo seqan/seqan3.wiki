@@ -12,37 +12,36 @@ namespace seqan3
 // concept
 // ------------------------------------------------------------------
 
-template <typename T>
-concept bool Alphabet = requires (T t1, T t2)
+template <typename t>
+concept bool alphabet_concept = requires (t v1, t v2)
 {
-    // STL concepts
-    requires std::is_pod_v<T> == true;
-    requires std::is_swappable_v<T> == true;
+    // StL concepts
+    requires std::is_pod_v<t> == true;
+    requires std::is_swappable_v<t> == true;
 
     // actual data member
-    t1.value;
-    requires std::is_same_v<decltype(t1.value), char> == true;
+    v1.value;
+    requires std::is_same_v<decltype(v1.value), char> == true;
 
-    // required static members //TODO more details
-    T::value_size;
-    T::rank_to_value;
-    T::value_to_rank;
-//     T::convert(char const) -> char;
+    // required static members //tODO more details
+    t::value_size;
+    t::rank_to_value;
+    t::value_to_rank;
+//     t::convert(char const) -> char;
 
     // conversion from/to char
-    //TODO
+    //tODO
 
     // required comparison operators
-    { t1 == t2 } -> bool;
-    { t1 != t2 } -> bool;
-    { t1 <  t2 } -> bool;
-    { t1 >  t2 } -> bool;
-    { t1 <= t2 } -> bool;
-    { t1 >= t2 } -> bool;
+    { v1 == v2 } -> bool;
+    { v1 != v2 } -> bool;
+    { v1 <  v2 } -> bool;
+    { v1 >  v2 } -> bool;
+    { v1 <= v2 } -> bool;
+    { v1 >= v2 } -> bool;
 };
 
 } // namespace seqan3
-
 ```
 
 `alphabet_container.hpp`:
@@ -62,10 +61,10 @@ namespace seqan3
 // alphabet_traits
 // ------------------------------------------------------------------
 
-template <Alphabet TSeqanAlphabet>
+template <alphabet_concept alphabet_type>
 struct alphabet_traits : public std::char_traits<char>
 {
-    using char_type = TSeqanAlphabet;
+    using char_type = alphabet_type;
     using int_type = uint8_t;
     using off_type = std::streamoff;
     using pos_type = std::streampos;
@@ -164,21 +163,46 @@ struct alphabet_traits : public std::char_traits<char>
 // ostream operator
 // ------------------------------------------------------------------
 
-template <Alphabet TSeqanAlphabet, typename TTraits>
-std::ostream& operator<<(std::ostream & os, std::basic_string<TSeqanAlphabet, TTraits> const & str)
+template <alphabet_concept alphabet_type, typename traits_type>
+std::ostream& operator<<(std::ostream & os, std::basic_string<alphabet_type, traits_type> const & str)
 {
     for (auto c : str)
         os << c;
     return os;
 }
 
-template <Alphabet TSeqanAlphabet>
-std::ostream& operator<<(std::ostream & os, std::vector<TSeqanAlphabet> const & str)
+template <alphabet_concept alphabet_type>
+std::ostream& operator<<(std::ostream & os, std::vector<alphabet_type> const & str)
 {
     for (auto c : str)
         os << c;
     return os;
 }
 
+// ------------------------------------------------------------------
+// container conversion
+// ------------------------------------------------------------------
+
+// to char string or vector or...
+template <typename target_type, typename source_type>
+    requires std::is_same_v<typename target_type::value_type, char> && alphabet_concept<typename source_type::value_type>
+void convert(target_type & target, source_type const & source)
+{
+    target.resize(source.size());
+    std::copy(source.begin(), source.end(), target.begin());
+}
+
+// to other alphabet container
+template <typename target_type, typename source_type>
+    requires alphabet_concept<typename target_type::value_type> && alphabet_concept<typename source_type::value_type>
+void convert(target_type & target, source_type const & source)
+{
+    using source_alph = typename source_type::value_type;
+    using target_alph = typename target_type::value_type;
+    target.resize(source.size());
+    std::transform(source.begin(), source.end(), target.begin(), [] (source_alph const s)
+    {
+        return target_alph{s};
+    });
 }
 ```
