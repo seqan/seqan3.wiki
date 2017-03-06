@@ -8,11 +8,11 @@ Possible interface:
 ```c++
 addOption(char const short_id,          // -o
           std::string const & long_id,  // --output
-          value_type & savePlace,       // myOptions.outputFile (std::string)
+          value_type & save_place,      // myOptions.outputFile (std::string)
           std::function<bool(value_type const&)> && validator = [] (TValue const&) { return true; } );
 addFlag(char const short_id,           // -f
         std::string const & long_id,   // --fast
-        bool & savePlace,              // myOptions.fastMode (bool)
+        bool & save_place,             // myOptions.fastMode (bool)
         );
 ```
 
