@@ -10,24 +10,27 @@ align_file_out.hpp:
 #include <string>
 #include <variant>
 
-// ==================================================================
-// Align_file_out_traits
-// ==================================================================
-
-template <typename T>
-concept bool Align_file_out_traits_concept = requires (T t)
+namespace seqan3
 {
-    T::stream_type;
-    T::valid_formats;
 
-    T::valid_compression_formats;
+// ==================================================================
+// align_file_out_traits
+// ==================================================================
+
+template <typename t>
+concept bool align_file_out_traits_concept = requires (t v)
+{
+    t::stream_type;
+    t::valid_formats;
+
+    t::valid_compression_formats;
 };
 
-struct Align_file_out_traits_default
+struct align_file_out_traits_default
 {
 #ifdef BOOST
     using stream_type = boost::io::filtering_ostream;
-    using valid_formats = std::variant<Align_file_out_format_sam, Align_file_out_format_bam>;
+    using valid_formats = std::variant<align_file_out_format_sam, align_file_out_format_bam>;
 
     using _compressor_variant = std::variant<boost::io::gzip_compressor, boost::io::bzip2_compressor>;
     static constexpr std::vector<std::pair<std::string, _compressor_variant>> valid_compression_formats
@@ -37,42 +40,42 @@ struct Align_file_out_traits_default
     };
 #else
     using stream_type = std::ofstream;
-    using valid_formats = std::variant<Align_file_out_format_sam>;
+    using valid_formats = std::variant<align_file_out_format_sam>;
     static constexpr std::vector<std::pair<std::string, void>> valid_compression_formats{};
 #endif
 };
 
 // ==================================================================
-// Align_file_out
+// align_file_out
 // ==================================================================
 
-template <typename Align_file_out_traits = Align_file_out_traits_default>
-    requires Align_file_out_traits_concept<Align_file_out_traits>
-class Align_file_out
+template <typename align_file_out_traits = align_file_out_traits_default>
+    requires align_file_out_traits_concept<align_file_out_traits>
+class align_file_out
 {
 public:
-    using Align_file_out_traits::stream_type;               // e.g. std::ostream concept
-    using Align_file_out_traits::valid_compression_formats; // = std::vector<std::pair<std::string, T>>
-    using Align_file_out_traits::valid_formats;             // = std::variant<gzip_compressor, Align_file_out_format_bam>
+    using align_file_out_traits::stream_type;               // e.g. std::ostream concept
+    using align_file_out_traits::valid_compression_formats; // = std::vector<std::pair<std::string, t>>
+    using align_file_out_traits::valid_formats;             // = std::variant<gzip_compressor, align_file_out_format_bam>
 
     // constructor with arg
-    Align_file_out(std::string const & _file_name);
+    align_file_out(std::string const & _file_name);
 
     // copy construction and assignment are deleted
-    // implicitly because of unique_ptr, also we don't want multiple access to file
-    Align_file_out(Align_file_out const &) = delete;
-    Align_file_out & operator=(Align_file_out const &) = delete;
+    // implicitly because we don't want multiple access to file
+    align_file_out(align_file_out const &) = delete;
+    align_file_out & operator=(align_file_out const &) = delete;
 
     // move construction and assignment are defaulted
-    Align_file_out(Align_file_out &&) = default;
-    Align_file_out & operator=(Align_file_out &&) = default;
+    align_file_out(align_file_out &&) = default;
+    align_file_out & operator=(align_file_out &&) = default;
 
-    void writeRecord();
+    void write_record();
     // only tag-dispatch once for multiple writes
-    void writeRecords();
+    void write_records();
 
 protected:
-    ~Align_file_out() = default;
+    ~align_file_out() = default;
 
 private:
     /* file format */
@@ -98,7 +101,7 @@ private:
 // public API
 // ------------------------------------------------------------------
 
-Align_file_out::Align_file_out(std::string const & _file_name) :
+align_file_out::align_file_out(std::string const & _file_name) :
         file_name(_file_name)
 {
     // open stream
@@ -121,16 +124,16 @@ Align_file_out::Align_file_out(std::string const & _file_name) :
     select_format<0>(format, ext);
 }
 
-inline void Align_file_out::writeRecord()
+inline void align_file_out::write_record()
 {
     assert(!format.valueless_by_exception);
-    std::visit([] (Align_file_out_format_concept & f) { f->writeRecord(); }, format);
+    std::visit([] (align_file_out_format_concept & f) { f->write_record(); }, format);
 }
 
-inline void Align_file_out::writeRecords()
+inline void align_file_out::write_records()
 {
     assert(!format.valueless_by_exception);
-    std::visit([] (Align_file_out_format_concept & f) { f->writeRecords(); }, format);
+    std::visit([] (align_file_out_format_concept & f) { f->write_records(); }, format);
 }
 
 // ------------------------------------------------------------------
@@ -138,7 +141,7 @@ inline void Align_file_out::writeRecords()
 // ------------------------------------------------------------------
 
 inline void
-Align_file_out::select_decompression(std::string const & compress_ext)
+align_file_out::select_decompression(std::string const & compress_ext)
 {
     for (auto const & pair : valid_compression_formats)
     {
@@ -151,63 +154,15 @@ Align_file_out::select_decompression(std::string const & compress_ext)
 }
 
 template <size_t index>
-inline void Align_file_out::select_format(std::string const & ext)
+inline void align_file_out::select_format(std::string const & ext)
 {
     if (index == variant_size_v<valid_formats>)
         throw std::runtime_error("No valid format found for this extension");
     else if (variant_alternative_t<index, valid_formats>::file_extensions().contains(ext))
         format = variant_alternative_t<index, valid_formats>{};
     else
-        assign_format<index+1>(format, ext);
+        select_format<index+1>(format, ext);
 }
-```
 
-align_fil_out_format.hpp
-```c++
-#pragma once
-
-namespace seqan3
-{
-
-template <typename T>
-concept bool Align_file_out_format_concept = requires (T t)
-{
-    T::file_extensions();
-
-    t.write_record();
-    t.write_records();
-};
-
-} // namespace seqan3
-```
-
-align_file_out_format_sam.hpp
-```c++
-#pragma once
-
-#include <vector>
-#include <string>
-
-namespace seqan3
-{
-
-class Align_file_out_format_bam
-{
-public:
-    static const std::vector<std::string> file_extensions
-    {
-        {"bam"}
-    };
-
-    void write_record();
-    void write_records();
-};
-
-static_assert(Align_file_out_format_concept<Align_file_out_format_bam>,
-              "Align_file_out_format_bam does not satisfy Align_file_out_format_concept");
-
-/** implementations **/
-
-
-} // namespace seqan3
+} // namespace seqan
 ```
