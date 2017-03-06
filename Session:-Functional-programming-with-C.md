@@ -116,4 +116,57 @@ With `[std::make_index_sequence<SIZE>()](http://en.cppreference.com/w/cpp/utilit
 We than can expand all elements of the tuple via: `std::get<index>(tuple)...`. 
 Now we also want to apply a function to all expanded elements. This can be achieved in C++14 with the initializer_list trick. Here we kind of create an initialiser list of integers and create it with an comma-separated expression. C++ will evaluate all expressions and return the last one. This means in our example, that c++ first calls ++ on the iterator at the corresponding expanded index of the tuple and then returns 0, to fill the initialiser list. Thus we can apply a function to all elements in the tuple with expansion semantics.
 
-# 
+# Lambda functions:
+
+### Recommended Reading/Viewing
+
+ * http://en.cppreference.com/w/cpp/language/lambda
+ * http://www.cprogramming.com/c++11/c++11-lambda-closures.html
+
+Now we are going to implement multiple operators on the zip iterator. Since we want to reuse the initialiser trick, we will write a utility function called `apply_to`, which takes an arbitrary function and applies the elements in the tuple to it. We then can rewrite `++operator` to also submit a lambda function which implements the ++operation on the 
+
+<details><summary>Template code (click to expand)</summary><p>
+```c++
+...
+
+namespace impl
+{
+template <typename tuple_type, typename func_type, 
+          size_t ...index>
+inline void
+apply_each(tuple_type && tuple, 
+           func_type && func, 
+           std::index_sequence<index...> const &/*idx*/)
+{
+    (void) std::initializer_list<int>{(func(std::get<index>(tuple)), 0)...};
+}
+}
+
+template <typename ...iter_types>
+inline Zip_iterator<iter_types...>& 
+operator++(Zip_iterator<iter_types...> & me /*pre-increment*/)
+{
+    impl::apply_each(me._data, [](auto & it){ ++it; }, std::make_index_sequence<sizeof...(iter_types)>());
+    return me;
+}
+
+template <typename ...iter_types>
+inline Zip_iterator<iter_types...>& 
+operator--(Zip_iterator<iter_types...> & me /*pre-decrement*/)
+{
+    impl::apply_each(me._data, [](auto & it){ --it; }, std::make_index_sequence<sizeof...(iter_types)>());
+    return me;
+}
+...
+int main()
+{
+    vector<int> v{0,1,2,3,4,5};
+    string	s{'a','b','c','d','e','f'};
+  
+    auto zipper = zip(v.begin(), s.end());
+    ++zipper;
+    --zipper;
+    return 0;
+}
+```
+</p></detail>
