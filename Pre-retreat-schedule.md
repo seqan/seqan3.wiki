@@ -35,7 +35,7 @@ Fr 10.03.
 
 Mo 13.03. 
  * Alignment module workgroup meeting
- * Participants: Rene, Hannes, Marcel, Jörg, David
+ * Participants: Rene, Hannes, Marcel, Jörg, David, Marie
 
 ## wrap-up and retreat planning
 
