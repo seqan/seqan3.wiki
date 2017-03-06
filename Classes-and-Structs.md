@@ -40,7 +40,7 @@ template<typename number_type>
 concept bool number_concept = std::is_arithmetic<T>::value;
 
 template<typename number_type>
-concept bool integral_concept = Number<T> && std::is_integral<T>::value;
+concept bool integral_concept = number_concept<T> && std::is_integral<T>::value;
 
 template<typename number_type>
     requires number_concept<number_type>
@@ -52,7 +52,7 @@ number_type double_the_value(number_type const in)
 
 template<typename number_type>
     requires integral_concept<number_type>
-number_type doubleTheValue(number_type const in)
+number_type double_the_value(number_type const in)
 {
     std::cerr << "special funcion!\n";
     return (in << 1);
@@ -62,7 +62,7 @@ template<typename number_type>
     requires number_concept<number_type>
 void print2(number_type const & v)
 {
-    std::cout << doubleTheValue(v) << '\n';
+    std::cout << double_the_value(v) << '\n';
 }
 
 int main()
