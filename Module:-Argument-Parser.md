@@ -6,14 +6,22 @@ Links:
 
 Possible interface:
 ```c++
-addOption(char const short_id,          // -o
-          std::string const & long_id,  // --output
-          value_type & save_place,      // myOptions.outputFile (std::string)
-          std::function<bool(value_type const&)> && validator = [] (TValue const&) { return true; } );
+// positional, in order and required parameter
+addArg(value_type & save_place,      // myOptions.outputFile (std::string)
+       std::function<bool(value_type const&)> && validator = [] (value_type const&) { return true; } );
+
+// optional, non-valued parameter (existance is true/false)
 addFlag(char const short_id,           // -f
         std::string const & long_id,   // --fast
         bool & save_place,             // myOptions.fastMode (bool)
         );
+
+// optional, valued parameter
+addParameter(char const short_id,          // -o
+             std::string const & long_id,  // --output
+             value_type & save_place,      // myOptions.outputFile (std::string)
+             std::function<bool(value_type const&)> && validator = [] (value_type const&) { return true; } );
+
 ```
 
 `savePlace` would be an existing variable that also defines the type of the argument. `savePlace` can be set to a default value upon definition/creation / outside of the addArgument function.
