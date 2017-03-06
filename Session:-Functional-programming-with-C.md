@@ -21,12 +21,12 @@ So let's start with implementing a generic zip iterator, which allows us to zip 
 using namespace std;
 
 template <typename first_type, typename ...remaining_type>
-class Zip_iterator
+class zip_iterator
 {	
 public:
-  Zip_iterator() = delete;
+  zip_iterator() = delete;
 
-  Zip_iterator(first_type && first, remaining_type &&... remaining) : _data(std::make_tuple(first, remaining...))
+  zip_iterator(first_type && first, remaining_type &&... remaining) : _data(std::make_tuple(first, remaining...))
   {}
 
   std::tuple< first_type, remaining_types...>  _data;
@@ -37,14 +37,14 @@ int main()
     vector<int> v{0,1,2,3,4,5};
     string	s{'a','b','c','d','e','f'};
   
-    Zip_iterator<vector<int>::iterator, string::iterator> zipper{v.begin(), s.end()};
+    zip_iterator<vector<int>::iterator, string::iterator> zipper{v.begin(), s.end()};
 
     return 0;
 }
 ```
 </p></detail>
 
-In this code example we defined a class **Zip_iterator**, which can take 1 ore more iterator types.
+In this code example we defined a class **zip_iterator**, which can take 1 ore more iterator types.
 The _..._ notation denotes the parameter pack. 
 The STL already gives us a data structure, which can hold 0 or more elements of different types, the [tuple](http://en.cppreference.com/w/cpp/utility/tuple) class.
 However, the creation of the zipper is quite tedious, as we have to specify all template arguments, this zipper should be apply for. So we implement a utility function, called _zip_ similar to make_tuple, to not worry about the types that are stored in the zipper.
@@ -57,7 +57,7 @@ template <typename first_type, typename ...remaining_types>
 inline auto 
 zip(first_type && first, remaining_types && ...remaining)
 {
-    return Zip_iterator<first_type, remaining_types...>{first, std::forward<remaining_types>(remaining)...};
+    return zip_iterator<first_type, remaining_types...>{first, std::forward<remaining_types>(remaining)...};
 }
 
 int main()
@@ -91,8 +91,8 @@ increment(tuple_type & data,
 }
 
 template <typename ...iter_types>
-inline Zip_iterator<iter_types...>& 
-operator++(Zip_iterator<iter_types...> & me /*pre-increment*/)
+inline zip_iterator<iter_types...>& 
+operator++(zip_iterator<iter_types...> & me /*pre-increment*/)
 {
     impl::increment(me._data, std::make_index_sequence<sizeof...(iter_types)>());
     return me;
@@ -160,16 +160,16 @@ apply_each(tuple<tuple_types...> && tuple,
 }
 
 template <typename ...iter_types>
-inline Zip_iterator<iter_types...>& 
-operator++(Zip_iterator<iter_types...> & me /*pre-increment*/)
+inline zip_iterator<iter_types...>& 
+operator++(zip_iterator<iter_types...> & me /*pre-increment*/)
 {
     apply_each(me._data, [](auto & it){ ++it; });
     return me;
 }
 
 template <typename ...iter_types>
-inline Zip_iterator<iter_types...>& 
-operator--(Zip_iterator<iter_types...> & me /*pre-decrement*/)
+inline zip_iterator<iter_types...>& 
+operator--(zip_iterator<iter_types...> & me /*pre-decrement*/)
 {
     apply_each(me._data, [](auto & it){ --it; });
     return me;
@@ -196,16 +196,16 @@ Implementing the comparison operators is fairly easy:
 
 template <typename ...iter_types>
 inline bool
-operator==(Zip_iterator<iter_types...> const & lhs,
-           Zip_iterator<iter_types...> const & rhs)
+operator==(zip_iterator<iter_types...> const & lhs,
+           zip_iterator<iter_types...> const & rhs)
 {
     return std::get<0>(lhs._data) == std::get<0>(rhs._data);
 }
 
 template <typename ...iter_types>
 inline bool
-operator!=(Zip_iterator<iter_types...> const & lhs,
-           Zip_iterator<iter_types...> const & rhs)
+operator!=(zip_iterator<iter_types...> const & lhs,
+           zip_iterator<iter_types...> const & rhs)
 {
     return !(lhs == rhs);
 }
@@ -257,7 +257,7 @@ apply(std::tuple<types...> & tuple,
 
 template <typename ...iter_types>
 inline auto
-operator*(Zip_iterator<iter_types...> & me)
+operator*(zip_iterator<iter_types...> & me)
 {
     return impl::apply(me._data, [](auto && ... iters){
         return std::forward_as_tuple(*iters...);
