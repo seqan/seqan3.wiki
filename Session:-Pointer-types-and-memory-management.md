@@ -20,4 +20,4 @@ Here you find some further reading about the related data structures and functio
 
 ## Session
 
-* Slides will follow ...
+[Slides](https://github.com/cpockrandt/seqan3/wiki/raii_slides.pdf)
