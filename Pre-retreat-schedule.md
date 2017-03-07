@@ -22,12 +22,12 @@ Tu 07.03.
  * Participants: Hannes, Rene, Svenja, Christopher, Sara
 
 We 08.03.
- * Index module workgroup meeting
- * Participants: Chris, Hannes, Rene
-
-Th 09.03.
  * Sequence IO workgroup meeting
  * Participants: Hannes, Rene, Temesgen, Svenja
+
+Th 09.03.
+ * Index module workgroup meeting
+ * Participants: Chris, Hannes, Rene 
 
 Fr 10.03.
  * Alignment IO (SAM, BAM, Blast..) workgroup meeting
