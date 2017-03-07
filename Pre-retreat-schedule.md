@@ -15,7 +15,7 @@ Mo 06.03. 14:00
 
 ## module workgroups
 
-The workgroups will discuss ideas for the given module and draft requirements. They will come up with a concrete plan of what we want to achieve in this area during the retreat. The time is roughly 4 hours + lunch break, likely between 10:00 and 15:00 or 11:00 and 16:00. **If your name does not appear for any session, please feel free to add it to one** as long as the total number of people is <= 5 so that we are still productive :smile: 
+The workgroups will discuss ideas for the given module and draft requirements. They will come up with a concrete plan of what we want to achieve in this area during the retreat. The time is roughly 4 hours + lunch break, likely between 11:00 and 16:00. **If your name does not appear for any session, please feel free to add it to one** as long as the total number of people is <= 5 so that we are still productive :smile: 
 
 Tu 07.03.
  * Alphabets module and container module workgroup meeting
