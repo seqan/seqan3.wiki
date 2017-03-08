@@ -4,8 +4,8 @@
 alph/alphabet.hpp               // Alphabet concept
 alph/alphabet_container.hpp     // generic alphabet traits for basic_string adaption and string->ostream adapters
 
-alph/nucl/dna4.hpp                    // dna alphabet definition; alias from dna4 to dna
-alph/nucl/dna4_container.hpp          // dna traits specialization; aliases for string and vector; literal
+alph/nucl/dna4.hpp                   // dna alphabet definition; alias from dna4 to dna
+alph/nucl/dna4_container.hpp         // dna traits specialization; aliases for vector; literal
 
 alph/nucl/dna5.hpp                   // plus N
 alph/nucl/dna5_container.hpp
@@ -13,57 +13,48 @@ alph/nucl/dna5_container.hpp
 alph/nucl/dna16.hpp                  // full IUPAC code
 alph/nucl/dna16_container.hpp
 
+alph/nucl/rna4.hpp                   // rna4 alphabet definition; alias from rna4 to rna; inherits dna4
+alph/nucl/rna4_container.hpp         // n; aliases for vector; literal
+
+alph/nucl/rna5.hpp                   // ...
+alph/nucl/rna5_container.hpp
+
+alph/nucl/rna16.hpp                  // ...
+alph/nucl/rna16_container.hpp
+
 alph/nucl/conversion.hpp             // code for converting between differenct nucl alphabets and containers
 alph/nucl/conversion_container.hpp   // code for converting containers; view implementation
 
 
-alph/aminoacid/aa27.hpp                    // amino acid (27 letter code)
+alph/aminoacid/aa27.hpp                   // amino acid (27 letter code)
 alph/aminoacid/aa27_container.hpp
 
-alph/aminoacid/murphy10.hpp                // murphy reduction (10 letter code)
-alph/aminoacid/murphy10_container.hpp
+alph/aminoacid/aa10murphy.hpp             // murphy reduction (10 letter code)
+alph/aminoacid/aa10murphy_container.hpp
 
-alph/aminoacid/conversion.hpp             // code for converting between differenct amino acid alphabets and containers
+alph/aminoacid/conversion.hpp             // code for converting between different amino acid alphabets and containers
 alph/aminoacid/conversion_container.hpp   // code for converting containers; view implementations
+
+alph/quality/phred.hpp              // phred quality scores      
 
 alph/translation.hpp            // code for translating nucl -> amino acid
 
 ```
 
-## General Questions
+## General notes
 
-* should the default be `dna4` or `dna16`? 
-* should we have extra alphabets for RNA?
-* if we don't, should we rename `dna` to `nucl`?
-*
-
-## Layout questions
-
-Should we create subfolders, e.g.
-```
-alph/...
-alph/nucl/...
-alph/aminoacid/...
-```
-Should we use abbreviations or spell out, i.e. `alphabet/nucleotide/`?
+* the rna* alphabets inherit corresponding dna* alphabets and just overwrite `value_to_char` static member
+* there will be an alias from `dna4` to `dna` and `rna4` to `rna` (TODO should this really be default *16 alphabets?)
+* quality is an independent alphabet (likely won't be implemented during the retreat)
+* there will be a `compound_alphabet` concept, where a character can consist of multiple characters, e.g. `dna5` and `phred`; by default this will use two bytes, but bit-compressing containers may/shall compress this to less than a byte
+* we support general containers like `std::vector`. `std::string` will work, but only in a limited fashion (and isn't recommended)
 
 
-## Code questions
+## Open Questions
 
-* do we want to support only general containers (e.g. `std::vector`) or also `std::basic_string`?
-* the latter seems intuitive, but we won't be able to do it 100%, because of null terminator requirements...
-* for our alphabets, do want to allow 
-  * [ ] no conversion from char
-  * [ ] explicit conversion from char
-  * [x] implicit conversion from char
-* likewise:
-  * [ ] no conversion to char
-  * [x] explicit conversion to char
-  * [ ] implicit conversion to char
-* (my tendency checked)
+* should the default `dna` be `dna4` or `dna16`? 
 
 
 ## Prototype implementation
 
-* [[alphabet.hpp|Prototypes:alphabet.hpp]]
-* [[dna.hpp|Prototypes:dna.hpp]]
+* https://gist.github.com/h-2/e809f560fd9433d7cc02d2b220788f81
