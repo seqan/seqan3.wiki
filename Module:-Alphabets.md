@@ -67,6 +67,7 @@ In any case we would want the type to be POD and be somewhat usable in both gene
 pro:
 * no conversion when working with rank which is what you do in indexing and alignment and all serious work-loads
 * default initialized alphabet character has valid alphabet value, because 0 is a valid alphabet value
+
 con:
 * no initialization from char, because no user defined constructors (user defined assignment works, but would be confusing to have one and not the other)
 * implicit conversion to char possible, but implicit conversion to numeric value makes more sense; explicit conversion to char ok, this implies table lookup
