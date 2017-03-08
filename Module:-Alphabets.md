@@ -55,6 +55,39 @@ alph/translation.hpp            // code for translating nucl -> amino acid
 * should the default `dna` be `dna4` or `dna16`? 
 
 
+## Discussion and design decisions
+
+There are two general designs one can pick, either save the numeric ranks of each alphabet letter internally, i.e. `0`, `1`, `2`, `3` for `dna` (or a an enum with these values) = the "rank approach". 
+**OR** save the actual char values internally, i.e. `64`, `66` .... the "char like" approach.
+
+In any case we would want the type to be POD and be somewhat usable in both general containers (e.g. `std::vector`) and in `std::basic_string`.
+
+### rank approach
+
+pro:
+* no conversion when working with rank which is what you do in indexing and alignment and all serious work-loads
+* default initialized alphabet character has valid alphabet value, because 0 is a valid alphabet value
+con:
+* no initialization from char, because no user defined constructors (user defined assignment works, but would be confusing to have one and not the other)
+* implicit conversion to char possible, but implicit conversion to numeric value makes more sense; explicit conversion to char ok, this implies table lookup
+* can be used in basic_strings, but some things are broken, e.g. the basic_string's char_traits' strlen function and possibly some other things [because they expect a 0 terminator which is a member of our alphabet]
+
+### char-like approach
+
+pro:
+* reading as char is free, because the internal char needs no conversion 
+* can be assigned and constructed from char, although this implies a narrowing conversion to the actual alphabet
+* easier conversion between alphabets, needs only n tables for n alphabets, not n²
+* can be used in basic_strings and with no problem; better compatibility with c-strings
+
+con:
+* getting the rank (or ord-value) implies a table lookup which may be expensive in the long run, especially since this is used very often
+* default initialized character has value 0 which is outside the alphabet
+
+### result
+
+we decided on the rank approach for performance reasons.
+
 ## Prototype implementation
 
 * https://gist.github.com/h-2/e809f560fd9433d7cc02d2b220788f81
