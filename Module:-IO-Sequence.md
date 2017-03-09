@@ -29,3 +29,26 @@ Output accordingly.
 
 # Design decisions
 
+## individual parameters VS record type
+
+* we discussed using a record type that contains sequence, id and qualities, or defining a concept for this, but it proved more difficult architecturally and added unnecessary complexity
+* for reading a single record it would have worked okay, and one could have used structured bindings and `std::tie` to still offer reading to individual sequence, id ... - variables
+* however for reading batches of records this would have been impossible.
+* Since reading the entire file into individual sequence, id- and quality sets is one of the most used use-cases we opted for individual parameters
+
+## return values VS out-parameters in `read()`
+
+* one could have used return values when reading instead of out-parameters
+* the advantage is a cleaner design
+* as above, this would have worked well for a single read operation, where one can use structured bindings and `std::tie` to work with existing data structures and containers in the calling function
+* however it result in unnecessary copies when reading batches (for vector-of-vector, one could move the function return value into the outer vector, but if concat types are involved or the type of container-of-container differs if would always imply a needless copy)
+* additionally all container-types, including the sequence alphabet would have had to been hard coded in the traits objects requiring more configuration from the user than necessary (e.g. just for reading aminoacid they would have had to specify a different trait)
+* we decided on plain old out-parameters.
+
+# filters
+
+TODO
+
+# Prototype implementation
+
+https://gist.github.com/h-2/bf8d707c8f86acbe456ee043a5a301d3
