@@ -1,14 +1,14 @@
-* virtual_suffix_tree_concept
+* suffix_tree_concept
   * enhanced_suffix_array class
-* virtual_suffix_trie_concept
+* suffix_tree_concept && trie_concept
   * suffix_array class
   * compressed_suffix_array class
   * rev_fm_index class
-* virtual_prefix_tree_concept
-* virtual_prefix_trie_concept
+* prefix_tree_concept
+* prefix_tree_concept && trie_concept
   * fm_index class
 
-* virtual_suffix_trie_concept && virtual_prefix_trie_concept:
+* suffix_tree_concept && prefix_tree_concept && trie_concept:
   * bidirectional_fm_index class
 
 * hash_table_concept
