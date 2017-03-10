@@ -42,7 +42,7 @@ Output accordingly.
 * the advantage is a cleaner design
 * as above, this would have worked well for a single read operation, where one can use structured bindings and `std::tie` to work with existing data structures and containers in the calling function
 * however it result in unnecessary copies when reading batches (for vector-of-vector, one could move the function return value into the outer vector, but if concat types are involved or the type of container-of-container differs if would always imply a needless copy)
-* additionally all container-types, including the sequence alphabet would have had to been hard coded in the traits objects requiring more configuration from the user than necessary (e.g. just for reading aminoacid they would have had to specify a different trait)
+* additionally all container-types, including the sequence alphabet would have had been hard coded in the traits objects requiring more configuration from the user than necessary (e.g. just for reading aminoacid they would have had to specify a different trait)
 * we decided on plain old out-parameters.
 
 # filters
