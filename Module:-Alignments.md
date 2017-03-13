@@ -118,13 +118,11 @@ Utility functions:
 
 ```cpp
 template <typename t>
-concept bool dp_settings_concept = requires
+concept bool dp_traits_concept = requires
 {
     typename t::algorithm_type;
-    typename t::gaps_type;
+    typename t::gap_type;
     typename t::trace_type;
-    typename t::band_type;
-
     typename t::output_format; 
 }
 ```
@@ -136,72 +134,59 @@ struct dp_traits
     struct global_linear
     {
         // The algorithm to choose.
-        using algorithm_type    = global_alignment_<>;
+        using algorithm_type    = detail::global_alignment<>;
         // The Gaps to choose
-        using gap_type          = linear_gaps;
-        // The Band to choose.
-        using band_type         = band_off;
+        using gap_type          = detail::linear_gaps;
         // The traceback.
-        using traceback_type    = traceback_on<traceback_config_<single_trace, gaps_left>>;
+        using traceback_type    = detail::traceback_on<detail::traceback_config<detail::single_trace, detail::gaps_left>>;
         // The output to choose.
-        using format_type           = array_gaps;
+        using format_type       = aligned_sequence_view_constant_access;
     };
 
     // Global alignment with affine gap costs.
     struct global_affine : public global_linear
     {
-        using gap_type          = affine_gaps;
+        using gap_type          = detail::affine_gaps;
     };
 
     // Global alignment with affine gap costs.
     struct semi_global_linear : public global_linear
     {
-        using algorithm_type = global_alignment_<free_end_gaps_<true, false, true, false>>;
+        using algorithm_type = detail::global_alignment<detail::free_end_gaps<true, false, true, false>>;
     };
 
     // Global alignment with affine gap costs.
     struct semi_global_affine : public global_affine
     {
-        using algorithm_type = global_alignment_<free_end_gaps_<true, false, true, false>>;
-    };
-
-    // Banded global alignment with linear gap costs.
-    struct banded_global_linear : public global_linear
-    {
-        using band_type         = band_on;
-    };
-
-    // Banded global alignment with affine gap costs.
-    struct BandedGlobalAffine : public BandedGlobalLinear
-    {
-        using gap_type          = affine_gaps;
+        using algorithm_type = detail::global_alignment<detail::free_end_gaps<true, false, true, false>>;
     };
 
     // Local alignment with linear gap costs.
     struct local_linear : public global_linear
     {
-        using algorithm_type  = seqan::LocalAlignment_<>;
+        using algorithm_type  = detail::local_alignment<>;
     };
 
     // Local alignment with affine gap costs.
     struct local_affine : public local_linear
     {
-        using gap_type   = affine_gaps;
+        using gap_type   = detail::affine_gaps;
     };
 };
 ```
 
 ```cpp
-template <typename exec_policy_t, typename seq1_t, typename seq2_t, typename dp_settings_t>
+template <typename exec_policy_t, typename seq1_t, typename seq2_t, typename dp_traits>
    requires is_execution_policy<exec_policy_t>::value &&
             container_concept<seq1_t> &&
             container_concept<seq2_t> &&
-            dp_settings_concept<dp_settings_t>
+            dp_traits_concept<dp_traits>
 inline auto 
 align(exec_policy_t const & exec_policy,
       seq1_t const & seq1,
       seq2_t const & seq2,
-      dp_settings_t const & settings)
+      align_config<> const & config,
+      dp_traits const & traits)
 {
    // delegate to corresponding functions.
    // depending on configuration we can return several different things, like the alignment and score or just the score or the trace matrix or what ever we want.
