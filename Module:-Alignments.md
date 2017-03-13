@@ -1,25 +1,25 @@
 # Module Structure
 
 ```
-alignment/detail/...                 // The core implementation of the alignment code, which is not prevent.
+alignment/detail/...                 // The core implementation of the alignment code.
 
 alignment/representation.hpp         // Required only if output format is not score only.
 alignment/representation/...         // Data structures and utility functions to represent and work with alignments.
 
 alignment/pairwise.hpp
-alignment/pairwise/...             // Defining the public API for calling the standard alignment algorithms.
+alignment/pairwise/...             // Defining the public API for calling the standard pairwise alignment algorithms.
 
 alignment/msa.hpp
 alignment/msa/...                  // Defining the public API for calling the msa algorithms.
 
-alignment/seed_extend.hpp
+alignment/seed_extend.hpp          // special alignment implementation for seed extension.
 alignment/seed_extend/...          
 
-alignment/split.hpp
+alignment/split.hpp                // special alignment implementation for split breakpoint calculation.
 alignment/split/...
 
 alignment/banded_chain.hpp
-alignment/banded_chain/...
+alignment/banded_chain/...         // special alignment implementation for banded_chain alignment.
 ```
 
 # Alignment Representation
