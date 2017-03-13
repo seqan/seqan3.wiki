@@ -24,7 +24,7 @@ alignment/banded_chain/...
 
 # Alignment Representation
 
-In SeqAn 2.x we have several possibilities to represent an alignment. The most unpractical on is the `Align` object, which assembles an alignment of 
+In SeqAn 2.x we have several possibilities to represent an alignment. The most unpractical on is the `Align` object, which represents multiple alignment rows of the same types.
 
 ## Gap Sequence
 
