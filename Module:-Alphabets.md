@@ -1,8 +1,8 @@
 ## Possible Layout
 
 ```
-alph/alphabet.hpp               // Alphabet concept
-alph/alphabet_container.hpp     // generic alphabet traits for basic_string adaption and string->ostream adapters
+alph/alphabet.hpp               // Alphabet concept, generic ostream, serialization
+alph/alphabet_container.hpp     // generic alphabet traits for basic_string adaption and string->ostream adapters; container-serialization
 
 alph/nucl/dna4.hpp                   // dna alphabet definition; alias from dna4 to dna
 alph/nucl/dna4_container.hpp         // dna traits specialization; aliases for vector; literal
@@ -10,8 +10,8 @@ alph/nucl/dna4_container.hpp         // dna traits specialization; aliases for v
 alph/nucl/dna5.hpp                   // plus N
 alph/nucl/dna5_container.hpp
 
-alph/nucl/dna16.hpp                  // full IUPAC code
-alph/nucl/dna16_container.hpp
+alph/nucl/nucl16.hpp                  // full IUPAC code, U and T as distinct characters
+alph/nucl/nucl16_container.hpp
 
 alph/nucl/rna4.hpp                   // rna4 alphabet definition; alias from rna4 to rna; inherits dna4
 alph/nucl/rna4_container.hpp         // n; aliases for vector; literal
@@ -19,13 +19,10 @@ alph/nucl/rna4_container.hpp         // n; aliases for vector; literal
 alph/nucl/rna5.hpp                   // ...
 alph/nucl/rna5_container.hpp
 
-alph/nucl/rna16.hpp                  // ...
-alph/nucl/rna16_container.hpp
-
 alph/nucl/conversion.hpp             // code for converting between differenct nucl alphabets and containers
 alph/nucl/conversion_container.hpp   // code for converting containers; view implementation
 
-
+alph/aminoacid.hpp
 alph/aminoacid/aa27.hpp                   // amino acid (27 letter code)
 alph/aminoacid/aa27_container.hpp
 
@@ -35,7 +32,12 @@ alph/aminoacid/aa10murphy_container.hpp
 alph/aminoacid/conversion.hpp             // code for converting between different amino acid alphabets and containers
 alph/aminoacid/conversion_container.hpp   // code for converting containers; view implementations
 
-alph/quality/phred.hpp              // phred quality scores      
+alph/quality.hpp
+alph/quality/phred.hpp              // phred quality scores
+
+alph/gaps.hpp
+alph/gaps/gapped_alphabet.hpp       // an alphabet that wraps another alphabet and adds a gap character
+alph/gaps/gaps.hpp                  // a stand-alone 0-or-1 alphabet that can be included in a compound alphabet
 
 alph/translation.hpp            // code for translating nucl -> amino acid
 
@@ -44,7 +46,7 @@ alph/translation.hpp            // code for translating nucl -> amino acid
 ## General notes
 
 * the rna* alphabets inherit corresponding dna* alphabets and just overwrite `value_to_char` static member
-* there will be an alias from `dna4` to `dna` and `rna4` to `rna` (TODO should this really be default *16 alphabets?)
+* there will be an alias from `dna4` to `dna` and `rna4` to `rna`
 * quality is an independent alphabet (likely won't be implemented during the retreat)
 * there will be a `compound_alphabet` concept, where a character can consist of multiple characters, e.g. `dna5` and `phred`; by default this will use two bytes, but bit-compressing containers may/shall compress this to less than a byte
 * we support general containers like `std::vector`. `std::string` will work, but only in a limited fashion (and isn't recommended)
