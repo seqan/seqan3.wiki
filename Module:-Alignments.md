@@ -341,21 +341,15 @@ int main()
 
 int main()
 {
-    align_config<scoring_scheme<int>> config;  
-    config.set_scoring_scheme({3, -4, -1, -4});
-    config.set_band({-19, 20});
+    global_affine_traits<scoring_scheme<int>> traits;  
+    traits.set_scoring_scheme({3, -4, -1, -4});
+    traits.set_band({-19, 20});
   
-    dp_configurator c;
-    c.gaps   = dp_configurator::gap_type::dynamic;
-    c.trace  = dp_configurator::trace_type::best_all;
-    c.output = dp_configurator::output_format::aligned_view_constant_access;
-  
-  	// Auto return type is not possible, since we cannot determine the output type
+    // Auto return type is not possible, since we cannot determine the output type
     // by the config type.
-	align_and_then("ACGTACGACTGAC"_dna4, 
-		       "AGGTACGGACTACGAC"_dna4, 
-         	       config,
-                       c,
-                       [](auto const score, auto && alignment) { std::cout << alignment << std::endl; } );
+    align_and_then("ACGTACGACTGAC"_dna4, 
+		   "AGGTACGGACTACGAC"_dna4, 
+         	   traits,
+                   [](auto const score, auto && alignment) { std::cout << alignment << std::endl; } );
 }
 ```
