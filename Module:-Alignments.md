@@ -40,8 +40,6 @@ concept concept gap_sequence_concept(t g)
    { g.insert_gap(0, 4) } -> bool;
    { g.remove_gap(0)    } -> bool; 
    { g.remove_gap(0, 2) } -> bool;
-
-   {}
 };
 ```
 Concrete implementation:
@@ -49,20 +47,23 @@ Concrete implementation:
 _Array Gaps_
 
 ```cpp
-template <typename host_type, typename gap_traits = default_gap_traits<typename host_type::value_type>>
+template <typename host_t, typename gap_traits = default_gap_traits<typename host_t::value_type>>
 class array_gap_sequence
 {
 public:
 protected:
 private:
+   // We can represent a gap_sequence over a view, which might be an rvalue.
+   using pointer_host_t = typename seqan::Pointer_<host_t const>::Type;
+
+   pointer_host_t source;
 };
 ```
 
 _Anchor Gaps_
 
 ```cpp
-```cpp
-template <typename host_type, typename gap_traits = default_gap_traits<typename host_type::value_type>>
+template <typename host_t, typename gap_traits = default_gap_traits<typename host_t::value_type>>
 class anchor_gap_sequence
 {
 public:
@@ -76,16 +77,27 @@ private:
 
 ```cpp
 
-template <typename ...gap_types>
-    requires (gap_sequence_concept<gap_types> && ...)
+template <typename ...gap_ts>
+    requires (gap_sequence_concept<gap_ts> && ...)
 class alignment_view 
 {
 public:
-  	
+   
+
+    // display
+    template <typename stream_t>
+    stream_t & operator<<(stream_t && stream);
   
 protected:
-     std::tuple<gap_types...>  data;
-};```
+     std::tuple<gap_ts...>  data;
+};
+```
+
+
+What else do we want to do with the alignment view?
+Utility functions:
+
+* merge two alignment views. How?
 
 # Alignment Algorithms
 
