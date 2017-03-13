@@ -216,18 +216,18 @@ traits based interfaces.
 Generic continuators can be designed as a lambda-continuator. 
 
 ```cpp
-struct DPSelect
+struct align_configurator
 {
     // ----------------------------------------------------------------------------
-    //  Enum GapPenalty
+    //  Enum gap_penalty
     // ----------------------------------------------------------------------------
 
-    enum GapPenalty : uint8_t
+    enum struct gap_penalty : uint8_t
     {
-        LINEAR,
-        AFFINE,
-        DYNAMIC,
-        AUTOMATIC
+        linear,
+        affine,
+        dynamic,
+        automatic
     };
 
     // ----------------------------------------------------------------------------
@@ -348,7 +348,8 @@ int main()
     // Auto return type is not possible, since we cannot determine the output type
     // by the config type.
     align_and_then("ACGTACGACTGAC"_dna4, 
-		   "AGGTACGGACTACGAC"_dna4, 
+                   "AGGTACGGACTACGAC"_dna4,
+                   
          	   traits,
                    [](auto const score, auto && alignment) { std::cout << alignment << std::endl; } );
 }
