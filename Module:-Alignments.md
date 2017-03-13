@@ -93,17 +93,13 @@ private:
 
 ```cpp
 
-template <typename ...gap_ts>
-    requires (gap_sequence_view_concept<gap_ts> && ...)
-class alignment : public std::tuple<gap_ts...>
+template <typename first_t, typename ...remaining_ts>
+    requires aligned_sequence_view_concept<first_t> &&
+             (gap_sequence_view_concept<remaining_ts> && ...)
+class alignment : public std::vector<std::conditional_t<sizeof...(remaining_ts), 
+                                                        std::variant<first_t, remaining_ts...>,
+                                                        first_t>
 {
-public:
-
-    // display
-    template <typename stream_t>
-    stream_t & operator<<(stream_t && stream);
-  
-protected:
 };
 ```
 
