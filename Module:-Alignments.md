@@ -34,7 +34,6 @@ concept concept aligned_sequence_concept(t g)
 {
    t::iterator;
    t::const_iterator;
-   t::gap_type;
    t::value_type;
    
    // Utility.
@@ -60,7 +59,7 @@ _Array Gaps_
 
 ```cpp
 template <typename host_t, typename gap_traits = default_gap_traits<typename host_t::value_type>>
-class array_gap_sequence
+class aligned_sequence_blocked
 {
 public:
 protected:
@@ -76,7 +75,7 @@ _Anchor Gaps_
 
 ```cpp
 template <typename host_t, typename gap_traits = default_gap_traits<typename host_t::value_type>>
-class anchor_gap_sequence
+class aligned_sequence_seed
 {
 public:
 protected:
