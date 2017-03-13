@@ -122,179 +122,75 @@ Utility functions:
 ## Compile-time configuration
 
 ```cpp
-template <typename t>
-concept bool dp_traits_concept = requires
-{
-    typename t::algorithm_type;
-    typename t::gap_type;
-    typename t::trace_type;
-    typename t::output_format; 
-}
-```
-
-```cpp
-struct dp_traits
-{
-    // Gocal alignment with linear gap costs.
-    struct global_linear
-    {
-        // The algorithm to choose.
-        using algorithm_type    = detail::global_alignment<>;
-        // The Gaps to choose
-        using gap_type          = detail::linear_gaps;
-        // The traceback.
-        using traceback_type    = detail::traceback_on<detail::traceback_config<detail::single_trace, detail::gaps_left>>;
-        // The output to choose.
-        using format_type       = aligned_sequence_view_constant_access;
-    };
-
-    // Global alignment with affine gap costs.
-    struct global_affine : public global_linear
-    {
-        using gap_type          = detail::affine_gaps;
-    };
-
-    // Global alignment with affine gap costs.
-    struct semi_global_linear : public global_linear
-    {
-        using algorithm_type = detail::global_alignment<detail::free_end_gaps<true, false, true, false>>;
-    };
-
-    // Global alignment with affine gap costs.
-    struct semi_global_affine : public global_affine
-    {
-        using algorithm_type = detail::global_alignment<detail::free_end_gaps<true, false, true, false>>;
-    };
-
-    // Local alignment with linear gap costs.
-    struct local_linear : public global_linear
-    {
-        using algorithm_type  = detail::local_alignment<>;
-    };
-
-    // Local alignment with affine gap costs.
-    struct local_affine : public local_linear
-    {
-        using gap_type   = detail::affine_gaps;
-    };
-};
-```
-
-```cpp
-template <typename exec_policy_t, typename seq1_t, typename seq2_t, typename dp_traits>
+template <typename exec_policy_t, typename seq1_t, typename seq2_t, 
+          typename align_config_t,
+          typename scoring_scheme_t>
    requires is_execution_policy<exec_policy_t>::value &&
             container_concept<seq1_t> &&
             container_concept<seq2_t> &&
-            dp_traits_concept<dp_traits>
+            align_config_static_concept<align_config_static_t>
 inline auto 
 align(exec_policy_t const & exec_policy,
       seq1_t const & seq1,
       seq2_t const & seq2,
-      align_config<> const & config,
-      dp_traits const & traits)
+      align_config_t const & config,
+      align_parameters<scoring_scheme_t> const & params)
 {
    // delegate to corresponding functions.
    // depending on configuration we can return several different things, like the alignment and score or just the score or the trace matrix or what ever we want.
-   return { ... };
+   return {score, std::optional<output_format_t>{}};
 }
 
-template <typename exec_policy_t, typename seq1_t, typename seq2_t, typename configurator_t, typename callback_f>
+template <typename exec_policy_t, typename seq1_t, typename seq2_t, 
+          typename align_config_t,
+          typename scoring_scheme_t,
+          typename callback_f>
    requires is_execution_policy<exec_policy_t>::value &&
             container_concept<seq1_t> &&
-            container_concept<seq2_t>
+            container_concept<seq2_t> &&
+            align_config_static_concept<align_config_t>
 inline void
 align_and_then(exec_policy_t const & exec_policy,
                seq1_t const & seq1,
                seq2_t const & seq2,
-               configurator_t const & config,
+               align_config_t const & config,
+               align_parameters<scoring_scheme_t> const & params)
                callback_f && callback)
 {
    // delegate to corresponding functions.
    // depending on configuration we can callback several different things, like the alignment and score or just the score or the trace matrix or what ever we want.
+   callback(score, std::optional<output_format_t>{});
 }
 ```
 
 ## Runtime configuration
 
-The runtime configuration creates a chain of continuators to create a dp_settings object and delegate to the 
-traits based interfaces.
-Generic continuators can be designed as a lambda-continuator. 
+The runtime configuration creates a chain of continuators to create a static config object.
 
 ```cpp
-struct align_configurator
-{
-    // ----------------------------------------------------------------------------
-    //  Enum gap_penalty
-    // ----------------------------------------------------------------------------
-
-    enum struct gap_penalty : uint8_t
-    {
-        linear,
-        affine,
-        dynamic,
-        automatic
-    };
-
-    // ----------------------------------------------------------------------------
-    //  Class FreeEndGaps
-    // ----------------------------------------------------------------------------
-
-    struct FreeEndGaps
-    {
-        static constexpr uint8_t TOP{1};
-        static constexpr uint8_t BOTTOM{2};
-        static constexpr uint8_t LEFT{4};
-        static constexpr uint8_t RIGHT{8};
-    };
-
-    // ----------------------------------------------------------------------------
-    //  Enum Traceback
-    // ----------------------------------------------------------------------------
-
-    enum Traceback : uint8_t
-    {
-        SCORE_ONLY,
-        BEST_ONE,
-        BEST_ALL
-    };
-
-    // ----------------------------------------------------------------------------
-    //  Enum GapsPlacement
-    // ----------------------------------------------------------------------------
-
-    enum GapsPlacement : uint8_t
-    {
-        LEFT,
-        RIGHT
-    };
-
-    enum OutputFormat : uint8_t
-    {
-        ANCHOR_GAPS,
-        ARRAY_GAPS,
-        ALIGNMENT_GRAPH,
-        FRAGMENTS
-    };
-};
-```
-
-```cpp
-template <typename exec_policy_t, typename seq1_t, typename seq2_t, typename configurator_t>
+template <typename exec_policy_t, 
+          typename seq1_t, 
+          typename seq2_t, 
+          typename align_config_t,
+          typename scoring_scheme_t>
    requires is_execution_policy<exec_policy_t>::value &&
             container_concept<seq1_t> &&
             container_concept<seq2_t>
 inline auto 
-align(exec_policy_t const & exec_policy,
-      seq1_t const & seq1,
-      seq2_t const & seq2,
-      configurator_t const & config)
+align(exec_policy_t const & exec_policy, seq1_t const & seq1, seq2_t const & seq2,
+      align_config_t const & config,
+      align_parameters<scoring_scheme_t> const & params)
+    requires align_config_dynamic_concept(config)
 {
    // delegate to corresponding functions.
    // depending on configuration we can return several different things, like the alignment and score or just the score or the trace matrix or what ever we want.
-   return { ... };
+   return {score, std::optional<aligned_sequence_view_constant_access>{}};
 }
 
-template <typename exec_policy_t, typename seq1_t, typename seq2_t, typename configurator_t, typename callback_f>
+template <typename exec_policy_t, typename seq1_t, typename seq2_t, 
+          typename align_config_t,
+          typename scoring_scheme_t,
+          typename callback_f>
    requires is_execution_policy<exec_policy_t>::value &&
             container_concept<seq1_t> &&
             container_concept<seq2_t>
@@ -302,11 +198,14 @@ inline void
 align_and_then(exec_policy_t const & exec_policy,
                seq1_t const & seq1,
                seq2_t const & seq2,
-               configurator_t const & config,
+               align_config_t const & config,
+               align_parameters<scoring_scheme_t> const & params)
                callback_f && callback)
+     requires align_config_dynamic_concept(config)
 {
    // delegate to corresponding functions.
    // depending on configuration we can callback several different things, like the alignment and score or just the score or the trace matrix or what ever we want.
+   callback(score, std::optional<aligned_sequence_view_constant_access>{});
 }
 ```
 
