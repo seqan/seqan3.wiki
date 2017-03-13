@@ -96,19 +96,28 @@ private:
 template <typename first_t, typename ...remaining_ts>
     requires aligned_sequence_view_concept<first_t> &&
              (gap_sequence_view_concept<remaining_ts> && ...)
-class alignment : public std::vector<std::conditional_t<sizeof...(remaining_ts), 
-                                                        std::variant<first_t, remaining_ts...>,
-                                                        first_t>
+class alignment : public std::vector<std::conditional_t<sizeof...(remaining_ts) == 0, 
+                                                        first_t,
+                                                        std::variant<first_t, remaining_ts...>>
 {
+    // TODO: How is the interface defined.
 };
 ```
 
 What else do we want to do with the alignment view?
 Utility functions:
 
-* merge two alignment views. How?
+* merge two alignments.
+* print/stream/serialize the alignment.
+* compute statistics.
 
 # Alignment Algorithms
+
+## Alignment configuration:
+
+```cpp
+...
+```
 
 ## Compile-time configuration
 
