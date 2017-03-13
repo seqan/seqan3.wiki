@@ -32,11 +32,11 @@ We will use then an `alignment` object to replace the `Align`-object which had m
 
 ```cpp
 template <typename t>
-concept bool aligned_sequence_view_concept(t g)
+concept bool aligned_sequence_concept(t g)
 {
-   requires view_concept<t>;
+   requires sequence_concept<t>;
 
-   typename t::underlying_type;
+   typename t::source_type;
 
    // Element access
    { g[] const; } -> typename t::value_type;
@@ -47,23 +47,27 @@ concept bool aligned_sequence_view_concept(t g)
    { g.remove_gap(0, 2) }       -> bool;
    { g.remove_gap(0, 2, hint) } -> bool;
 
-   { g.find_view_position(0)       } -> typename t::size_type;
-   { g.find_underlying_position(0) } -> typename t::size_type;
+   { g.map_to_aligned_position(0) } -> typename t::size_type;
+   { g.map_to_source_position(0)  } -> typename t::size_type;
 };
 ```
 
 Open questions:
-* although it implements the view concept, it is not a lightweight object
+* although it implements the view concept, it is not a lightweight object, maybe an action_concept<>???
+
+from the range-proposal: 
+>By specifying that Ranges do not own their elements, and further specifying that range adaptors operate on and produce Ranges (not Containers), we are able to answer these questions in a clear and consistent way. The result of a chain of range adaptors is always a lightweight object that is cheap to copy and assign (O(1) as opposed to O(N)), and that refers to elements whose lifetime is managed by some other object. Mutating an element through the resulting Range object mutates the underlying sequence. Copies of the resulting range are aliases to the same elements, and mutations to the elements are visible through all the aliased ranges.
+
 * is the projection of the positions a find or map operation?
-* call the repres
-Concrete implementation:
+
+### aligned sequence implementations:
 
 _Array Gaps_
 Uses simple interleaved blocks structure, where the first value gives the number of gaps and the second the number of sequence chars that follow. Requires linear scan of the block structure for random access.
 ```cpp
 template <typename underlying_t> 
   requires container_concept<underlying_t>
-class aligned_sequence_view_linear_access
+class aligned_sequence_linear_access
 {
 public:
 protected:
@@ -75,7 +79,7 @@ _Anchor Gaps_
 Using sorted sequence anchors, which allow binary search for random access.
 ```cpp
 template <typename host_t>
-class aligned_sequence_view_logarithmic_access
+class aligned_sequence_logarithmic_access
 {
 public:
 protected:
@@ -89,7 +93,7 @@ _Bitvector Gaps_
    * sdsl::rank_support_il? (+128 bits)
 ```cpp
 template <typename host_t>
-class aligned_sequence_view_constant_access
+class aligned_sequence_constant_access
 {
 public:
 protected:
@@ -103,13 +107,13 @@ private:
 ```cpp
 
 template <typename first_t, typename ...remaining_ts>
-    requires aligned_sequence_view_concept<first_t> &&
-             (gap_sequence_view_concept<remaining_ts> && ...)
+    requires aligned_sequence_concept<first_t> &&
+             (aligned_sequence_concept<remaining_ts> && ...)
 class alignment : public std::vector<std::conditional_t<sizeof...(remaining_ts) == 0, 
                                                         first_t,
                                                         std::variant<first_t, remaining_ts...>>
 {
-    // TODO: How is the interface defined.
+    // TODO: Define the interface.
 };
 ```
 
@@ -119,16 +123,18 @@ Utility functions:
 * merge two alignments.
 * print/stream/serialize the alignment.
 * compute statistics.
+* ...
 
 # Alignment Algorithms
 
-## Alignment configuration:
-
-```cpp
-...
-```
+We will offer in general 4 public pairwise sequence alignment interfaces.
+The 4 apis are split into, static configuration or dynamic configuration, and an `align(...)` and an `align_and_then(...)` interface. 
+The former is used to wait on the result, the latter can be used in asynchronous function calls, where a callback function is called at the end of the alignment.
 
 ## Compile-time configuration
+
+We use a config object which must fulfil the align_config_static_concept. 
+This defines a set of static constexpr parameters which are evaluated at compile time.
 
 ```cpp
 template <typename exec_policy_t, typename seq1_t, typename seq2_t, 
@@ -150,6 +156,7 @@ align(exec_policy_t const & exec_policy,
    return {score, std::optional<output_format_t>{}};
 }
 
+// Continuation with callback function.
 template <typename exec_policy_t, typename seq1_t, typename seq2_t, 
           typename align_config_t,
           typename scoring_scheme_t,
@@ -168,13 +175,16 @@ align_and_then(exec_policy_t const & exec_policy,
 {
    // delegate to corresponding functions.
    // depending on configuration we can callback several different things, like the alignment and score or just the score or the trace matrix or what ever we want.
-   callback(score, std::optional<output_format_t>{});
+   // calls callback(score, std::optional<output_format_t>{});
 }
 ```
 
 ## Runtime configuration
 
 The runtime configuration creates a chain of continuators to create a static config object.
+The config type must fulfil the align_config_dynamic_concept.
+Since we cannot choose the output format at runtime to select a different return type, we cannot specify the
+output format in the dynamic config object.
 
 ```cpp
 template <typename exec_policy_t, 
@@ -214,10 +224,10 @@ align_and_then(exec_policy_t const & exec_policy,
 {
    // delegate to corresponding functions.
    // depending on configuration we can callback several different things, like the alignment and score or just the score or the trace matrix or what ever we want.
-   callback(score, std::optional<aligned_sequence_view_constant_access>{});
+   // calls callback(score, std::optional<aligned_sequence_view_constant_access>{});
 }
 ```
 
-# Configuration of static and dynamic configs
+# The following gist shows an implementation of the configs and the parameter settings.
 
 https://gist.github.com/rrahn/aec7f42dfdb5c0dfc574b3a060628d9b
