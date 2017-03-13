@@ -32,7 +32,7 @@ In SeqAn 2.x we have several possibilities to represent an alignment. The most u
 template <typename t>
 concept concept aligned_sequence_concept(t g)
 {
-   t::iterator;
+   typename t::iterator;
    typename t::const_iterator;
    typename t::value_type;
 
@@ -42,9 +42,6 @@ concept concept aligned_sequence_concept(t g)
    // Manipulation
    { g.insert_gap(0, 4) } -> bool;
    { g.remove_gap(0, 2) } -> bool;
-
-   // Transformation
-   { g.project(pos, to_view_position|to_underlying_position)}  -> t::size_type;
 };
 ```
 Concrete implementation:
