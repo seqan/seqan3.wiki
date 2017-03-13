@@ -34,6 +34,8 @@ concept bool aligned_sequence_view_concept(t g)
 {
    requires view_concept<t>;
 
+   typename t::underlying_type;
+
    // Element access
    { g[] const; } -> typename t::value_type;
 
@@ -41,7 +43,8 @@ concept bool aligned_sequence_view_concept(t g)
    { g.insert_gap(0, 4) } -> bool;
    { g.remove_gap(0, 2) } -> bool;
 
-   { g.underlying_pos() } -> typename t::size_type;
+   { g.find_view_position(0)       } -> typename t::size_type;
+   { g.find_underlying_position(0) } -> typename t::size_type;
 };
 ```
 Concrete implementation:
