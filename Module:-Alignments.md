@@ -50,11 +50,11 @@ concept bool aligned_sequence_view_concept(t g)
 Concrete implementation:
 
 _Array Gaps_
-
+Uses simple interleaved blocks structure, where the first value gives the number of gaps and the second the number of sequence chars that follow. Requires linear scan of the block structure for random access.
 ```cpp
 template <typename underlying_t> 
   requires container_concept<underlying_t>
-class aligned_sequence_view_blocked
+class aligned_sequence_view_linear_access
 {
 public:
    
@@ -72,10 +72,24 @@ protected:
 ```
 
 _Anchor Gaps_
-
+Using sorted sequence anchors, which allow binary search for random access.
 ```cpp
 template <typename host_t, typename gap_traits = default_gap_traits<typename host_t::value_type>>
-class aligned_sequence_view_anchored
+class aligned_sequence_view_logarithmic_access
+{
+public:
+protected:
+private:
+};
+```
+
+_Bitvector Gaps_
+* using rank-support query data structure to lookup a position in view space.
+   * sdsl::rank_support_v5? (+0.0625n bits)
+   * sdsl::rank_support_il? (+128 bits)
+```cpp
+template <typename host_t, typename gap_traits = default_gap_traits<typename host_t::value_type>>
+class aligned_sequence_view_constant_access
 {
 public:
 protected:
