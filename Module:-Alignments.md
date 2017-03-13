@@ -175,12 +175,12 @@ template <typename exec_policy_t,
           typename scoring_scheme_t>
    requires is_execution_policy<exec_policy_t>::value &&
             container_concept<seq1_t> &&
-            container_concept<seq2_t>
+            container_concept<seq2_t> &&   
+            align_config_dynamic_concept<align_config_t>
 inline auto 
 align(exec_policy_t const & exec_policy, seq1_t const & seq1, seq2_t const & seq2,
       align_config_t const & config,
       align_parameters<scoring_scheme_t> const & params)
-    requires align_config_dynamic_concept(config)
 {
    // delegate to corresponding functions.
    // depending on configuration we can return several different things, like the alignment and score or just the score or the trace matrix or what ever we want.
@@ -193,7 +193,8 @@ template <typename exec_policy_t, typename seq1_t, typename seq2_t,
           typename callback_f>
    requires is_execution_policy<exec_policy_t>::value &&
             container_concept<seq1_t> &&
-            container_concept<seq2_t>
+            container_concept<seq2_t> &&
+            align_config_dynamic_concept<align_config_t>
 inline void
 align_and_then(exec_policy_t const & exec_policy,
                seq1_t const & seq1,
@@ -201,7 +202,6 @@ align_and_then(exec_policy_t const & exec_policy,
                align_config_t const & config,
                align_parameters<scoring_scheme_t> const & params)
                callback_f && callback)
-     requires align_config_dynamic_concept(config)
 {
    // delegate to corresponding functions.
    // depending on configuration we can callback several different things, like the alignment and score or just the score or the trace matrix or what ever we want.
