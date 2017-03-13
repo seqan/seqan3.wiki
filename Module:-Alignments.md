@@ -30,14 +30,9 @@ In SeqAn 2.x we have several possibilities to represent an alignment. The most u
 
 ```cpp
 template <typename t>
-concept bool aligned_sequence_concept(t g)
+concept bool aligned_sequence_view_concept(t g)
 {
-
    requires view_concept<t>;
-
-   typename t::iterator;
-   typename t::const_iterator;
-   typename t::value_type;
 
    // Element access
    { g[] const; } -> typename t::value_type;
@@ -45,6 +40,8 @@ concept bool aligned_sequence_concept(t g)
    // Manipulation
    { g.insert_gap(0, 4) } -> bool;
    { g.remove_gap(0, 2) } -> bool;
+
+   { g.underlying_pos() } -> typename t::size_type;
 };
 ```
 Concrete implementation:
