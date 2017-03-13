@@ -114,7 +114,71 @@ concept bool dp_settings_concept = requires
 
     typename t::output_format; 
 }
+```
 
+```cpp
+struct dp_traits
+{
+    // Gocal alignment with linear gap costs.
+    struct global_linear
+    {
+        // The algorithm to choose.
+        using algorithm_type    = global_alignment_<>;
+        // The Gaps to choose
+        using gap_type          = linear_gaps;
+        // The Band to choose.
+        using band_type         = band_off;
+        // The traceback.
+        using traceback_type    = traceback_on<traceback_config_<single_trace, gaps_left>>;
+        // The output to choose.
+        using format_type           = array_gaps;
+    };
+
+    // Global alignment with affine gap costs.
+    struct global_affine : public global_linear
+    {
+        using gap_type          = affine_gaps;
+    };
+
+    // Global alignment with affine gap costs.
+    struct semi_global_linear : public global_linear
+    {
+        using algorithm_type = global_alignment_<free_end_gaps_<true, false, true, false>>;
+    };
+
+    // Global alignment with affine gap costs.
+    struct semi_global_affine : public global_affine
+    {
+        using algorithm_type = global_alignment_<free_end_gaps_<true, false, true, false>>;
+    };
+
+    // Banded global alignment with linear gap costs.
+    struct banded_global_linear : public global_linear
+    {
+        using band_type         = band_on;
+    };
+
+    // Banded global alignment with affine gap costs.
+    struct BandedGlobalAffine : public BandedGlobalLinear
+    {
+        using gap_type          = affine_gaps;
+    };
+
+    // Local alignment with linear gap costs.
+    struct local_linear : public global_linear
+    {
+        using algorithm_type  = seqan::LocalAlignment_<>;
+    };
+
+    // Local alignment with affine gap costs.
+    struct local_affine : public local_linear
+    {
+        using gap_type   = affine_gaps;
+    };
+};
+```
+
+```cpp
 template <typename exec_policy_t, typename seq1_t, typename seq2_t, typename dp_settings_t>
    requires is_execution_policy<exec_policy_t>::value &&
             container_concept<seq1_t> &&
@@ -152,6 +216,64 @@ align_and_then(exec_policy_t const & exec_policy,
 The runtime configuration creates a chain of continuators to create a dp_settings object and delegate to the 
 traits based interfaces.
 Generic continuators can be designed as a lambda-continuator. 
+
+```cpp
+struct DPSelect
+{
+    // ----------------------------------------------------------------------------
+    //  Enum GapPenalty
+    // ----------------------------------------------------------------------------
+
+    enum GapPenalty : uint8_t
+    {
+        LINEAR,
+        AFFINE,
+        DYNAMIC,
+        AUTOMATIC
+    };
+
+    // ----------------------------------------------------------------------------
+    //  Class FreeEndGaps
+    // ----------------------------------------------------------------------------
+
+    struct FreeEndGaps
+    {
+        static constexpr uint8_t TOP{1};
+        static constexpr uint8_t BOTTOM{2};
+        static constexpr uint8_t LEFT{4};
+        static constexpr uint8_t RIGHT{8};
+    };
+
+    // ----------------------------------------------------------------------------
+    //  Enum Traceback
+    // ----------------------------------------------------------------------------
+
+    enum Traceback : uint8_t
+    {
+        SCORE_ONLY,
+        BEST_ONE,
+        BEST_ALL
+    };
+
+    // ----------------------------------------------------------------------------
+    //  Enum GapsPlacement
+    // ----------------------------------------------------------------------------
+
+    enum GapsPlacement : uint8_t
+    {
+        LEFT,
+        RIGHT
+    };
+
+    enum OutputFormat : uint8_t
+    {
+        ANCHOR_GAPS,
+        ARRAY_GAPS,
+        ALIGNMENT_GRAPH,
+        FRAGMENTS
+    };
+};
+```
 
 ```cpp
 template <typename exec_policy_t, typename seq1_t, typename seq2_t, typename configurator_t>
