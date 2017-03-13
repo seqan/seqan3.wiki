@@ -57,24 +57,15 @@ template <typename underlying_t>
 class aligned_sequence_view_linear_access
 {
 public:
-   
-   gapped_alphabet operator[](size_t const pos){}
-
-   void insert_gap(size_t const pos, size_t const length);
-   void remove_gap(size_t const pos, size_t const length);
 protected:
-   using underlying_iterator = typename underlying_t::const_iterator;
-  
-   view_interface<underlying_t>;
-   underlying_iterator end;
-   
+private:   
 };
 ```
 
 _Anchor Gaps_
 Using sorted sequence anchors, which allow binary search for random access.
 ```cpp
-template <typename host_t, typename gap_traits = default_gap_traits<typename host_t::value_type>>
+template <typename host_t>
 class aligned_sequence_view_logarithmic_access
 {
 public:
@@ -88,7 +79,7 @@ _Bitvector Gaps_
    * sdsl::rank_support_v5? (+0.0625n bits)
    * sdsl::rank_support_il? (+128 bits)
 ```cpp
-template <typename host_t, typename gap_traits = default_gap_traits<typename host_t::value_type>>
+template <typename host_t>
 class aligned_sequence_view_constant_access
 {
 public:
