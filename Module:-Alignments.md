@@ -307,11 +307,37 @@ align_and_then(exec_policy_t const & exec_policy,
 
 # Use case
 
+## Variante 1 with configurator
 ```cpp
 #include <iostream>
 #include <seqan3/alignment/algorithm.hpp>
 #include <seqan3/alignment/representation.hpp>
 
+
+int main()
+{ 
+    dp_configurator<scoring_scheme<int>> c;
+    c.set_scoring_scheme({3, -4, -1, -4});
+    c.set_band({-19, 20});
+    c.gaps   = dp_configurator::gap_type::dynamic;
+    c.trace  = dp_configurator::trace_type::best_all;
+    c.output = dp_configurator::output_format::aligned_view_constant_access;
+
+    // Auto return type is not possible, since we cannot determine the output type
+    // by the config type.
+    align_and_then("ACGTACGACTGAC"_dna4, 
+                   "AGGTACGGACTACGAC"_dna4, 
+                   c,
+                   [](auto const score, auto && alignment) { std::cout << alignment << std::endl; } );
+}
+```
+
+## Variante 2 with traits
+
+```cpp
+#include <iostream>
+#include <seqan3/alignment/algorithm.hpp>
+#include <seqan3/alignment/representation.hpp>
 
 int main()
 {
