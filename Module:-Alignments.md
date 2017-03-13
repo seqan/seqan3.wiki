@@ -1,17 +1,17 @@
 # Module Structure
 
 ```
-align/impl/...                 // The core implementation of the alignment code, which is not prevent.
+alignment/core_impl/...                 // The core implementation of the alignment code, which is not prevent.
 
-align/view/...                 // Data structures and utility functions to represent and work with alignments.
+alignment/representation/...                 // Data structures and utility functions to represent and work with alignments.
 
-align/algorithm/...            // Defining the public API for calling the standard alignment algorithms.
+alignment/algorithm/...            // Defining the public API for calling the standard alignment algorithms.
 
-align/supp/extend/...          
+alignment/extension/seed_extend/...          
 
-align/supp/split/...
+alignment/extension/split/...
 
-align/supp/banded_chain/...
+alignment/extension/banded_chain/...
 ```
 
 # Alignment Representation
