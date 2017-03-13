@@ -12,7 +12,6 @@ alignment/pairwise/...             // Defining the public API for calling the st
 alignment/msa.hpp
 alignment/msa/...                  // Defining the public API for calling the msa algorithms.
 
-
 alignment/seed_extend.hpp
 alignment/seed_extend/...          
 
