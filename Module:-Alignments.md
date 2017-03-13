@@ -33,7 +33,7 @@ template <typename t>
 concept bool aligned_sequence_concept(t g)
 {
 
-   requires sequence_concept<t>;
+   requires view_concept<t>;
 
    typename t::iterator;
    typename t::const_iterator;
