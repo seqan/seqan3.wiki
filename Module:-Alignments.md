@@ -304,3 +304,32 @@ align_and_then(exec_policy_t const & exec_policy,
    // depending on configuration we can callback several different things, like the alignment and score or just the score or the trace matrix or what ever we want.
 }
 ```
+
+# Use case
+
+```cpp
+#include <iostream>
+#include <seqan3/alignment/algorithm.hpp>
+#include <seqan3/alignment/representation.hpp>
+
+
+int main()
+{
+    align_config<scoring_scheme<int>> config;  
+    config.set_scoring_scheme({3, -4, -1, -4});
+    config.set_band({-19, 20});
+  
+    dp_configurator c;
+    c.gaps   = dp_configurator::gap_type::dynamic;
+    c.trace  = dp_configurator::trace_type::best_all;
+    c.output = dp_configurator::output_format::aligned_view_constant_access;
+  
+  	// Auto return type is not possible, since we cannot determine the output type
+    // by the config type.
+	align_and_then("ACGTACGACTGAC"_dna4, 
+		       "AGGTACGGACTACGAC"_dna4, 
+         	       config,
+                       c,
+                       [](auto const score, auto && alignment) { std::cout << alignment << std::endl; } );
+}
+```
