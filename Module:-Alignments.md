@@ -27,6 +27,7 @@ alignment/banded_chain/...
 In SeqAn 2.x we have several possibilities to represent an alignment. 
 In the following we introduce a new concept called `aligned_sequence_view` to replace the gaps data structures.
 We will use then an `alignment` object to replace the `Align`-object which had many shortcomings.
+
 ## Gap Sequence
 
 ```cpp
@@ -41,13 +42,20 @@ concept bool aligned_sequence_view_concept(t g)
    { g[] const; } -> typename t::value_type;
 
    // Manipulation
-   { g.insert_gap(0, 4) } -> bool;
-   { g.remove_gap(0, 2) } -> bool;
+   { g.insert_gap(0, 4) }       -> bool;
+   { g.insert_gap(0, 4, hint) } -> bool;
+   { g.remove_gap(0, 2) }       -> bool;
+   { g.remove_gap(0, 2, hint) } -> bool;
 
    { g.find_view_position(0)       } -> typename t::size_type;
    { g.find_underlying_position(0) } -> typename t::size_type;
 };
 ```
+
+Open questions:
+* although it implements the view concept, it is not a lightweight object
+* is the projection of the positions a find or map operation?
+* call the repres
 Concrete implementation:
 
 _Array Gaps_
