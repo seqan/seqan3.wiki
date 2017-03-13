@@ -94,21 +94,18 @@ private:
 ```cpp
 
 template <typename ...gap_ts>
-    requires (gap_sequence_concept<gap_ts> && ...)
-class alignment_view 
+    requires (gap_sequence_view_concept<gap_ts> && ...)
+class alignment : public std::tuple<gap_ts...>
 {
 public:
-   
 
     // display
     template <typename stream_t>
     stream_t & operator<<(stream_t && stream);
   
 protected:
-     std::tuple<gap_ts...>  data;
 };
 ```
-
 
 What else do we want to do with the alignment view?
 Utility functions:
