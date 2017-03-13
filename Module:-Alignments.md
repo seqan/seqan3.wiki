@@ -33,24 +33,18 @@ template <typename t>
 concept concept aligned_sequence_concept(t g)
 {
    t::iterator;
-   t::const_iterator;
-   t::value_type;
-   
-   // Utility.
-   t::gap_symbol;   // static constexpr variable to choose the gap symbol.
+   typename t::const_iterator;
+   typename t::value_type;
 
    // Element access
-   { g[] const; } -> typename t::gap_type;
+   { g[] const; } -> typename t::value_type;
 
    // Manipulation
-   { g.insert_gap(0)    } -> bool;
    { g.insert_gap(0, 4) } -> bool;
-   { g.remove_gap(0)    } -> bool; 
    { g.remove_gap(0, 2) } -> bool;
 
-   // position transformation
-   { g.to_alignment_position(0) } -> t::size_type;
-   { g.to_origin_position(0)    } -> t::size_type;
+   // Transformation
+   { g.project(pos, to_view_position|to_underlying_position)}  -> t::size_type;
 };
 ```
 Concrete implementation:
@@ -58,16 +52,22 @@ Concrete implementation:
 _Array Gaps_
 
 ```cpp
-template <typename host_t, typename gap_traits = default_gap_traits<typename host_t::value_type>>
-class aligned_sequence_blocked
+template <typename underlying_t> 
+  requires container_concept<underlying_t>
+class aligned_sequence_view_blocked
 {
 public:
-protected:
-private:
-   // We can represent a gap_sequence over a view, which might be an rvalue.
-   using member_host_t = typename seqan::Pointer_<host_t const>::Type;
+   
+   gapped_alphabet operator[](size_t const pos){}
 
-   member_host_t host;
+   void insert_gap(size_t const pos, size_t const length);
+   void remove_gap(size_t const pos, size_t const length);
+protected:
+   using underlying_iterator = typename underlying_t::const_iterator;
+  
+   view_interface<underlying_t>;
+   underlying_iterator end;
+   
 };
 ```
 
@@ -75,7 +75,7 @@ _Anchor Gaps_
 
 ```cpp
 template <typename host_t, typename gap_traits = default_gap_traits<typename host_t::value_type>>
-class aligned_sequence_seed
+class aligned_sequence_view_anchored
 {
 public:
 protected:
