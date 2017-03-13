@@ -1,17 +1,26 @@
 # Module Structure
 
 ```
-alignment/core_impl/...                 // The core implementation of the alignment code, which is not prevent.
+alignment/detail/...                 // The core implementation of the alignment code, which is not prevent.
 
-alignment/representation/...                 // Data structures and utility functions to represent and work with alignments.
+alignment/representation.hpp         // Required only if output format is not score only.
+alignment/representation/...         // Data structures and utility functions to represent and work with alignments.
 
-alignment/algorithm/...            // Defining the public API for calling the standard alignment algorithms.
+alignment/pairwise.hpp
+alignment/pairwise/...             // Defining the public API for calling the standard alignment algorithms.
 
-alignment/extension/seed_extend/...          
+alignment/msa.hpp
+alignment/msa/...                  // Defining the public API for calling the msa algorithms.
 
-alignment/extension/split/...
 
-alignment/extension/banded_chain/...
+alignment/seed_extend.hpp
+alignment/seed_extend/...          
+
+alignment/split.hpp
+alignment/split/...
+
+alignment/banded_chain.hpp
+alignment/banded_chain/...
 ```
 
 # Alignment Representation
@@ -22,7 +31,7 @@ In SeqAn 2.x we have several possibilities to represent an alignment. The most u
 
 ```cpp
 template <typename t>
-concept concept gap_sequence_concept(t g)
+concept concept aligned_sequence_concept(t g)
 {
    t::iterator;
    t::const_iterator;
@@ -40,6 +49,10 @@ concept concept gap_sequence_concept(t g)
    { g.insert_gap(0, 4) } -> bool;
    { g.remove_gap(0)    } -> bool; 
    { g.remove_gap(0, 2) } -> bool;
+
+   // position transformation
+   { g.to_alignment_position(0) } -> t::size_type;
+   { g.to_origin_position(0)    } -> t::size_type;
 };
 ```
 Concrete implementation:
