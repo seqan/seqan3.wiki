@@ -36,7 +36,7 @@ concept bool aligned_sequence_concept(t g)
 {
    requires sequence_concept<t>;
 
-   typename t::source_type;
+   typename t::underlying_type;
 
    // Element access
    { g[] const; } -> typename t::value_type;
@@ -47,8 +47,8 @@ concept bool aligned_sequence_concept(t g)
    { g.remove_gap(0, 2) }       -> bool;
    { g.remove_gap(0, 2, hint) } -> bool;
 
-   { g.map_to_aligned_position(0) } -> typename t::size_type;
-   { g.map_to_source_position(0)  } -> typename t::size_type;
+   { g.map_to_aligned_position(0)     } -> typename t::size_type;
+   { g.map_to_underlying_position(0)  } -> typename t::size_type;
 };
 ```
 
@@ -67,7 +67,7 @@ Uses simple interleaved blocks structure, where the first value gives the number
 ```cpp
 template <typename underlying_t> 
   requires container_concept<underlying_t>
-class aligned_sequence_linear_access
+class aligned_sequence_adaptor_linear_access
 {
 public:
 protected:
@@ -79,7 +79,7 @@ _Anchor Gaps_
 Using sorted sequence anchors, which allow binary search for random access.
 ```cpp
 template <typename host_t>
-class aligned_sequence_logarithmic_access
+class aligned_sequence_adaptor_logarithmic_access
 {
 public:
 protected:
@@ -93,7 +93,7 @@ _Bitvector Gaps_
    * sdsl::rank_support_il? (+128 bits)
 ```cpp
 template <typename host_t>
-class aligned_sequence_constant_access
+class aligned_sequence_adaptor_constant_access
 {
 public:
 protected:
