@@ -21,7 +21,7 @@ Time               | Plan
 13:00              | Lunch
 14:00              | **WG1** Alphabets and Containers **WG2** Basic IO (seq_io, tokenization...)
 19:00              | break
-20:00              | Dinner (Kitchen helpers: Simon, Sara)
+20:00              | Dinner (Kitchen helpers: Simon, Sara, Rene)
 **MAR-22**  Wed    |
 09:00              | Breakfast
 10:00              | Presentation of WG results, feedback meeting, discussion of schedule/goals
