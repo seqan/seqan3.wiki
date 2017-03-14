@@ -18,6 +18,7 @@ Time               | Plan
 **MAR-21**  Tue    |
 09:00              | Breakfast
 10:00              | SeqAn3 in detail: modules, planned workgroups, syntax, schedules... [Rene(+Hannes)]
+12:00              | SeqAn 2 roadmap: planning of individual sessions (what is left to do? Current projects)
 13:00              | Lunch
 14:00              | **WG1** Alphabets and Containers **WG2** Basic IO (seq_io, tokenization...)
 18:00              | break
