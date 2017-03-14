@@ -14,14 +14,14 @@ Time               | Plan
 17:15              | Workshop Boost Test [Marcel]
 18:00              | Workshop Doxygen [Jongkyu]
 19:00              | break
-20:00              | Dinner (Kitchen helpers: 
+20:00              | Dinner (Kitchen helpers: Enrico, Svenja)
 **MAR-21**  Tue    |
 09:00              | Breakfast
 10:00              | SeqAn3 in detail: modules, planned workgroups, syntax, schedules... [Rene(+Hannes)]
 13:00              | Lunch
 14:00              | **WG1** Alphabets and Containers **WG2** Basic IO (seq_io, tokenization...)
 19:00              | break
-20:00              | Dinner
+20:00              | Dinner (Kitchen helpers: Simon, Sara)
 **MAR-22**  Wed    |
 09:00              | Breakfast
 10:00              | Presentation of WG results, feedback meeting, discussion of schedule/goals
@@ -29,29 +29,28 @@ Time               | Plan
 13:00              | Lunch
 14:00              | WGs continued
 19:00              | break
-20:00              | Dinner
+20:00              | Dinner (Kitchen helpers: Hannes, Kerstin, Chenxu)
 **MAR-23**  Thu    |
 09:00              | Breakfast
 10:00              | Bigger feedback meeting, possibly creation of new/different WGs; or continued work in WGs if fast
 12:00              | Lunch
 13:00              | Social activity
-20:00              | Dinner
+20:00              | Dinner? (probably going out) 
 **MAR-24**  Fri    |
 09:00              | Breakfast
 10:00              | Work in WGs
 13:00              | Lunch
 14:00              | Work in WGs
 19:00              | break
-20:00              | Dinner
+20:00              | Dinner (Kitchen helpers: Marcel, Gianvito, David)
 **MAR-25**  Sat    |
 09:00              | Breakfast
 10:00              | Presentation of WG results, feedback meeting, discussion of schedule/goals
 11:00              | Work in WGs
 13:00              | Lunch
-14:00              | Work in WGs
+14:00              | Work in WGs and Wrap-Up and final feedback meeting
 19:00              | break
-20:00              | Dinner
+20:00              | Dinner (Temesgen, Marie, Christopher)
 **MAR-26**  Sun    |
 09:00              | Breakfast
-10:00              | Wrap-Up and final feedback meeting
-12:00              | Departure
+10:00              | Departure
