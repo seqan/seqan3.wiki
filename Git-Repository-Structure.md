@@ -11,12 +11,6 @@
   * unit tests
 * `seqan/seqan3-util`
   * any other stuff, e.g. additional cmake files, application templates...
-* `seqan/seqan3-standalone` or `seqan/seqan3-full`
-  * submodule of seqan/seqan3
-  * submodule of seqan/seqan3-manual
-  * submodule of seqan/seqan3-test
-  * submodule of seqan/seqan3-util
-  * submodule of each dependency
 
 
 Apps go wherever they want to, completely unrelated.
