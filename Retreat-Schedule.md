@@ -18,7 +18,7 @@ Time               | Plan
 **MAR-21**  Tue    |
 09:00              | Breakfast
 10:00              | SeqAn3 in detail: modules, planned workgroups, syntax, schedules... [Rene+Hannes]
-                   | Possible WGs: infrastructure, alphabets, indexing, alignments, IO
+ --                | Possible WGs: infrastructure, alphabets, indexing, alignments, IO
 13:00              | Lunch
 14:00              | Work in WGs (at most 3-4 WGs in parallel)
 19:00              | break
