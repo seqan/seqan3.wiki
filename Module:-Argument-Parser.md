@@ -6,22 +6,27 @@ Links:
 
 Possible interface:
 ```c++
-// positional, in order and required parameter
-addArg(value_type & save_place,      // myOptions.outputFile (std::string)
-       std::function<bool(value_type const&)> && validator = [] (value_type const&) { return true; } );
+// positional option
+// in order, required (except if last one is a list?)
+add_positional_option(value_type & save_place,      // myOptions.outputFile (std::string)
+                      std::function<bool(value_type const&)> && validator = [] (value_type const&) { return true; },
+                      std::string const & description
+                      );
 
-// optional, non-valued parameter (existance is true/false)
-addFlag(char const short_id,           // -f
-        std::string const & long_id,   // --fast
-        bool & save_place,             // myOptions.fastMode (bool)
-        );
+// non-valued option (existance is true/false)
+add_flag(char const short_id,            // -f
+         std::string const & long_id,    // --fast
+         bool & save_place,              // myOptions.fastMode (bool)
+         std::string const & description // "fast mode is switched on"
+         );
 
-// optional, valued parameter
-addParameter(char const short_id,          // -o
-             std::string const & long_id,  // --output
-             value_type & save_place,      // myOptions.outputFile (std::string)
-             std::function<bool(value_type const&)> && validator = [] (value_type const&) { return true; } );
-
+// valued option
+add_option(char const short_id,            // -o
+           std::string const & long_id,    // --output
+           value_type & save_place,        // myOptions.outputFile (std::string)
+           std::function<bool(value_type const&)> && validator = [] (value_type const&) { return true; },
+           std::string const & description // "give the name of an output file."
+           );
 ```
 
 `savePlace` would be an existing variable that also defines the type of the argument. `savePlace` can be set to a default value upon definition/creation / outside of the addArgument function.
