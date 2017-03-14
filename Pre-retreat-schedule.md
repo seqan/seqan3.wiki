@@ -42,3 +42,13 @@ Mo 13.03.
 Di 14.03. – Mi 15.03.
  * Final preparation of retreat, including detailed schedule
  * by Hannes and Rene and hopefully at least two volunteers
+
+## final TODOs
+
+  - [ ] create repositories
+  - [ ] update schedule
+  - [ ] final e-mail with link to new schedule, c++ resources, gcc7 requirement, CLA...
+  - [ ] extra email simon regarding sdsl, license change, header-only...
+  - [ ] set up linux ci with gcc7
+  - [ ] set 
+  
