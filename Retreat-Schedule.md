@@ -14,7 +14,7 @@ Time               | Plan
 17:15              | Workshop Boost Test [Marcel]
 18:00              | Workshop Doxygen [Jongkyu]
 19:00              | break
-20:00              | Dinner (Kitchen helpers: Enrico, Svenja)
+20:00              | Dinner (Kitchen helpers: Enrico, Svenja, Jongkyu)
 **MAR-21**  Tue    |
 09:00              | Breakfast
 10:00              | SeqAn3 in detail: modules, planned workgroups, syntax, schedules... [Rene(+Hannes)]
