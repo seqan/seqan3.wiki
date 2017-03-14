@@ -4,16 +4,15 @@ Time               | Plan
 **MAR-20**  Mon    |
 09:00              | Breakfast
 10:00              | Welcome by Knut and Schedule presentation by Hannes
-10:30              | Everyone gives a 10-15min introductory talk
+10:30              | Everyone gets a slide and 3-5min for introduction
+12:00              | Modern C++: 11/14/17 standards and supplements(concepts, ranges, gsl...)
 13:00              | Lunch
-14:00              | Modern C++: 11/14/17 standards and supplements(concepts, ranges, gsl...)
-16:30              | Coffee break
-17:00              | 3rd party libraries: SDSL [Simon]
-17:20              | 3rd party libraries: Boost [?]
-17:40              | 3rd party libraries: UmeSIMD [Marcel]
-18:00              | 3rd party libraries: Cereal [?]
-18:20              | Infrastructure: Documentation system (dox, doxygen or standardese) [Jongkyu?]
-18:40              | Infrastructure: Test system [?]
+14:00              | Workshop Modern C++ [Hannes]
+15:15              | Workshop SDSL [Simon]
+16:00              | Coffee break
+16:30              | Workshop Cereal [Christopher]
+17:15              | Workshop Boost Test [Marcel]
+18:00              | Workshop Doxygen [Jongkyu]
 19:00              | break
 20:00              | Dinner
 **MAR-21**  Tue    |
