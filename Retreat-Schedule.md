@@ -17,23 +17,22 @@ Time               | Plan
 20:00              | Dinner
 **MAR-21**  Tue    |
 09:00              | Breakfast
-10:00              | SeqAn3 in detail: modules, planned workgroups, syntax, schedules... [Rene+Hannes]
- --                | Possible WGs: infrastructure, alphabets, indexing, alignments, IO
+10:00              | SeqAn3 in detail: modules, planned workgroups, syntax, schedules... [Rene(+Hannes)]
 13:00              | Lunch
-14:00              | Work in WGs (at most 3-4 WGs in parallel)
+14:00              | **WG1** Alphabets and Containers **WG2** Basic IO (seq_io, tokenization...)
 19:00              | break
 20:00              | Dinner
 **MAR-22**  Wed    |
 09:00              | Breakfast
 10:00              | Presentation of WG results, feedback meeting, discussion of schedule/goals
-11:00              | Work in WGs
+11:00              | **WG1** Alphabets & Containers **WG2** Indexing & Search **WG3** alignments
 13:00              | Lunch
-14:00              | Work in WGs
+14:00              | WGs continued
 19:00              | break
 20:00              | Dinner
 **MAR-23**  Thu    |
 09:00              | Breakfast
-10:00              | Bigger feedback meeting, possibly creation of new/different WGs
+10:00              | Bigger feedback meeting, possibly creation of new/different WGs; or continued work in WGs if fast
 12:00              | Lunch
 13:00              | Social activity
 20:00              | Dinner
