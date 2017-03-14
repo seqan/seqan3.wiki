@@ -10,7 +10,7 @@ alph/nucl/dna4_container.hpp         // dna traits specialization; aliases for v
 alph/nucl/dna5.hpp                   // plus N
 alph/nucl/dna5_container.hpp
 
-alph/nucl/nucl16.hpp                  // full IUPAC code, U and T as distinct characters
+alph/nucl/nucl16.hpp                  // full IUPAC code (without gaps), U and T as distinct characters
 alph/nucl/nucl16_container.hpp
 
 alph/nucl/rna4.hpp                   // rna4 alphabet definition; alias from rna4 to rna; inherits dna4
