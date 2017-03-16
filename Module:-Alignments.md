@@ -231,3 +231,5 @@ align_and_then(exec_policy_t const & exec_policy,
 # The following gist shows an implementation of the configs and the parameter settings.
 
 https://gist.github.com/rrahn/aec7f42dfdb5c0dfc574b3a060628d9b
+
+https://gist.github.com/marehr/2b638e36e4526e0c195269025768fe06
