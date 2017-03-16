@@ -16,7 +16,9 @@ We also want to check how programming errors are shown to the user, because it i
 ## via inheritance
 
 <details><summary>Code (click to expand)</summary><p>
-```c++
+
+```C++
+
 #include <iostream>
 #include <type_traits>
 
@@ -74,7 +76,9 @@ int main()
 
     return 0;
 }
+
 ```
+
 </details>
 
 **Pro**:
@@ -99,7 +103,9 @@ doubleTheValue_object.cpp:45:6: note: in passing argument 1 of 'void print2(cons
 ## via templates and basic CRTP
 
 <details><summary>Code (click to expand)</summary><p>
+
 ```c++
+
 #include <iostream>
 #include <type_traits>
 #include <memory>
@@ -142,7 +148,9 @@ int main()
 
     return 0;
 }
+
 ```
+
 </details>
 
 **Pro**:
@@ -166,7 +174,9 @@ doubleTheValue_crtp.cpp:37:20: error: request for member 'doubleTheValue' in 'v'
 ## via template subclassing
 
 <details><summary>Code (click to expand)</summary><p>
+
 ```c++
+
 #include <iostream>
 #include <type_traits>
 #include <memory>
@@ -204,7 +214,9 @@ int main()
 
     return 0;
 }
+
 ```
+
 </details>
 
 **Pro**:
@@ -234,7 +246,9 @@ doubleTheValue_templatesubclassing.cpp:32:17: note:   mismatched types 'const Nu
 ## via SFINAE
 
 <details><summary>Code (click to expand)</summary><p>
+
 ```c++
+
 #include <iostream>
 #include <type_traits>
 
@@ -268,7 +282,9 @@ int main()
 
     return 0;
 }
+
 ```
+
 </details>
 
 **Pro**:
@@ -300,7 +316,9 @@ doubleTheValue_sfinae.cpp:19:77: note: invalid template non-type parameter
 ## via concepts
 
 <details><summary>Code (click to expand)</summary><p>
+
 ```c++
+
 #include <iostream>
 #include <type_traits>
 
@@ -337,7 +355,9 @@ int main()
     return 0;
 }
 ```
+
 </details>
+
 
 **Pro**:
 * we don't need any kind of template or object wrapper, we work directly on the types
