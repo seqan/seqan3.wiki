@@ -3,6 +3,10 @@
 
 ## Draft
 
+Right now, the draft does not work, as it is not possible to initialise a constexpr vector. No such constructor.
+Either we use a tuple or remove the constexpr, as it has anyway no benefit here.
+Or maybe we can use boost::hana?
+
 align_file_out.hpp:
 ```c++
 #pragma once
