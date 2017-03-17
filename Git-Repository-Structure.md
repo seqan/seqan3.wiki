@@ -20,7 +20,48 @@ Apps go wherever they want to, completely unrelated.
 # seqan/seqan3-test
 
 The idea is to add seqan3 as a submodule to the seqan3-test repo. 
-There will also be a submodule to either google test or boost test GitHub page.
+There will also be a submodule to either google test or boost test.
+It turned out, that decoupling the tests from the source through different git repositories can lead to substantial damage and nightmares of conflict resolutions.
+The better approach would be to develop tests and sources together in one repository.
+Here is the proposed structure of the repositories:
+
+```
+seqan/seqan3/
+            - include/
+                     - seqan3/...   [**our headers**]
+                     - sdsl/...     [**sdsl submodule/subtree?**]
+                     - cereal/...   [**cereal submodule/subtree?**]
+                     - range-v3/... [**range-v3 submodule/subtree?**]
+            - tests/...             [**unit tests**]
+            - CMakeLists.txt
+            - CHANGELOG.md
+            - CONTRIBUTING.md
+            - LICENSE
+            - README.md
+```
+or 
+```
+seqan/seqan3/
+            - contrib/ 
+                     - sdsl/...     [**sdsl submodule/subtree?**]
+                     - cereal/...   [**cereal submodule/subtree?**]
+                     - range-v3/... [**range-v3 submodule/subtree?**]
+            - include/seqan3/...    [**our headers**]
+            - tests/...             [**unit tests**]
+            - CMakeLists.txt
+            - CHANGELOG.md
+            - CONTRIBUTING.md
+            - LICENSE
+            - README.md
+```
+
+The first structure makes somewhat clear, that we are using these submodules as hard requirements, so seqan3 won't be functioning without these headers.
+The second structure makes more clear, that we require some contributions from other sites, but our include only focus on seqan code.
+At the moment I would prefer the former one.
+
+
+
+
 But with this structure we need to establish a new Git workflow, which is going to be explained here.
 
 Every developer has to fork the seqan3 repository and the seqan3-test repository into their own organisation.
@@ -65,4 +106,3 @@ git checkout -b feature/my_feature my_origin/develop
 
 We give the feature branch the same name as we used for the test case.
 When the feature is ready and the tests pass, we can create a new pull request against the repository.
-
