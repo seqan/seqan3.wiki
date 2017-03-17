@@ -55,15 +55,31 @@ seqan/seqan3/
             - README.md
 ```
 
-The first structure makes somewhat clear, that we are using these submodules as hard requirements, so seqan3 won't be functioning without these headers.
-The second structure makes more clear, that we require some contributions from other sites, but our include only focus on seqan code.
-At the moment I would prefer the former one.
+The first structure makes somewhat clear, that we are using these submodules as hard requirements, so seqan3 won't be functioning properly without these projects.
+The second structure makes more clear, that we require some contributions from other sites, but our include only focus on seqan code. At the moment I tend to use the first structure.
 
+Now the question whether to use git submodule or git subtree.
+The pro's and con's are very subtle I think, but here is my reasoning for git submodules rather than git subtrees.
+From the user handling and simplicity I would prefer the git subtree version, but the biggest issue is that we will copy the entire repository with all the clutter utility stuff, that we just wanted to get rid off.
+So if we can assume, that we merely pull changes from the contrib repos, and do not much of upstream contribution, than we are quite save with the submodule structure. The only downside is, that people have to clone it with `--recursive` flag, but I think we can stand that, since most people can use one of the system's package manager to install seqan and then they don't have to worry about the dependencies not pulled completely.
 
+Now let's see how we could structure the seqan3-test repository.
+```
+seqan/sean3-test/
+                - google-test [**submodule**]
+                - seqan3      [**submodule**]
+                - seqan3-util [**submodule**] 
+                - CMakeLists.txt
+                - CHANGELOG.md
+                - CONTRIBUTING.md
+                - LICENSE
+                - README.md
+```
 
+seqan3-util comes with all the build system stuff and cmake-config files, which will also be used by the applications pulling in seqan3 as a submodule. Hence we can externalise it into a separate repository.
+In addition we pull the test framework. In this case the google-test, which is first build as static library and then linked against when building the test cases.
 
-But with this structure we need to establish a new Git workflow, which is going to be explained here.
-
+### old (maybe reuse it for some other stuff)
 Every developer has to fork the seqan3 repository and the seqan3-test repository into their own organisation.
 Then the seqan3-test repository has to be cloned with the --recursive flag.
 ```console
