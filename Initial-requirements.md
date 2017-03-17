@@ -32,3 +32,6 @@ SeqAn3 will not work without:
 * zlib + boost-iostreams [**not header-only**]
 * bzip2 + boost-iostreams [**not header-only**]
 
+### test dependencies 
+
+* building shared lib for google test and then link tests agains this lib. [**part of seqan3-test**]
