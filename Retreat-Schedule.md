@@ -12,13 +12,13 @@ Time               | Plan
 16:00              | Coffee break
 16:30              | Workshop Cereal [Christopher]
 17:15              | Workshop Boost Test [Marcel]
-18:00              | Workshop Doxygen [Jongkyu]
 19:00              | break
 20:00              | Dinner (Kitchen helpers: Enrico, Svenja, Jongkyu)
 **MAR-21**  Tue    |
 09:00              | Breakfast
-10:00              | SeqAn3 in detail: modules, planned workgroups, syntax, schedules... [Rene(+Hannes)]
-12:00              | SeqAn 2 roadmap: planning of individual sessions (what is left to do? Current projects)
+10:00              | Workshop Doxygen [Jongkyu]
+10:40              | SeqAn3 in detail: modules, planned workgroups, syntax, schedules... [Rene(+Hannes)]
+12:30              | SeqAn 2 roadmap: planning of individual sessions (what is left to do? Current projects)
 13:00              | Lunch
 14:00              | **WG1** Alphabets and Containers **WG2** Basic IO (seq_io, tokenization...)
 18:00              | break
@@ -26,7 +26,7 @@ Time               | Plan
 **MAR-22**  Wed    |
 09:00              | Breakfast
 10:00              | Presentation of WG results, feedback meeting, discussion of schedule/goals
-11:00              | **WG1** Alphabets & Containers **WG2** Indexing & Search **WG3** alignments
+11:00              | **WG1** Alphabets cont. or Arg_parser **WG2** Indexing & Search **WG3** alignments
 13:00              | Lunch
 14:00              | WGs continued
 18:00              | break
