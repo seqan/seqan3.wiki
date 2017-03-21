@@ -17,8 +17,7 @@ Time               | Plan
 **MAR-21**  Tue    |
 09:00              | Breakfast
 10:00              | Workshop Doxygen [Jongkyu]
-10:40              | SeqAn3 in detail: modules, planned workgroups, syntax, schedules... [Rene(+Hannes)]
-12:30              | SeqAn 2 roadmap: planning of individual sessions (what is left to do? Current projects)
+11:00              | SeqAn3 in detail: modules, planned workgroups, syntax, schedules... [Rene(+Hannes)]
 13:00              | Lunch
 14:00              | **WG1** Alphabets and Containers **WG2** Basic IO (seq_io, tokenization...)
 18:00              | break
