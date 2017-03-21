@@ -1,7 +1,7 @@
 # Module Session
 
 - [ ] test/implementation for sequence_file_in.cpp        [ME,SM]
-- [ ] test/implementation for sequence_file_out.cpp       []
+- [ ] test/implementation for sequence_file_out.cpp       [KN]
 - [ ] definition of sequence_file_concept in sequence_file_format.hpp [JW, GU]
 - [ ] implementation of sequence_file_format_fasta.hpp  [TD, JK]
 - [ ] copy/implement the tokenisation from seqan2 [RR]
@@ -27,11 +27,11 @@ io/sequence/sequence_file_format_bam.hpp     // seq_file_in_formats_bam
 # Description
 
 The `seq_file_in` is data structure that regular users interact with. They instantiate an object of this type with a path to a file and internally the correct format is selected from the file's extension (this is done via `std::variant`).
-They can then call the `.write(seq, id, qual)` member of the `seq_file_in` to read either a single record or multiple records (requires container-of-container concept) in to the provided out-parameters. The write-call is forwarded to the actual implementation in the selected format via tag-dispatching through `std::visit`.
+They can then call the `.read(seq, id, qual)` member of the `seq_file_in` to read either a single record or multiple records (requires container-of-container concept) in to the provided out-parameters. The write-call is forwarded to the actual implementation in the selected format via tag-dispatching through `std::visit`.
 
 The user may change the input stream type by providing their own traits type that must satisfy the `seq_file_in_traits_concept`. The traits type also contains the list of valid formats. In case the user wants to restrict the allowed formats that can just reduce the definition of the variant accordingly.
 
-If the user (or a library developer) wants to add a new format that just need to make sure that the format satisfies the `seq_file_in_formats_concept` and add it to the abovementioned variant.
+If the user (or a library developer) wants to add a new format that just need to make sure that the format satisfies the `seq_file_in_formats_concept` and add it to the above mentioned variant.
 
 Output accordingly.
 
