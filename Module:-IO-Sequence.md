@@ -2,23 +2,23 @@
 
 - [ ] test/implementation for sequence_file_in.cpp        [ME,SM]
 - [ ] test/implementation for sequence_file_out.cpp       []
-- [ ] definition of sequence_file_concept in sequence_file_format.hpp [JW, GU]
+- [ ] definition of sequence_file_concept in sequence_file_format.hpp []
 - [ ] implementation of sequence_file_format_fasta.hpp  [TD, JK]
 - [ ] copy/implement the tokenisation from seqan2 [RR]
 
 # Layout
 
 ```
-io/seq.hpp                            // meta-header
-io/seq/seq_file_in.hpp                // seq_file_in, seq_file_in_traits_concept, seq_file_default_traits
-io/seq/seq_file_in_format.hpp         // seq_file_in_formats_concept
-io/seq/seq_file_in_format_fasta.hpp   // seq_file_in_formats_fasta
-io/seq/seq_file_in_format_fastq.hpp   // seq_file_in_formats_fastq
-io/seq/seq_file_in_format_embl.hpp    // seq_file_in_formats_embl
-io/seq/seq_file_in_format_genbank.hpp // seq_file_in_formats_genbank
-io/seq/seq_file_in_format_raw.hpp     // seq_file_in_formats_raw
-io/seq/seq_file_in_format_sam.hpp     // seq_file_in_formats_sam
-io/seq/seq_file_in_format_bam.hpp     // seq_file_in_formats_bam
+io/sequence.hpp                              // meta-header
+io/sequence/sequence_file_in.hpp             // seq_file_in, seq_file_in_traits_concept, seq_file_default_traits
+io/sequence/sequence_file_format.hpp         // seq_file_in_formats_concept
+io/sequence/sequence_file_format_fasta.hpp   // seq_file_in_formats_fasta
+io/sequence/sequence_file_format_fastq.hpp   // seq_file_in_formats_fastq
+io/sequence/sequence_file_format_embl.hpp    // seq_file_in_formats_embl
+io/sequence/sequence_file_format_genbank.hpp // seq_file_in_formats_genbank
+io/sequence/sequence_file_format_raw.hpp     // seq_file_in_formats_raw
+io/sequence/sequence_file_format_sam.hpp     // seq_file_in_formats_sam
+io/sequence/sequence_file_format_bam.hpp     // seq_file_in_formats_bam
 
 
 + the whole thing for seq_file_out
