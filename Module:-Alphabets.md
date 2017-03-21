@@ -49,6 +49,7 @@ alph/translation.hpp            // code for translating nucl -> amino acid
 * there will be an alias from `dna4` to `dna` and `rna4` to `rna`
 * quality is an independent alphabet (likely won't be implemented during the retreat)
 * there will be a `compound_alphabet` concept, where a character can consist of multiple characters, e.g. `dna5` and `phred`; by default this will use two bytes, but bit-compressing containers may/shall compress this to less than a byte
+* Behavior of Iupac wildcards (e.g., N matches or mismatches {A,C,G,T}) will be controlled by a comparison functor to be provided (optionally) to algorithms (for alignment or pattern matching). 
 * we support general containers like `std::vector`. `std::string` will work, but only in a limited fashion (and isn't recommended)
 
 
@@ -89,7 +90,7 @@ con:
 
 ### result
 
-we decided on the rank approach for performance reasons.
+We decided on the rank approach for performance reasons. If required, char-like-approach alphabets can be added later on.
 
 ## Prototype implementation
 
