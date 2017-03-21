@@ -15,9 +15,10 @@
 
 # Session
 
-[Slides](https://github.com/cpockrandt/seqan3/wiki/cppsession_traits_vs_metafunctions.pdf)
+[Slides](https://github.com/seqan/seqan3/wiki/cppsession_traits_vs_metafunctions.pdf)
 
 <details><summary>Solution to task</summary><p>
+
 ```c++
 #include <string>
 #include <iostream>
