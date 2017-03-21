@@ -2,7 +2,7 @@
 
 - [ ] test/implementation for sequence_file_in.cpp        [ME,SM]
 - [ ] test/implementation for sequence_file_out.cpp       []
-- [ ] definition of sequence_file_concept in sequence_file_format.hpp []
+- [ ] definition of sequence_file_concept in sequence_file_format.hpp [JW, GU]
 - [ ] implementation of sequence_file_format_fasta.hpp  [TD, JK]
 - [ ] copy/implement the tokenisation from seqan2 [RR]
 
