@@ -47,3 +47,5 @@ class my_fm : public rev_fm_index
 * traits vs. inheritance
 * complete concept example above
 * which iterators do we want/need?
+
+https://gist.github.com/cpockrandt/36bf5f6a3eaba704880ddebd102f4a4e
