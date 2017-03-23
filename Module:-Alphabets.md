@@ -95,3 +95,34 @@ We decided on the rank approach for performance reasons. If required, char-like-
 ## Prototype implementation
 
 * https://gist.github.com/h-2/e809f560fd9433d7cc02d2b220788f81
+
+
+## translation
+
+```c++
+
+enum struct translation_frames : uint8_t
+{
+
+
+};
+
+enum struct genetic_code : uint8_t
+{
+
+
+};
+
+void translate(output, input);
+
+template <typename execution_policy_type,
+          typename output_type,
+          typename input_type>
+    requires sequence_concept<output> && std::is_same_v<typename output::value_type, aa27>
+void translate(execution_policy, output, input, genetic_code, frames);
+
+void translate(execution_policy, ...)
+{
+    translate(...);
+}
+```
