@@ -4,7 +4,7 @@
 - [ ] Implement the aligned_sequence_linear_access -> former seqan2::ArrayGaps
 - [ ] Implement the aligned_sequence_logarithmic_access -> former seqan2::AnchorGaps
 - [ ] Implement the aligned_sequence_constant_access -> requires sdsl [optional]
-- [ ] Implement the alignment data structure
+- [x] Implement the alignment data structure (Jörg)
 - [ ] Implement the static/dynamic configuration model
 - [ ] Implement the new public align interface
 
