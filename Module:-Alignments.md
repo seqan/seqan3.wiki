@@ -3,7 +3,7 @@
 - [ ] Implement the aligned_sequence_concept - use SeqAn2 Gaps as a baseline and discuss needed interfaces.
 - [ ] Implement the aligned_sequence_linear_access -> former seqan2::ArrayGaps
 - [ ] Implement the aligned_sequence_logarithmic_access -> former seqan2::AnchorGaps
-- [ ] Implement the aligned_sequence_constant_access -> requires sdsl [optional]
+- [ ] Implement the aligned_sequence_constant_access -> requires sdsl [optional] (Marie)
 - [x] Implement the alignment data structure (Jörg)
 - [ ] Implement the static/dynamic configuration model
 - [ ] Implement the new public align interface
