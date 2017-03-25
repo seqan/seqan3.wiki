@@ -12,6 +12,7 @@ Let us use define classes with zero or more template parameters or functions wit
 So let's start with implementing a generic zip iterator, which allows us to zip multiple iterators into one and to simultaneously iterate over a set of containers in one iteration loop.
 
 <details><summary>Template code (click to expand)</summary><p>
+
 ```c++
 #include <iostream>
 #include <vector>
@@ -42,6 +43,7 @@ int main()
     return 0;
 }
 ```
+
 </p></detail>
 
 In this code example we defined a class **zip_iterator**, which can take 1 ore more iterator types.
@@ -50,6 +52,7 @@ The STL already gives us a data structure, which can hold 0 or more elements of 
 However, the creation of the zipper is quite tedious, as we have to specify all template arguments, this zipper should be apply for. So we implement a utility function, called _zip_ similar to make_tuple, to not worry about the types that are stored in the zipper.
 
 <details><summary>Template code (click to expand)</summary><p>
+
 ```c++
 ...
 
@@ -70,12 +73,14 @@ int main()
     return 0;
 }
 ```
+
 </p></detail>
 
 Ok, now we have a generic zipper that can hold one or more iterators.
 Now let's start implementing the iteration. We will start with the ++operator.
 
 <details><summary>Template code (click to expand)</summary><p>
+
 ```c++
 ...
 
@@ -108,6 +113,7 @@ int main()
     return 0;
 }
 ```
+
 </p></detail>
 
 When we call `++` we somehow need to access all the elements in the tuple and increment the contained iterator.
@@ -127,6 +133,7 @@ Now we are going to implement multiple operators on the zip iterator. Since we w
 In the same fashion we can now implement the --operator.
 
 <details><summary>Template code (click to expand)</summary><p>
+
 ```c++
 ...
 
@@ -182,11 +189,13 @@ int main()
     return 0;
 }
 ```
+
 </p></detail>
 
 Implementing the comparison operators is fairly easy:
 
 <details><summary>Template code (click to expand)</summary><p>
+
 ```c++
 ...
 
@@ -220,12 +229,14 @@ int main()
     return 0;
 }
 ```
+
 </p></detail>
 
 The last trick is to print the elements, for which we need to implement the `*operator`.
 Therefor, we write a second helper function which we call `apply`. This function invokes a callable and passes all elements of the tuple as a parameter.
 
 <details><summary>Template code (click to expand)</summary><p>
+
 ```c++
 
 namespace impl
@@ -396,4 +407,5 @@ int main()
 	return 0;
 }
 ```
+
 </p></detail>
