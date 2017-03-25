@@ -18,6 +18,7 @@ Roughly speaking Ranges and views do what `seqan::Infix` and `seqan::ModifiedStr
 
 <details><summary>Template code (click to expand)</summary>
 <p>
+
 ```c++
 #include <iostream>
 #include <range/v3/all.hpp>
@@ -58,6 +59,7 @@ int main()
     return 0;
 }
 ```
+
 </p></detail>
 
 Solution:
@@ -103,11 +105,13 @@ int main()
     return 0;
 }
 ```
+
 </p></details>
 
 ## Task 2: Translation
 
 <details><summary>Template code (click to expand)</summary><p>
+
 ```c++
 #include <iostream>
 #include <range/v3/all.hpp>
@@ -160,9 +164,11 @@ int main()
     return 0;
 }
 ```
+
 </p></detail>
 
 <details><summary>Solution (click to expand)</summary><p>
+
 ```c++
 #include <iostream>
 #include <range/v3/all.hpp>
@@ -223,10 +229,12 @@ int main()
     return 0;
 }
 ```
+
 </p></detail>
 
 
 <details><summary>Solution 6-frame translation in view-of-views (click to expand)</summary><p>
+
 ```c++
 #include <iostream>
 #include <range/v3/all.hpp>
@@ -327,9 +335,11 @@ int main()
     return 0;
 }
 ```
+
 </p></detail>
 
 The last code generates:
+
 ```
 [[T,F,M,F,T,X],[R,L,C,L,R],[V,Y,V,Y,X],[T,*,T,*,T,X],[R,K,H,K,R],[V,N,I,N,X]]
 [[T,*,R,H,T,X],[L,S,G,I,R],[L,A,A,Y,X],[T,*,A,A,K,X],[R,K,P,L,S],[V,S,R,*,X]]
