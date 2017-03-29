@@ -1,21 +1,46 @@
-[[OLD_HOME]]
 
 
-# Code Guide
+# General information
 
-  * [[Introduction]] to SeqAn3
-  * Modern C++
-    * [[C++17]] -- a small guide to modern C++
-    * [[Ranges]] -- a small guide to C++ Ranges
-    * [[Concepts TS]] -- a small guide to C++ Concepts
-  * [[Code Style]] -- purely cosmetic rules
-  * Writing [[Classes and Concepts]]
-  * Writing [[Free functions and metafunctions]]
+* [[Modern Cpp]] recommended reading and video links
+* [[CppSessions]]
+* [[Pre-retreat schedule]]
+* [[Retreat Schedule]]
 
-# Infrastructure
+* [[SDSL|SDSL-Analysis]]
 
-  * The [[Git repositories]] -- what to find where
-  * The [[Git workflow]] -- how to create commits and pull requests
-  * The [[Contributor License Agreement]]
-  * [[Continuous Integration]]
+# Draft documents and design proposals
+
+## Meta
+
+* [[Git Repository Structure]]
+* [[File Naming and include conventions]]
+* [[Initial requirements]] (dependencies, compilers, platforms)
+
+## Code general
+
+* [[General Design Changes]]
+* [[Style-Guide]]
+* [[Namespaces]]
+* [[Classes and Structs]]
+* [[Function parameters]]
+* [[Thread Safety]]
+* [[Exceptions]]
+
+
+## Modules
+
+* [[Argument Parser|Module:-Argument-Parser]] `seqan3/arg_parse`
+* [[Alphabets|Module:-Alphabets]] `seqan3/alph`
+* [[Containers|Module:-Containers]] `seqan3/containers`
+* [[Alignments|Module:-Alignments]] `seqan3/align`
+* [[Indexes|Module:-Indexes]] `seqan3/index`
+* Input/Output `seqan3/io`
+  * [[IO-General|Module:-IO-General]] (filesystem, compression...)
+  * [[IO-Sequence|Module:-IO-Sequence]] (fasta, fastq...)
+  * [[IO-Alignments|Module:-IO-Alignments]] (sam, bam, blast, ...)
+  * [[IO-RNA-Structure|Module:-IO-RNA-Structure]]
+
+Drafts for new modules:
+* [[Align module]]
 
