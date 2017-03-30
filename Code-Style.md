@@ -128,6 +128,8 @@ In some cases you need headers only in DEBUG mode, e.g. when `static_assert`ing 
   * `namespace seqan3::action`: seqan-defined actions
   * `namespace seqan3::view`: seqan-defined views
   * `namespace std`: overloads of `std::` functions like  `std::begin` (rarely)
+  * nothing should be in the global namespace
+  * never have `using namespace ...` in a header file
 
 ## Syntax
 
@@ -141,18 +143,22 @@ In some cases you need headers only in DEBUG mode, e.g. when `static_assert`ing 
 ```c++
 namespace seqan3::detail
 {
-    void my_non_public_function()
-    {
-        // ...
-    }
+
+void my_non_public_function()
+{
+   // ...
+}
+
 } // namespace seqan3::detail 
 
 namespace seqan3
 {
-    void my_public_function()
-    {
-        detail::my_non_public_function();
-        // ...
-    }
+
+void my_public_function()
+{
+    detail::my_non_public_function();
+    // ...
+}
+
 } // namespace seqan3
 ```
