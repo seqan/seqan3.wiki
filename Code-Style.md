@@ -5,7 +5,7 @@ TODO TOC
 Our C++ style has some similarites to the [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html), but with some differences. The only major changes from SeqAn2 are the switch to snake case and some things related to modern C++.
 
 Some of the notable decisions:
-  * indent is 4 characters, **no tabs**
+  * indent is 4 characters, **no tabs**; always indent, except for namespaces
   * every `{` on it's own newline
   * we use `snake_case` for everything
      * always in **lower case**, except for:
@@ -115,3 +115,44 @@ TODO
 In some cases you need headers only in DEBUG mode, e.g. when `static_assert`ing a concept. In these cases you may include the header inside the DEBUG block, but only if this actually improves readability of the file.
 
 *10 different DEBUG block which each include different headers **do not** improve readability, in this case please move everything to an extra `_detail.hpp`.*
+
+# Namespaces
+
+## SeqAn namespaces
+
+
+  * `namespace seqan3`: everything, except the following exceptions
+  * `namespace seqan3::detail`: all free/global functions, metafunctions, static variables and class definitions that are considered implementation detail and **not part of the API**
+    * if you write lot's of code that is specific to a module or file and may collide with other implementations, you can create sub-namespaces under `detail`
+  * `namespace seqan3::literals`: seqan-defined literals
+  * `namespace seqan3::action`: seqan-defined actions
+  * `namespace seqan3::view`: seqan-defined views
+  * `namespace std`: overloads of `std::` functions like  `std::begin` (rarely)
+
+## Syntax
+
+  * braces go on newline
+  * closing braces shall be documented
+  * there is no indention!
+  * for better readability and because we don't indent, nested namespaces are not declared inside parent, but separately and with full name
+
+## Example
+
+```c++
+namespace seqan3::detail
+{
+    void my_non_public_function()
+    {
+        // ...
+    }
+} // namespace seqan3::detail 
+
+namespace seqan3
+{
+    void my_public_function()
+    {
+        detail::my_non_public_function();
+        // ...
+    }
+} // namespace seqan3
+```
