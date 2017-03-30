@@ -8,9 +8,11 @@
     * [[C++17]] -- a small guide to modern C++
     * [[Ranges]] -- a small guide to C++ Ranges
     * [[Concepts TS]] -- a small guide to C++ Concepts
-  * [[Code Style]] -- purely cosmetic rules
-  * Writing [[Classes and Concepts]]
-  * Writing [[Free functions and metafunctions]]
+  * [[Headers and Namespaces]] -- structuring your file
+  * [[Spacing, Indention and Alignment]]
+  * [[Functions and Metafunctions]]
+  * [[Classes and Structs]]
+  * [[Dynamic and Static Polymorphism]]
 
 # Infrastructure
 
