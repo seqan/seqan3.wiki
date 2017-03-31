@@ -18,6 +18,9 @@
 
   * The [[Git repositories]] -- what to find where
   * The [[Git workflow]] -- how to create commits and pull requests
-  * The [[Contributor License Agreement]]
-  * [[Continuous Integration]]
+  * The [[Contributor License Agreement]] -- you need to sign this
+  * [[Continuous Integration]] -- how it works
+  * Writing [[Documentation]]
+  * Writing [[Tests]]
+
 
