@@ -126,7 +126,7 @@ struct aglais_urticae
     void eat()
     {
         // delegate to state's eat()
-        std::visit([] (auto s) { s.eat(); }, state);
+        std::visit([] (auto & s) { s.eat(); }, state);
     }
 };
 ```
