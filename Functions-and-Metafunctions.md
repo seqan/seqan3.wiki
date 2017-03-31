@@ -35,6 +35,8 @@ Reasons:
   * out-parameters
     1. Since C++17 there is guaranteed copy elision on return values so we don't need to worry about it and just return. There are also so called structured bindings to easily access the return values.
 
+## Function argument order
+
 ## Function templates
 
 TODO constrain as strongly as possible
