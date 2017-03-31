@@ -1,3 +1,37 @@
+# Preface
+
+In SeqAn3 differentiate between the following groups of class types:
+  1. **aggregate POD class types*:
+    * satisfy both the [PODType](http://en.cppreference.com/w/cpp/concept/PODType) definition and support [aggregate initialization](http://en.cppreference.com/w/cpp/language/aggregate_initialization)
+    * denoted by the `struct` keyword
+    * no constructor/destructor definitions at all
+    * data members should be prefixed with `_` to mark them as "private"
+    * data members writable through aggregate initialization, assignment operator and/or setter functions
+    * data members readable through structured bindings and/or getter functions
+  2. **non-aggregate POD class types**:
+    * satisfies the [PODType](http://en.cppreference.com/w/cpp/concept/PODType) definition, but doesn't support [aggregate initialization](http://en.cppreference.com/w/cpp/language/aggregate_initialization)
+    * denoted by the `class` keyword
+    * should have the rule-of-six constructors/destructors/assignment-ops **explicitly defaulted**
+    * has additional constructors
+    * data members should be prefixed with `_` to mark them as "private"
+    * data members writable through constructors, assignment operators and/or setter functions
+    * data members readable through getter functions
+  3. ``non POD class types``:
+    * everything else that stores data
+    * should explicitly declare rule-of-six constructors/destructors/assignment-ops (can explicitly default or delete)
+    * denoted by the `class` keyword
+    * data members should usually be `protected` or `private` (don't need to be prefixed then)
+    * data members writable through constructors, assignment operators and/or setter functions
+    * data members readable through getter functions
+
+In addition there are constructs implemented as classes that don't store data:
+  1. **certain metafunctions**:
+    * see [[Functions and Metafunctions]]
+  2. **traits types**:
+    * only contain other type declarations and `static const` / `static constexpr` data members
+    * used to specialize the behaviour of other non POD class types
+    * denoted by `struct` keyword and a `_traits` suffix in the name
+
 # General Design
 
 POD/Aggregate preferred (shall be `struct`, otherwise shall be `class` and always specify rule of 5/6 constructors (ok to `= default` or `= deleted`, but always make explicit).
