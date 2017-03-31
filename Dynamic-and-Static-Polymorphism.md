@@ -70,10 +70,15 @@ int main()
 ```
 
 * we define two animals: `turtle` and `wolf`
+  * note that these are distinct and totally independent types, they don't inherit from anything and they don't specialize a common template
+  * you *may* still do either (to save writing some code), but it is orthogonal to the matter of specialization
 * we define two concepts: `is_animal` and `is_dangerous_animal`
-* both animals fulfill both concepts (although they don't need to know about it)
+  * the first concept is a subset of the other so the second is regarded as "more constrained"
+  * the concepts describe the requirements for types, but the types themselves have no "knowledge" of the concepts
 * we define an algorithm `scare` that works on all animals, but has special consequences for some
-* the choice of function happens at compile time
+* the degree of specialization (choice of function) happens at compile time
+* see [[C++ Concepts]] for more details
+
 
 ## General notes
 
@@ -81,4 +86,49 @@ When you model an algorithm as a free function it is likely that it has some req
 
 Check whether there are concepts that model these requirements, and if yes, apply them to your template arguments as requirements. If you can provide specialized (faster?) implementations of your algorithm, e.g. for random access ranges in addition to regular forward ranges, do so.
 
- decide on the possible input parameters
+If there are not yet concepts that model these requirement, create your own.
+
+# Dynamic Polymorphism
+
+In some cases you need to decide at run-time between two type interfaces. In SeqAn3 we use tag-dispatching to implement this behaviour. With the help of `std::variant` and `std::visit` this is quite easy.
+
+## Example
+
+
+```c++
+struct caterpillar_state
+{
+    void eat()
+    {
+        // eat leaves
+    }
+};
+
+struct butterfly_state
+{
+    void eat()
+    {
+        // eat pollen
+    }
+};
+
+struct aglais_urticae
+{
+    // start off as caterpillar
+    std::variant<caterpillar_state, butterfly_state> state{caterpillar_state{}};
+
+    void morph()
+    {
+        if (state.index == 0)
+            state = butterfly_state{};
+    }
+
+    void eat()
+    {
+        // delegate to state's eat()
+        std::visit([] (auto s) { s.eat(); }, state);
+    }
+};
+```
+
+TODO describe
