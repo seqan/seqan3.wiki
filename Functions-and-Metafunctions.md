@@ -30,6 +30,8 @@ Reasons:
     1. If you plan on copying the argument inside your function, you should instead copy it in the signature, because this enables usage of the move-constructor, saving the copy operation if the function is passed a temporary. It also eases writing exception-safe code. [See also the [copy and swap idiom](http://stackoverflow.com/a/3279616)]
     2. The specified types are smaller than references.
     3. Don't copy, since you don't have to; use `const` protection, because you can.
-    4. Since the type before the `&&` is subject to type deduction, the type is not an [rvalue reference](http://en.cppreference.com/w/cpp/language/reference#Rvalue_references), but a [forwarding reference](http://en.cppreference.com/w/cpp/language/reference#Forwarding_references). This implies that it can resolve to `&`, `&&` and also `const &` which is the most generic form and works also for objects that are not `const`-iterable like certain ranges.
+    4. Since the type before the `&&` is subject to type deduction, the type is not an [rvalue reference](http://en.cppreference.com/w/cpp/language/reference#Rvalue_references), but a [forwarding reference](http://en.cppreference.com/w/cpp/language/reference#Forwarding_references). This implies that it can resolve to `&`, `&&` and also `const &` so it is more generic than only `const &`. This is especially important for objects that are not `const`-iterable like certain ranges.
     5. If you are not going to use an argument's value, omit the variable to enable compiler optimization.
+  * out-parameters
+    1. Since C++17 there is guaranteed copy elision on return values so we don't need to worry about it and just return. There are also so called structured bindings to easily access the return values.
 
