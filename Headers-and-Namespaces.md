@@ -1,37 +1,3 @@
-TODO TOC
-
-# Short version
-
-Our C++ style has some similarites to the [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html), but with some differences. The only major changes from SeqAn2 are the switch to snake case and some things related to modern C++.
-
-Some of the notable decisions:
-  * indent is 4 characters, **no tabs**; always indent, except for namespaces
-  * every `{` on it's own newline
-  * we use `snake_case` for everything
-     * always in **lower case**, except for:
-     * `enum` values, and macros (which are used very rarely) in all-caps
-  * maximum width of a line is 120 characters
-  * align things if it makes code more readable
-
-Here is a basic example that already covers a lot of the rules:
-
-```c++
-
-struct my_class
-{
-    uint32_t my_member{7};
-    uint32_t my_member2;
-};
-
-template <typename input_type>
-    requires input_range_concept<input_type>
-inline void my_lex_compare(input_type && left, input_type && right)
-{
-    for (auto && elem
-}
-TODO
-```
-
 # Header Files
 
 ## General notes
