@@ -16,6 +16,7 @@ Some basic rules:
   * comparison `==`, `!=`, `<`, `>`, `<=`, `>=` always a space before, always a newline or space after
   * bitshift/stream `<<`, `>>` – always a space before, always a newline or space after 
   * subscript `[`, `]` never a space before either, never a space after `[`
+  * references `&`, `&&` – always a space before, always a space after (unless variable omitted in function decleration)
 
 Parenthesis `(` and `)`:
   * do not use for casts, use c++ style casts instead (usually `static_cast<>()`)
@@ -46,6 +47,7 @@ General:
 ```c++
 // brace-initialize, don't use =
 int i{7};
+int & k{i};
 float f{4.5};
 
 // assignment
