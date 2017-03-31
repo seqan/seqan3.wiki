@@ -1,6 +1,7 @@
 # Indention, general formatting
 
   * always indent by **four spaces**, no tabs allowed
+     * indention larger than four may be used to achieve alignment (sse below)
   * indent every scope, except namespaces
   * always place opening brace on newline
   * no trailing whitespaces. EVER.
@@ -12,10 +13,96 @@ Some basic rules:
   * semicolon, comma `;`, `,`  – never a space before, always a newline or space after
   * arithmetic `+`, `-`, `*`, `/` – always a space before, always a newline or space after
   * logical `&&` `||` – always a space before, always a newline or space after (do not use alternative `and`, `or`)
+  * comparison `==`, `!=`, `<`, `>`, `<=`, `>=` always a space before, always a newline or space after
   * bitshift `<<`, `>>` – always a space before, always a newline or space after 
   * subscript `[`, `]` never a space before either, never a space after `[`
-  
-Paranthesis `(` and `)`:
+
+Parenthesis `(` and `)`:
   * do not use for casts, use c++ style casts instead (usually `static_cast<>()`)
   * do not use for initialization, use brace-initialization instead `{}`
-  * `for`, `if`, `while` – space between keyword and `(`, no space after `(`; no space before, newline after `)`
+  * `for`, `if`, `while`
+    * space between keyword and `(`, no space after `(`
+    * no space before `)`, newline after `)`
+  * function declarations, definitions and call – no space before, no space after `(`
+
+# Braces
+
+General:
+  * opening braces always go on beginning of new line
+    * only exception: tiny lambdas that completely fit into one line (including e.g. surrounding function)
+  * always lead to indention of contents, except for namespaces
+  * empty bodies can be closed on the same line as opening
+  * otherwise the closing brace goes on a newline as well
+  * always balance braces, i.e. 
+
+# Functions
+
+General:
+  * use return type auto, only if it actually improves readability
+  * use trailing return type only when strictly necessary
+
+Spacing (independent of deceleration, definition or invocation):
+  * no space before, no space after `(`
+  * always a newline/`;` after `)` except when using trailing return type
+
+Linebreaks:
+  * you may always put different argument on individual lines for improved readability, especially in function definitions
+  * if you do, also do this for template arguments if you have a function template
+  * if all arguments are on individual lines, but you still exceed line length 120, move `constexpr`, `inline` and/or the return value to it's own line
+
+Alignment:
+  * if you have linebreaks, align lines after opening `(`
+
+
+# Templates
+
+General:
+  * use `typename`, not `class`
+  * don't use short concept forms
+  * always put the `requires` clause on its own line
+  * indent requires clause by four spaces
+  * if one part of the function header is aligned, align also the rest
+
+Spacing:
+  * no space after opening `<` and no space before closing `>`
+  * template declaration has space before opening
+  * template usage or specialization has no space before opening
+
+Linebreaks:
+  * you may always put template parameters on individual lines for improved readability
+  * you are required to to this for function templates where the function parameters are also on individual lines
+
+Alignment:
+  * if you have linebreaks, align lines after opening `<`
+
+
+
+# Examples
+
+## Operators
+
+```c++
+
+```
+
+## Functions and function templates
+```c++
+// small function, readable
+inline void my_free_function(int const i, float const f)
+{
+    // ...
+}
+
+// larger header -> introduce linebreaks and alignment for readability
+template <typename my_type,
+          typename my_type2>
+    requires std::is_integral_v<my_type> &&
+             std::is_floating_point_v<my_type2>
+inline void my_free_function(my_type const i,
+                             my_type2 const f)
+{
+    // ...
+}
+```
+
+    
