@@ -14,7 +14,7 @@ Some basic rules:
   * arithmetic `+`, `-`, `*`, `/` – always a space before, always a newline or space after
   * logical `&&` `||` – always a space before, always a newline or space after (do not use alternative `and`, `or`)
   * comparison `==`, `!=`, `<`, `>`, `<=`, `>=` always a space before, always a newline or space after
-  * bitshift `<<`, `>>` – always a space before, always a newline or space after 
+  * bitshift/stream `<<`, `>>` – always a space before, always a newline or space after 
   * subscript `[`, `]` never a space before either, never a space after `[`
 
 Parenthesis `(` and `)`:
@@ -24,6 +24,7 @@ Parenthesis `(` and `)`:
     * space between keyword and `(`, no space after `(`
     * no space before `)`, newline after `)`
   * function declarations, definitions and call – no space before, no space after `(`
+  * if you don't close an open parenthesis, align the next lines after opening `(`
 
 # Braces
 
@@ -33,7 +34,59 @@ General:
   * always lead to indention of contents, except for namespaces
   * empty bodies can be closed on the same line as opening
   * otherwise the closing brace goes on a newline as well
-  * always balance braces, i.e. 
+  * always balance braces, i.e. if you have `if` and `else` and one body has braces, the other must, too. 
+
+# Variable declaration and initialization
+
+General:
+  * always use brace initialization
+  * 
+# Examples I
+
+```c++
+// brace-initialize, don't use =
+int i{7};
+float f{4.5};
+
+// assignment
+i = 8;
+f = 3.4;
+
+// loops
+for (size_t j = 0; j < i; ++j)
+    std::cout << j << '\n';
+
+// linebreaks and alignment for readability
+// in this case add braces, even for one-line body
+for (size_t j = 0;
+     (j < i) && some_very_long_condition_or_call();
+     ++j)
+{
+    std::cout << j << '\n';
+}
+
+// always balance braces
+if (i < 7)
+{
+    i = 21; // just one line
+}
+else
+{
+   i = 9;
+   f = 13.3;
+}
+
+// tiny lambda may go in one line
+auto f = [] (int & i) { ++i; }; 
+
+// long lambda must not
+std::for_each(v.begin(), v.end(), [] (int & i)
+{
+    i += 17;
+    // ...
+});
+
+```
 
 # Functions
 
@@ -47,8 +100,9 @@ Spacing (independent of deceleration, definition or invocation):
 
 Linebreaks:
   * you may always put different argument on individual lines for improved readability, especially in function definitions
+  * if you put one argument on an extra line, put each on it's own line
   * if you do, also do this for template arguments if you have a function template
-  * if all arguments are on individual lines, but you still exceed line length 120, move `constexpr`, `inline` and/or the return value to it's own line
+  * if all arguments are on individual lines, but you still exceed line length 120, move `constexpr` or `inline` and the return value to it's own line
 
 Alignment:
   * if you have linebreaks, align lines after opening `(`
@@ -67,6 +121,7 @@ Spacing:
   * no space after opening `<` and no space before closing `>`
   * template declaration has space before opening
   * template usage or specialization has no space before opening
+  * no space between multiple closing `>`
 
 Linebreaks:
   * you may always put template parameters on individual lines for improved readability
@@ -75,15 +130,7 @@ Linebreaks:
 Alignment:
   * if you have linebreaks, align lines after opening `<`
 
-
-
 # Examples
-
-## Operators
-
-```c++
-
-```
 
 ## Functions and function templates
 ```c++
