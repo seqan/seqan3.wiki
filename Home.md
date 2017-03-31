@@ -9,7 +9,7 @@
     * [[Ranges]] -- a small guide to C++ Ranges
     * [[Concepts TS]] -- a small guide to C++ Concepts
   * [[Headers and Namespaces]] -- structuring your file
-  * [[Spacing, Indention and Alignment]]
+  * [[General formatting]] -- Spacing, Indention, Alignment and Naming
   * [[Functions and Metafunctions]]
   * [[Classes and Structs]]
   * [[Dynamic and Static Polymorphism]]
