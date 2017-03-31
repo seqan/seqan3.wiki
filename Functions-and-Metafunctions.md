@@ -5,8 +5,8 @@ We distinguish between
     * **member functions** of a class or struct, also called methods
     * **free functions** in the scope of namespace (not class/struct), also called global functions
   * Metafunctions
-    * **value meta functions** are functions or other constructs that return a value at compile time
-    * **type meta functions** are constructs that return a type
+    * **value metafunctions** are functions or other constructs that return a value at compile time
+    * **type metafunctions** are constructs that return a type
 
 # Functions
 
@@ -35,3 +35,24 @@ Reasons:
   * out-parameters
     1. Since C++17 there is guaranteed copy elision on return values so we don't need to worry about it and just return. There are also so called structured bindings to easily access the return values.
 
+## Function templates
+
+TODO constrain as strongly as possible
+
+## Member functions
+
+TODO?
+
+## Free functions
+
+TODO?
+
+# Metafunctions
+
+## Value metafunctions
+
+TODO
+
+## Type metafunctions
+
+TODO
