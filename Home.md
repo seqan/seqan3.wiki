@@ -14,6 +14,7 @@
   * [[Functions and Metafunctions]]
   * [[Classes and Structs]]
   * [[Dynamic and Static Polymorphism]]
+  * [[Design Patterns]]
 
 # Infrastructure
 
