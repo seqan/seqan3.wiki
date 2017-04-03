@@ -87,11 +87,48 @@ There are different ways to implement value metafunctions in C++:
   3. free `constexpr` functions (only meta if evaluated in `constexpr` context)
   4. global `constexpr` variable templates
 
-In SeqAn3 we use the style of the STL which is a combination of 2. and 4.:
+In SeqAn3 we use the style of the STL which is:
+  * a (possibly constrained) `struct` template with `static constexpr` `value` member; **and**
+  * a shortcut of the same name, suffixed with `_v` as a `constexpr` variable template
+
+Example:
 
 ```c++
-template <typename type>
+template <typename alphabet_type>
+    requires detail::internal_alphabet_concept<alphabet_type>
+struct alphabet_size
+{
+    static constexpr underlying_integral_t<alphabet_type> value = alphabet_type::value_size;
+};
+
+template <typename alphabet_type>
+constexpr underlying_integral_t<alphabet_type> alphabet_size_v = alphabet_size<alphabet_type>::value;
+```
+
+*Note that internally, you may of course use `constexpr` functions or other forms of metaprogramming, but the public interfaces shall be as specified here.*
 
 ## Type metafunctions
 
-TODO
+There are different ways to implement type metafunctions in C++:
+
+  1. `struct` templates with `typedef` or `using` declarations
+  2. global templatized `using` declarations
+  3. calling `decltype()` on (`constexpr`) functions
+
+In SeqAn3 we use the style of the STL which is:
+  * a (possibly constrained) `struct` template with a local `type` alias; **and**
+  * a global shortcut of the same name, suffixed with `_t` as a templatized using declaration
+
+Example:
+
+```c++
+template <typename alphabet_type>
+    requires detail::internal_alphabet_concept<alphabet_type>
+struct underlying_integral
+{
+    using type = typename alphabet_type::integral_type;
+};
+
+template <typename alphabet_type>
+using underlying_integral_t = typename underlying_integral<alphabet_type>::type;
+```
