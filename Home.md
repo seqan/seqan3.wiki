@@ -13,6 +13,7 @@
   * [[Functions and Metafunctions]]
   * [[Classes and Structs]]
   * [[Dynamic and Static Polymorphism]]
+  * [[General Design Decisions]]
 
 # Infrastructure
 
