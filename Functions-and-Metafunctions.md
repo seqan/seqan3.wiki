@@ -35,11 +35,38 @@ Reasons:
   * out-parameters
     1. Since C++17 there is guaranteed copy elision on return values so we don't need to worry about it and just return. There are also so called structured bindings to easily access the return values.
 
-## Function argument order
+## Function argument number and order
+
+Number of arguments:
+  * should be ≤ 5
+  * use ranges instead of individual begin + end iterators (if applicable)
+  * use `std::pair`s and `std::tuple`s instead of individual value parameters (if applicable)
+  * use traits instead of individual type parameters (if applicable)
+
+There is no strict policy on the order of arguments (e.g. "output before input"), use the following guideline:
+
+  1. "data arguments" (e.g. a string that is being processed)
+     * "input data arguments" come before "output data arguments" (but often the latter are return values anyway)
+  2. "option arguments" (e.g. how the string shall be processed)
+  3. type-only "option arguments" (e.g. tags or traits)
+
+Also keep in mind that if you want to default some parameters, they need to be at the end. Execution policies are a special case and always come first.
+
+**Design your function signature so that there aren't too many possible interfaces**, ideally 1-2, but not more than 3-5 (with and without defaults).
 
 ## Function templates
 
-TODO constrain as strongly as possible
+  1. always constrain your template parameters!
+  2. choose the least-constrained concept that works for your algorithm
+  3. but enforce all the requirements that you actually have!
+  4. use forwarding reference `&&` instead of `const &`, also for read only parameters (see above)
+
+Examples for 2.:
+  * do not require a `container_concept` if a `forward_range_concept` is sufficient
+  * do not require a `random_access_sequence_concept` if a `sequence_concept` is sufficient
+
+Examples for 3.:
+  * if you do require random access, make sure that you include the corresponding requirements!
 
 ## Member functions
 
@@ -53,7 +80,17 @@ TODO?
 
 ## Value metafunctions
 
-TODO
+There are different ways to implement value metafunctions in C++:
+
+  1. `struct` templates with `enum` definitions
+  2. `struct` templates with `static const` or `static constexpr` data members
+  3. free `constexpr` functions (only meta if evaluated in `constexpr` context)
+  4. global `constexpr` variable templates
+
+In SeqAn3 we use the style of the STL which is a combination of 2. and 4.:
+
+```c++
+template <typename type>
 
 ## Type metafunctions
 
