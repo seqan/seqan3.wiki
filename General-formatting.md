@@ -41,7 +41,8 @@ General:
 
 General:
   * always use brace initialization
-  * 
+  * TODO
+
 # Examples I
 
 ```c++
@@ -109,6 +110,10 @@ Linebreaks:
 Alignment:
   * if you have linebreaks, align lines after opening `(`
 
+
+# Classes and structs
+
+TODO
 
 # Templates
 
