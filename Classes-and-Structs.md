@@ -23,7 +23,7 @@ In SeqAn3 differentiate between the following groups of class types:
      * everything else that stores data
      * should explicitly declare rule-of-six constructors/destructors/assignment-ops (can explicitly default or delete)
      * denoted by the `class` keyword
-     * data members should usually be `protected` or `private` (don't need to be prefixed then)
+     * data members should usually be `protected` or `private` (**and are not prefixed with`_`**)
      * data members writable through constructors, assignment operators and/or setter functions
      * data members readable through getter functions
      * member functions should never be virtual, see [[Dynamic and Static Polymorphism]] for more details.
