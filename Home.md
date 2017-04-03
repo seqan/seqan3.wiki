@@ -8,12 +8,12 @@
     * [[C++17]] -- a small guide to modern C++
     * [[Ranges]] -- a small guide to C++ Ranges
     * [[Concepts TS]] -- a small guide to C++ Concepts
+  * [[General Design Decisions]]
   * [[Headers and Namespaces]] -- structuring your file
   * [[General formatting]] -- Spacing, Indention, Alignment and Naming
   * [[Functions and Metafunctions]]
   * [[Classes and Structs]]
   * [[Dynamic and Static Polymorphism]]
-  * [[General Design Decisions]]
 
 # Infrastructure
 
@@ -23,5 +23,4 @@
   * [[Continuous Integration]] -- how it works
   * Writing [[Documentation]]
   * Writing [[Tests]]
-
 
