@@ -17,7 +17,7 @@ Basics:
     1. shall be `type variable` (copy) if you want a copy inside function
     2. shall be `type const variable` for small builtins, i.e. mainly arithmetic types
     3. shall be `type const & variable` for specific class types
-    4. shall be `type const && variable` for parameters with type deduction (templated parameters)
+    4. shall be `type && variable` for parameters with type deduction (templated parameters)
     5. shall be `type const & /**/` for type-only parameters / tags
   * in-out-parameters are parameters that are both read from, and written to
     * shall be `&` in all cases
