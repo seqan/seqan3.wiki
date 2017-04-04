@@ -25,3 +25,8 @@
   * Writing [[Documentation]]
   * Writing [[Tests]]
 
+# Specifications
+
+  * I/O
+     * [[Tokenization]] -- Specification of Tokenization
+
