@@ -6,22 +6,30 @@ In SeqAn3 differentiate between the following groups of class types:
 
   1. **aggregate POD class types**:
      * satisfy both the [PODType](http://en.cppreference.com/w/cpp/concept/PODType) definition and support [aggregate initialization](http://en.cppreference.com/w/cpp/language/aggregate_initialization)
+        * no constructor/destructor definitions at all
+        * no virtual
+        * no private/protected 
+        * no member initializers
+        * all data members same definition
      * denoted by the `struct` keyword
-     * no constructor/destructor definitions at all
      * data members should be prefixed with `_` to mark them as "private"
      * data members writable through aggregate initialization, assignment operator and/or setter functions
      * data members readable through structured bindings and/or getter functions
   2. **non-aggregate POD class types**:
      * satisfy the [PODType](http://en.cppreference.com/w/cpp/concept/PODType) definition, but don't support [aggregate initialization](http://en.cppreference.com/w/cpp/language/aggregate_initialization)
+        * custom constructors and/or assignment operators        
+        * BUT rule-of-six constructors/destructors/assignment-ops are default **and explicitly defaulted**        
+        * no virtual
+        * no private/protected 
+        * no member initializers
+        * all data members must be POD, too
      * denoted by the `class` keyword
-     * should have the rule-of-six constructors/destructors/assignment-ops **explicitly defaulted**
-     * have additional constructors
      * data members should be prefixed with `_` to mark them as "private"
      * data members writable through constructors, assignment operators and/or setter functions
      * data members readable through getter functions
   3. **non POD class types**:
-     * everything else that stores data
-     * should explicitly declare rule-of-six constructors/destructors/assignment-ops (can explicitly default or delete)
+     * everything that needs non-default rule-of-six constructors/destructors/assignment-ops
+     * all rule-of-six constructors/destructors/assignment-ops should be specified (can explicitly default or delete)
      * denoted by the `class` keyword
      * data members should usually be `protected` or `private` (**and are not prefixed with`_`**)
      * data members writable through constructors, assignment operators and/or setter functions
