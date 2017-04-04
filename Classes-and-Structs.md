@@ -2,7 +2,7 @@
 
 ## Definitions
 
-In SeqAn3 differentiate between the following groups of class types:
+In SeqAn3 we ask that you pick one of the following threee "styles" for data-owning class types (depending on the requirements, pick the top-most one):
 
   1. **aggregate POD class types**:
      * satisfy both the [PODType](http://en.cppreference.com/w/cpp/concept/PODType) definition and support [aggregate initialization](http://en.cppreference.com/w/cpp/language/aggregate_initialization)
