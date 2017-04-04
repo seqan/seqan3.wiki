@@ -14,8 +14,9 @@ struct my_class : public crtp<my_class<crtp...>>...
 
 };
 
-* http://stevedewhurst.com/once_weakly/once-weakly20170328/once-weakly20170328.pdf
 ```
+
+* http://stevedewhurst.com/once_weakly/once-weakly20170328/once-weakly20170328.pdf
 
 # Output parameters
 
