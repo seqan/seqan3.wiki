@@ -4,7 +4,7 @@
   * **header-only:** SeqAn is a header-only library and all functionality is implemented in header files.
   * **extension:** Header files have the extension `.hpp`.
   * **self-contained:** every header shall include every other header that it needs.
-  * `seqan3/core.hpp`: every header that doesn't include another SeqAn3 header shall include `seqan3/core.hpp`.
+  * `seqan3/core/platform.hpp`: every header that doesn't include another SeqAn3 header shall include `seqan3/core/platform.hpp`.
   * **visibility:** every header that is not in a `detail` subfolder or contains `_detail` in it's name is considered part of the API and may be directly included by users of the library.
 
 ## Contents
