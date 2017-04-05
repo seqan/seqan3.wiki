@@ -26,10 +26,10 @@ read_until(input_range_t &in, output_iterator_t &out, stop_predicate_t &stopFunc
     
 }
 ```
-[???] should it be an output range?
-reasoning: 
-complexity: O(n) over the number of elements.
-throws: possibly alloc_error or stream_error?
+* [???] should it be an output range?
+* reasoning: 
+* complexity: O(n) over the number of elements.
+* throws: possibly alloc_error or stream_error?
 
 #### read_line
 
