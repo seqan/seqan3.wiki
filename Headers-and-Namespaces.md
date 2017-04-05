@@ -21,7 +21,7 @@
      4. Ranges-V3 headers (in `<>`)
      5. SeqAn3 headers (also in `<>` !)
   4. **File-Documentation:**
-     1. `\file FILENAME`
+     1. `\file path/to/FILENAME` - Specify the full path of the file beginning at the top-level module (after seqan3)
      2. `\brief` + one-line description starting with upper case and ending in `.`
      3. `\author your name <your AT mail.com>`
      4. `\ingroup MODULENAME` (e.g. `alphabet`, `container` ...)
