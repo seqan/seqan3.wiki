@@ -33,6 +33,7 @@
 ### Misc
 
 #### split_by
+
 ```cpp
 template <typename input_t, typename delimiter_t, typename config_t = std::ignore>
     requires forward_range_concept<input_t> && predicate_concept<delimiter_t>
@@ -45,6 +46,7 @@ split_by(input_t const & input,
     return // optional<view<view<sequence_type>>>
 }
 ```
+
 This function operates on a _forward_range_ and returns _view of views_.
 The views can be empty if the sequence could not be split because the input might be empty.
 Otherwise the optional holds a view-of-views, so that no copying of sequence data is needed until the user explicitly assigns the return value to a proper container type to hold the data.
@@ -68,6 +70,7 @@ Modeling this kind of functions as either views or actions would be desirable.
 How exactly this has to be implemented remains to be seen❗️ 
 
 #### crop_before_last
+
 ```cpp
 namespace seqan3::action
 {
@@ -77,10 +80,12 @@ constexpr ranges::action< crop_before_last_fn > crop_before_last { /* unspecifie
 namespace seqan3::view
 {
 constexpr ranges::view< crop_before_last_fn > crop_before_last { /* unspecified */ }
-}```
+}
+```
 Similar to crop_outer.
 
 #### crop_before_first
+
 ```cpp
 namespace seqan3::action
 {
@@ -90,7 +95,8 @@ constexpr ranges::action< crop_before_first_fn > crop_before_first { /* unspecif
 namespace seqan3::view
 {
 constexpr ranges::view< crop_before_first_fn > crop_before_first { /* unspecified */ }
-}```
+}
+```
 similar to crop_outer.
 
 #### crop_after_last
@@ -107,10 +113,8 @@ constexpr ranges::view< crop_after_last_fn > crop_after_last { /* unspecified */
 }
 ```
 
-This function usually just requires a resize, which, depending on the container, only removes elements from the end. So values must not be shifted.
-
-
 #### crop_after_first
+
 ```cpp
 namespace seqan3::action
 {
