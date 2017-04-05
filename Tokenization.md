@@ -7,8 +7,6 @@
 #### read_until
 
 ```cpp
-// maybe 
-
 template <typename input_range_t, typename output_iterator_t, typename stop_predicate_t, typename ignore_predicate_t>
     requires input_range_concept<input_range_t> &&
              output_iterator_concept<output_iterator_t> && 
