@@ -15,7 +15,7 @@ template <typename input_range_t, typename output_iterator_t, typename stop_pred
 inline void 
 read_until(input_range_t &in, output_iterator_t &out, stop_predicate_t &stopFunctor, ignore_predicate_t &ignoreFunctor)
 {
-    if constexpr(is_chunkable_v<output_iterator_t> && is_chunkable_v<input_iterator_t>)
+    if constexpr(is_chunkable_v<output_iterator_t> && is_chunkable_v< input_range_t>)
     {
         // chunk-wise read
     }
