@@ -52,9 +52,76 @@ This is also the reason, why input_range_concept is not applicable, as there is 
 
 #### crop_outer
 
+```cpp
+namespace seqan3::action
+{
+constexpr ranges::action< crop_outer_fn > crop_outer { /* unspecified */ }
+}
+
+namespace seqan3::view
+{
+constexpr ranges::view< crop_outer_fn > crop_outer { /* unspecified */ }
+}
+```
+
+Modeling this kind of functions as either views or actions would be desirable.
+How exactly this has to be implemented remains to be seen❗️ 
+
 #### crop_before_last
+```cpp
+namespace seqan3::action
+{
+constexpr ranges::action< crop_before_last_fn > crop_before_last { /* unspecified */ }
+}
+
+namespace seqan3::view
+{
+constexpr ranges::view< crop_before_last_fn > crop_before_last { /* unspecified */ }
+}```
+Similar to crop_outer.
 
 #### crop_before_first
+```cpp
+namespace seqan3::action
+{
+constexpr ranges::action< crop_before_first_fn > crop_before_first { /* unspecified */ }
+}
+
+namespace seqan3::view
+{
+constexpr ranges::view< crop_before_first_fn > crop_before_first { /* unspecified */ }
+}```
+similar to crop_outer.
+
+#### crop_after_last
+
+```cpp
+namespace seqan3::action
+{
+constexpr ranges::action< crop_after_last_fn > crop_after_last { /* unspecified */ }
+}
+
+namespace seqan3::view
+{
+constexpr ranges::view< crop_after_last_fn > crop_after_last { /* unspecified */ }
+}
+```
+
+This function usually just requires a resize, which, depending on the container, only removes elements from the end. So values must not be shifted.
+
+
+#### crop_after_first
+```cpp
+namespace seqan3::action
+{
+constexpr ranges::action< crop_after_first_fn > crop_after_first { /* unspecified */ }
+}
+
+namespace seqan3::view
+{
+constexpr ranges::view< crop_after_first_fn > crop_after_first { /* unspecified */ }
+}
+```
 
 #### find_last
 
