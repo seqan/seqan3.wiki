@@ -129,7 +129,41 @@ constexpr ranges::view< crop_after_first_fn > crop_after_first { /* unspecified 
 
 #### find_last
 
+```cpp
+template <typename input_t, typename predicate_t>
+    requires forward_range_concept<input_t> && predicate_concept<predicate_t>
+inline auto
+find_last(input_t const & input, 
+          predicate_t && p)
+{
+    /* unspecified */
+    return iterator_t<input_t>{begin(input)};
+}
+```
+The find_last is just an algorithm, that can be optimised when working on buffered streams, as chunking might be more efficient on streams. However, right now it is nowhere used in seqan
+For standard containers this could be simply replaced with:
+```cpp
+view::find_if(view::reverse(buffer), seqan3::equals_char<','>());
+```
+
 #### find_first
+
+```cpp
+template <typename input_t, typename predicate_t>
+    requires forward_range_concept<input_t> && predicate_concept<predicate_t>
+inline auto
+find_first(input_t const & input, 
+          predicate_t && p)
+{
+    /* unspecified */
+    return iterator_t<input_t>{begin(input)};
+}
+```
+The find_first is just an algorithm, that can be optimised when working on buffered streams, as chunking might be more efficient on streams. However, right now it is only used in one place of seqan, which does it on a simple CharString buffer. 
+For standard containers this could be simply replaced with:
+```cpp
+view::find_if(buffer, seqan3::equals_char<','>());
+```
 
 #### wrap
 
