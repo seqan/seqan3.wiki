@@ -76,7 +76,7 @@
 
 #include <seqan3/container/concepts.hpp>
 
-/*!\file module/baz/foobar.hpp
+/*!\file foo_module/bar/foobar.hpp
  * \brief Contains many nice things.
  * \author Hannes Hauswedell <hannes.hauswedell AT fu-berlin.de>
  * \ingroup alphabet
