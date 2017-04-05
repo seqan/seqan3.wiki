@@ -171,10 +171,58 @@ view::find_if(buffer, seqan3::equals_char<','>());
 
 #### skip_until
 
-template <typename iterator_t>
+```cpp
+template <typename iterator_t, typename predicate_t>
+    requires input_iterator_concept<iterator_t> && predicate_concept<iterator_t>
+inline void
+skip_until(iterator_t it, predicate_t && p)
+{
+    if constexpr (is_chunkable_v<iterator_t>)
+        /* unspecified */
+    else
+        /* unspecified */
+}
+```
+
+Modeled via input iterator. Can be chunked and element-wise.
 
 #### skip_line
 
+```cpp
+template <typename iterator_t>
+    requires input_iterator_concept<iterator_t>
+inline void
+skip_line(iterator_t & it)
+{
+    skip_line(it, is_new_line());
+    // consume platform dependent line ending
+}
+```
+Delegates to skip_until and consumes line_ending. This must be platform dependent, i.e. differ between `\n` and `\r\n`.
+should throw if 
+
 #### skip_one
 
+```cpp
+template <typename iterator_t, typename predicate_t>
+    requires input_iterator_concept<iterator_t> && predicate_concept<predicate_t>
+inline void
+skip_one(iterator_t & it, predicate_t && p)
+{
+    // requires p(*it) == true;
+    ++it;
+}
+
+template <typename iterator_t>
+    requires input_iterator_concept<iterator_t>
+inline void
+skip_one(iterator_t & it)
+{
+     skip_one(it, [](auto const & val){ return true; });
+}
+```
+Should throw parse_error if predicate is not fulfilled. 
+
 #### to_formatted_number
+
+TODO
