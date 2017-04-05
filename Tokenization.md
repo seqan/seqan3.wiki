@@ -6,7 +6,36 @@
 
 #### read_until
 
+```cpp
+// maybe 
+
+template <typename input_range_t, typename output_iterator_t, typename stop_predicate_t, typename ignore_predicate_t>
+    requires input_range_concept<input_range_t> &&
+             output_iterator_concept<output_iterator_t> && 
+             predicate_concept<stop_predicate_t> &&
+             predicate_concept<ignore_predicate_t>
+inline void 
+read_until(input_range_t &in, output_iterator_t &out, stop_predicate_t &stopFunctor, ignore_predicate_t &ignoreFunctor)
+{
+    if constexpr(is_chunkable_v<output_iterator_t> && is_chunkable_v<input_iterator_t>)
+    {
+        // chunk-wise read
+    }
+    else
+    {
+        // element-wise read
+    }
+    
+}
+```
+[???] should it be an output range?
+reasoning: 
+complexity: O(n) over the number of elements.
+throws: possibly alloc_error or stream_error?
+
 #### read_line
+
+shortcut for read_until with ```is_newline``` as delimiter predicate.
 
 #### read_one
 
