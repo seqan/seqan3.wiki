@@ -28,6 +28,10 @@
 
 #### write_number
 
+#### write_wrapped
+
+Writes a wrapped line. But might be modelled as simple write with an additional functor?
+
 #### write
 
 ### Misc
@@ -165,9 +169,9 @@ For standard containers this could be simply replaced with:
 view::find_if(buffer, seqan3::equals_char<','>());
 ```
 
-#### wrap
-
 #### skip_until
+
+template <typename iterator_t>
 
 #### skip_line
 
