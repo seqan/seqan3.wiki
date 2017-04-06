@@ -27,21 +27,36 @@ read_until(input_range_t &in, output_iterator_t &out, stop_predicate_t &stopFunc
 }
 ```
 * [???] should it be an output range?
-* reasoning: 
-* complexity: O(n) over the number of elements.
+* read_until <=> write_until ???
+* reasoning:      
+* complexity: O(n) over the number of elements in input.
 * throws: possibly alloc_error or stream_error?
 
 #### read_line
 
 shortcut for read_until with ```is_newline``` as delimiter predicate.
 
-#### read_one
+#### read
+
+```cpp
+template <typename input_range_t, typename output_iterator_t, typename assert_predicate_t>
+    requires input_range_concept<input_range_t> &&
+             output_iterator_concept<output_iterator_t> && 
+             predicate_concept<assert_predicate_t>
+inline void 
+read_until(input_range_t &in, output_iterator_t &out, stop_predicate_t &stopFunctor, ignore_predicate_t &ignoreFunctor)
+{
+     // unspecified
+}
+```
+
+Should simple delegate to write_?
 
 #### read_raw_pod
 
 #### read_number
 
-#### read [???]
+#### read_n [???]
 
 ### Functions for writing to output_ranges
 
@@ -49,7 +64,7 @@ shortcut for read_until with ```is_newline``` as delimiter predicate.
 
 #### write_line
 
-#### write_one
+#### write
 
 #### write_raw_pod
 
@@ -59,7 +74,7 @@ shortcut for read_until with ```is_newline``` as delimiter predicate.
 
 Writes a wrapped line. But might be modelled as simple write with an additional functor?
 
-#### write
+#### write_n
 
 ### Misc
 
