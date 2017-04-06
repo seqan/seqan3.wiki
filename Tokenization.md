@@ -243,13 +243,13 @@ skip_line(iterator_t & it)
 Delegates to skip_until and consumes line_ending. This must be platform dependent, i.e. differ between `\n` and `\r\n`.
 should throw if 
 
-#### skip_one
+#### skip
 
 ```cpp
 template <typename iterator_t, typename predicate_t>
     requires input_iterator_concept<iterator_t> && predicate_concept<predicate_t>
 inline void
-skip_one(iterator_t & it, predicate_t && p)
+skip(iterator_t & it, predicate_t && p)
 {
     // requires p(*it) == true;
     ++it;
@@ -258,12 +258,14 @@ skip_one(iterator_t & it, predicate_t && p)
 template <typename iterator_t>
     requires input_iterator_concept<iterator_t>
 inline void
-skip_one(iterator_t & it)
+skip(iterator_t & it)
 {
      skip_one(it, [](auto const & val){ return true; });
 }
 ```
 Should throw parse_error if predicate is not fulfilled. 
+
+#### skip_n
 
 #### to_formatted_number
 
