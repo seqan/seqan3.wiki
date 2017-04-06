@@ -27,8 +27,7 @@ read_until(input_range_t &in, output_iterator_t &out, stop_predicate_t &stopFunc
 }
 ```
 * [???] should it be an output range?
-* read_until <=> write_until ???
-* reasoning:      
+* can be expressed as write_until function.
 * complexity: O(n) over the number of elements in input.
 * throws: possibly alloc_error or stream_error?
 
@@ -50,13 +49,18 @@ read_until(input_range_t &in, output_iterator_t &out, stop_predicate_t &stopFunc
 }
 ```
 
-Should simple delegate to write_?
+Reads just one single element.
 
 #### read_raw_pod
+
+
 
 #### read_number
 
 #### read_n [???]
+
+* reads at most n characters 
+* if n not specified reads the whole input range.
 
 ### Functions for writing to output_ranges
 
