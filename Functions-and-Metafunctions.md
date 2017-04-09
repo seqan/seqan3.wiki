@@ -10,6 +10,9 @@ We distinguish between
 
 # Functions
 
+**First read the Chapter on  [Functions in the CoreGuidelines](http://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#S-functions)!**
+
+
 ## Function arguments and return types
 
 Basics:
