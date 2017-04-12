@@ -12,6 +12,7 @@
   * [[Headers and Namespaces]] -- structuring your file
   * [[General formatting]] -- Spacing, Indention, Alignment and Naming
   * [[Functions and Metafunctions]]
+  * [[Metafunctions]]
   * [[Classes and Structs]]
   * [[Dynamic and Static Polymorphism]]
   * [[Design Patterns]]
