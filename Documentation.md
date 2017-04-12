@@ -21,6 +21,7 @@ Developers set the following additionally/differently:
 ```
 EXCLUDE_SYMBOLS        = 
 ENABLED_SECTIONS       = DEV
+EXTRACT_PRIVATE        = YES
 ```
 
 ## Style used
