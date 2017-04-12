@@ -38,7 +38,7 @@ In SeqAn3 we ask that you pick one of the following threee "styles" for data-own
 
 In addition there are constructs implemented as classes that don't "store data":
   1. **certain metafunctions**:
-     * see [[Functions and Metafunctions]]
+     * see [[Metafunctions]]
   2. **traits types**:
      * only contain other type declarations and `static const` / `static constexpr` data members
      * used to specialize the behaviour of other non POD class types
