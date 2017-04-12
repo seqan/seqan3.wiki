@@ -6,7 +6,7 @@ TODO
 
 ## Configuration
 
-Edit`Doxyfile`, set:
+Documentation for users of SeqAn3 shall be generated with these custom settings:
 ```
 PROJECT_NAME           = "SeqAn3"
 INPUT                  = /where/is/seqan3/include
@@ -15,6 +15,12 @@ OUTPUT_DIRECTORY       = /where/should/it/go
 RECURSIVE              = YES
 EXCLUDE_SYMBOLS        = detail
 INLINE_INHERITED_MEMB  = YES
+```
+
+Developers set the following additionally/differently:
+```
+EXCLUDE_SYMBOLS        = 
+ENABLED_SECTIONS       = DEV
 ```
 
 ## Style used
