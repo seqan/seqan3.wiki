@@ -1,19 +1,10 @@
-# Preface
-
 We distinguish between
-  * Functions
-    * **member functions** of a class or struct, also called methods
-    * **free functions** in the scope of namespace (not class/struct), also called global functions
-  * Metafunctions
-    * **value metafunctions** are functions or other constructs that return a value at compile time
-    * **type metafunctions** are constructs that return a type
-
-# Functions
+  * **member functions** of a class or struct, also called methods
+  * **free functions** in the scope of namespace (not class/struct), also called global functions
 
 **First read the Chapter on  [Functions in the CoreGuidelines](http://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#S-functions)!**
 
-
-## Function arguments and return types
+# Function arguments and return types
 
 Basics:
   * in-parameters are parameters that are only read from in the function
@@ -38,7 +29,7 @@ Reasons:
   * out-parameters
     1. Since C++17 there is guaranteed copy elision on return values so we don't need to worry about it and just return. There are also so called structured bindings to easily access the return values.
 
-## Function argument number and order
+# Function argument number and order
 
 Number of arguments:
   * should be ≤ 5
@@ -57,7 +48,7 @@ Also keep in mind that if you want to default some parameters, they need to be a
 
 **Design your function signature so that there aren't too many possible interfaces**, ideally 1-2, but not more than 3-5 (with and without defaults).
 
-## Function templates
+# Function templates
 
   1. always constrain your template parameters!
   2. choose the least-constrained concept that works for your algorithm
@@ -71,114 +62,11 @@ Examples for 2.:
 Examples for 3.:
   * if you do require random access, make sure that you include the corresponding requirements!
 
-## Member functions
+# Member functions
 
 TODO?
 
-## Free functions
+# Free functions
 
 TODO?
 
-# Metafunctions
-
-## Value metafunctions
-
-There are different ways to implement value metafunctions in C++:
-
-  1. `struct` templates with `enum` definitions
-  2. `struct` templates with `static const` or `static constexpr` data members
-  3. free `constexpr` functions (only meta if evaluated in `constexpr` context)
-  4. global `constexpr` variable templates
-
-In SeqAn3 we use the style of the STL which is:
-  * a (possibly constrained) `struct` template with `static constexpr` `value` member; **and**
-  * a shortcut of the same name, suffixed with `_v` as a `constexpr` variable template
-
-Example:
-
-```c++
-template <typename alphabet_type>
-    requires detail::internal_alphabet_concept<alphabet_type>
-struct alphabet_size
-{
-    static constexpr underlying_integral_t<alphabet_type> value = alphabet_type::value_size;
-};
-
-template <typename alphabet_type>
-constexpr underlying_integral_t<alphabet_type> alphabet_size_v = alphabet_size<alphabet_type>::value;
-```
-
-*Note that internally, you may of course use `constexpr` functions or other forms of metaprogramming, but the public interfaces shall be as specified here.*
-
-## Type metafunctions
-
-There are different ways to implement type metafunctions in C++:
-
-  1. `struct` templates with `typedef` or `using` declarations
-  2. global templatized `using` declarations
-  3. calling `decltype()` on (`constexpr`) functions
-
-In SeqAn3 we use the style of the STL which is:
-  * a (possibly constrained) `struct` template with a local `type` alias; **and**
-  * a global shortcut of the same name, suffixed with `_t` as a templatized using declaration
-
-Example:
-
-```c++
-template <typename alphabet_type>
-    requires detail::internal_alphabet_concept<alphabet_type>
-struct underlying_integral
-{
-    using type = typename alphabet_type::integral_type;
-};
-
-template <typename alphabet_type>
-using underlying_integral_t = typename underlying_integral<alphabet_type>::type;
-```
-
-### Specializing type metafunctions
-
-There are different ways to specialize type metafunctions:
-  * [→partial template specialization](http://en.cppreference.com/w/cpp/language/partial_specialization)
-  * stronger constraints
-
-The first case is especially handy for template subclassing, but it has the drawback that it does not work if regular inheritance is used (which is now more often the case because we rely on concepts in other places):
-
-```c++
-template <typename type>
-struct is_foo : std::false_type
-{};
-
-template <typename ...>
-struct is_foo<foo_impl<...>> : std::true_type
-{};
-//is_foo<foo_impl<int>> == true_type
-
-template <typename t>
-struct my_type : foo_impl<t>
-{
-//...
-};
-//is_foo<my_type<int>> == false_type
-```
-
-This desired behaviour can be achieved with a `template template` and constraints:
-```c++
-template <typename type>
-struct is_foo : std::false_type
-{};
-
-template <template <typename...> type, typename ...types>
-    requires std::is_base_of_v<foo_impl<types...>, type<types...>>
-struct is_foo<type<types...>> : std::true_type
-{};
-//is_foo<foo_impl<int>> == true_type
-
-template <typename t>
-struct my_type : foo_impl<t>
-{
-//...
-};
-
-//is_foo<my_type<int>> == true_type
-```
