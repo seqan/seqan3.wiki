@@ -14,6 +14,7 @@ STRIP_FROM_INC_PATH    = /where/is/seqan3/include
 OUTPUT_DIRECTORY       = /where/should/it/go
 RECURSIVE              = YES
 EXCLUDE_SYMBOLS        = detail
+INLINE_INHERITED_MEMB  = YES
 ```
 
 ## Style used
