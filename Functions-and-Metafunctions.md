@@ -135,3 +135,50 @@ struct underlying_integral
 template <typename alphabet_type>
 using underlying_integral_t = typename underlying_integral<alphabet_type>::type;
 ```
+
+### Specializing type metafunctions
+
+There are different ways to specialize type metafunctions:
+  * [→partial template specialization](http://en.cppreference.com/w/cpp/language/partial_specialization)
+  * stronger constraints
+
+The first case is especially handy for template subclassing, but it has the drawback that it does not work if regular inheritance is used (which is now more often the case because we rely on concepts in other places):
+
+```c++
+template <typename type>
+struct is_foo : std::false_type
+{};
+
+template <typename ...>
+struct is_foo<foo_impl<...>> : std::true_type
+{};
+//is_foo<foo_impl<int>> == true_type
+
+template <typename t>
+struct my_type : foo_impl<t>
+{
+//...
+};
+//is_foo<my_type<int>> == false_type
+```
+
+This desired behaviour can be achieved with a `template template` and constraints:
+```c++
+template <typename type>
+struct is_foo : std::false_type
+{};
+
+template <template <typename...> type, typename ...types>
+    requires std::is_base_of_v<foo_impl<types...>, type<types...>>
+struct is_foo<type<types...>> : std::true_type
+{};
+//is_foo<foo_impl<int>> == true_type
+
+template <typename t>
+struct my_type : foo_impl<t>
+{
+//...
+};
+
+//is_foo<my_type<int>> == true_type
+```
