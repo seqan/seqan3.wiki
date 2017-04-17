@@ -15,6 +15,7 @@ OUTPUT_DIRECTORY       = /where/should/it/go
 RECURSIVE              = YES
 EXCLUDE_SYMBOLS        = detail
 INLINE_INHERITED_MEMB  = YES
+PREDEFINED             = NDEBUG
 ```
 
 Developers set the following additionally/differently:
@@ -22,6 +23,7 @@ Developers set the following additionally/differently:
 EXCLUDE_SYMBOLS        = 
 ENABLED_SECTIONS       = DEV
 EXTRACT_PRIVATE        = YES
+PREDEFINED             =
 ```
 
 ## Style used
