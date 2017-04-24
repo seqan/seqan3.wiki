@@ -50,4 +50,29 @@ On the other hand all documentation in namespace `seqan3::detail`, all private c
 
 In the following situations you might want to restrict something to the developer documentation that would be in the user documentation by default:
   * `protected` class members: often these are implementation detail, because the inheritance is only relevant to library developers. In this case insert a `\privatesection` command at the beginning of the section in the code (this can be reverted by inserting a `\publicsection` later again).
-  * `public` non-static class data members of POD types: as per [[Classes and Structs]] PODTypes are preferable in many situations, but they don't allow you to make data members private. In these cases where you also gave a data member a `_` prefix, you should also hide it from the user documentation, either by `\privatesection` / `\publicsection` or by `\cond DEV` followed by `\endcond` later.
+  * `public` non-static class data members of POD types: as per [[Classes and Structs]] PODTypes are preferable in many situations, but they don't allow you to make data members private. In these cases where you also gave a data member a `_` prefix, you should also hide it from the user documentation by `\privatesection` / `\publicsection`
+  * any other more sophisticated documentation aimed at developers, e.g. "When sub-classing the CRTP base class, remember to...": Wrap the region in `\cond DEV` followed by `\endcond` later.
+
+## Handling shortcomings of Doxygen
+
+### Concepts
+
+Doxygen doesn't handle concepts at all, the current behaviour is:
+  * **(variable) concept definition:** is documented as template variable which is ok.
+  * **constrained templates:** are usually handled ok, an exception are local definitions with `requires requires` which can cause problems and should be escaped with `\cond` ... `\endcond`
+  * **constrained function templates:** to prevent the entire requires clause from being added to the return type, move the required clause between function signature and body (instead of between template header and signature)
+
+Examples:
+
+```c++
+//!\brief Value metafunction that returns the `value_size` defined inside an alphabet type.
+//!\tparam alphabet_type Must provide a `value_size` static member.
+template <typename alphabet_type>
+//!\cond
+    requires requires (alphabet_type c) { alphabet_type::value_size; }
+//!\endcond
+struct alphabet_size
+{
+    //!\brief The alphabet's size.
+    static constexpr underlying_rank_t<alphabet_type> value = alphabet_type::value_size;
+};
