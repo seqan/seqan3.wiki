@@ -16,17 +16,19 @@ STRIP_FROM_PATH        = /where/is/seqan3/include
 STRIP_FROM_INC_PATH    = /where/is/seqan3/include
 OUTPUT_DIRECTORY       = /where/should/it/go
 RECURSIVE              = YES
-EXCLUDE_SYMBOLS        = detail
+DISABLE_INDEX          = YES
+GENERATE_TREEVIEW      = YES
 INLINE_INHERITED_MEMB  = YES
+EXCLUDE_SYMBOLS        = detail
 PREDEFINED             = NDEBUG
 ```
 
 Developers set the following additionally/differently:
 ```
 EXCLUDE_SYMBOLS        = 
+PREDEFINED             =
 ENABLED_SECTIONS       = DEV
 EXTRACT_PRIVATE        = YES
-PREDEFINED             =
 ```
 
 # Writing Documentation
