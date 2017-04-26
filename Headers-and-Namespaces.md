@@ -14,19 +14,20 @@
      1. Copy from the [license file](https://github.com/seqan/seqan3/blob/master/LICENSE) or another header.
      2. Update the year if necessary.
      3. Don't add an Author line, instead add it to doc (see below).
-  2. **Single-inclusion:** `#pragma once` ([more information](https://en.wikipedia.org/wiki/Pragma_once)); we don't use header guards.
-  3. **Names and order of includes:** (an empty line between each block, sorted alphabetically within)
+  2. **File-Documentation:**
+     1. `\file path/to/FILENAME` - Specify the full path of the file beginning at the top-level module (after seqan3)
+     2. `\brief` + one-line description starting with upper case and ending in `.`
+     3. `\author your name <your AT mail.com>`
+     4. `\ingroup MODULENAME` (e.g. `alphabet`, `core` ...)
+     5. optionally a longer description
+  3. **Single-inclusion:** `#pragma once` ([more information](https://en.wikipedia.org/wiki/Pragma_once)); we don't use header guards.
+  4. **Names and order of includes:** (an empty line between each block, sorted alphabetically within)
      1. C system headers (rarely)
      2. C++ Standard Library headers
      3. SDSL headers (in `<>`)
      4. Ranges-V3 headers (in `<>`)
      5. SeqAn3 headers (also in `<>` !)
-  4. **File-Documentation:**
-     1. `\file path/to/FILENAME` - Specify the full path of the file beginning at the top-level module (after seqan3)
-     2. `\brief` + one-line description starting with upper case and ending in `.`
-     3. `\author your name <your AT mail.com>`
-     4. `\ingroup MODULENAME` (e.g. `alphabet`, `container` ...)
-     5. optionally a longer description
+
   5. *rest of file* (likely starts with a namespace opening)
 
 ## Example
