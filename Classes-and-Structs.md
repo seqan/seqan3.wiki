@@ -8,7 +8,7 @@ In SeqAn3 we ask that you pick one of the following threee "styles" for data-own
      * satisfy both the [PODType](http://en.cppreference.com/w/cpp/concept/PODType) definition and support [aggregate initialization](http://en.cppreference.com/w/cpp/language/aggregate_initialization)
         * no constructor/destructor definitions at all
         * no virtual
-        * no private/protected 
+        * no private/protected (except statics and typedefs)
         * no member initializers
         * all data members same definition
      * denoted by the `struct` keyword
@@ -20,7 +20,7 @@ In SeqAn3 we ask that you pick one of the following threee "styles" for data-own
         * custom constructors and/or assignment operators        
         * BUT rule-of-six constructors/destructors/assignment-ops are default **and explicitly defaulted**        
         * no virtual
-        * no private/protected 
+        * no private/protected (except statics and typedefs)
         * no member initializers
         * all data members must be POD, too
      * denoted by the `class` keyword
