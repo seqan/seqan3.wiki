@@ -35,7 +35,8 @@ EXTRACT_PRIVATE        = YES
 
 ## Rules
 
-  1. document **everything**. At least with at a `\brief` description.
+  1. Document **everything**. At least with at a `\brief` description.
+  2. Use British English.
 
 ## Style
 
