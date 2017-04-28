@@ -55,6 +55,18 @@ In the following situations you might want to restrict something to the develope
   * `public` non-static class data members of POD types: as per [[Classes and Structs]] PODTypes are preferable in many situations, but they don't allow you to make data members private. In these cases where you also gave a data member a `_` prefix, you should also hide it from the user documentation by `\privatesection` / `\publicsection`
   * any other more sophisticated documentation aimed at developers, e.g. "When sub-classing the CRTP base class, remember to...": Wrap the region in `\cond DEV` followed by `\endcond` later.
 
+## Annotating functions
+
+All functions shall provide in their `\details` section the following three paragraphs
+```
+ * \par Complexity
+ * A statement on the complexity, with an O-notation term, e.g. (\f$O(1)\f$).
+ * \par Exceptions
+ * The level of exception safety (see [[Exceptions]]). Independent of this any user defined exceptions possibly thrown, shall be annotated with `\throws` before the `\details` section-
+ * \par Thread safety
+ * The level of thread safety (see [[Thread Safety]]).
+```
+
 ## Handling shortcomings of Doxygen
 
 ### Concepts
