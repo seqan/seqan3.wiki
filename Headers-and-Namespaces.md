@@ -71,6 +71,12 @@
 //
 // ============================================================================
 
+/*!\file foo_module/bar/foobar.hpp
+ * \brief Contains many nice things.
+ * \author Hannes Hauswedell <hannes.hauswedell AT fu-berlin.de>
+ * \ingroup alphabet
+ */
+
 #pragma once
 
 #include <any>
@@ -81,12 +87,6 @@
 #include <range/v3/view/take.hpp>
 
 #include <seqan3/container/concepts.hpp>
-
-/*!\file foo_module/bar/foobar.hpp
- * \brief Contains many nice things.
- * \author Hannes Hauswedell <hannes.hauswedell AT fu-berlin.de>
- * \ingroup alphabet
- */
 
 // here comes the code
 ```
