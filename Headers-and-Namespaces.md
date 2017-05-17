@@ -19,7 +19,7 @@
      2. Update the year if necessary.
      3. Don't add an Author line, instead add it to doc (see below).
   2. **File-Documentation:**
-     1. `\file path/to/FILENAME` - Specify the full path of the file beginning at the top-level module (after seqan3)
+     1. `\file` This says doxygen that the documentation block belongs to this file
      2. `\brief` + one-line description starting with upper case and ending in `.`
      3. `\author your name <your AT mail.com>`
      4. `\ingroup MODULENAME` (e.g. `alphabet`, `core` ...)
@@ -71,7 +71,7 @@
 //
 // ============================================================================
 
-/*!\file foo_module/bar/foobar.hpp
+/*!\file
  * \brief Contains many nice things.
  * \author Hannes Hauswedell <hannes.hauswedell AT fu-berlin.de>
  * \ingroup alphabet
