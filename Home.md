@@ -23,7 +23,7 @@
   * The [[Git workflow]] -- how to create commits and pull requests
   * The [[Contributor License Agreement]] -- you need to sign this
   * [[Continuous Integration]] -- how it works
-  * Writing [[Documentation]]
+  * Writing [[Documentation]] (doxygen)
   * Writing [[Tests]]
 
 # Specifications
