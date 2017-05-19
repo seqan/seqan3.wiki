@@ -1,11 +1,14 @@
 # Test infrastructure
 
-## GoogleTests
-TODO how it is automatically checked
+## Building the tests
+
+TODO cmake call
+
+TODO how GoogleTest it is automatically checked
 
 ## adding a test
 
-TODO
+TODO create file, add to cmake lists et cetera
 
 # Writing a test case
 
