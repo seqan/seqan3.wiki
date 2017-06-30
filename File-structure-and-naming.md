@@ -5,6 +5,7 @@
     * all-lower snake_case
     * only lower case standard characters `[a-z]` and underscore!
     * generalised singular (`concept.hpp` instead of `concepts.hpp`)
+    * if all the content of a file is inside the `namespace seqan3::detail`, the filename shall end `_detail.hpp` or the file be placed in a `detail` sub-directory
   * **utf8:** All files are expected to be UTF-8 encoded. Special characters are allowed in documentation and string literals, but not in regular code (function names etc) and file names.
   * **self-contained:** every header shall include every other header that it needs.
   * `seqan3/core/platform.hpp`: every header that doesn't include another SeqAn3 header shall include `seqan3/core/platform.hpp`.
