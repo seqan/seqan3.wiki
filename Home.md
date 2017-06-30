@@ -10,7 +10,7 @@
     * [[Concepts TS]] -- a small guide to C++ Concepts
   * [[General Design Decisions]]
   * [[Library structure]] -- filesystem, module and namespace hierarchies
-  * [[File structure]] -- where to find/put what in a file
+  * [[File structure and naming]] -- where to find/put what in a file
   * [[General formatting]] -- Spacing, Indention, Alignment and Naming
   * [[Functions]]
   * [[Metafunctions]]
