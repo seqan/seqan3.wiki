@@ -1,3 +1,16 @@
+There are three structures or hierarchies in the library:
+  1. Filesystem hierarchy
+  2. Module hierarchy (almost identical to filesystem hierarchy)
+  3. Namespace hierarchy
+
+# Modules and sub-modules
+
+* The library is structured into modules and sub-modules.
+* Modules are sub-directories of the top-level include directory.
+* Sub-modules are all sub-directories of module directories with the exception of sub-folders called `detail` (see below).
+* Modules and sub-modules may contain a `detail` folder that does not constitute a sub-module, it belong the (sub-)module it is in and contains implementation detail (all headers inside shall not be included by consumers of the library).
+* All top-level entities in 
+
 # Header Files
 
 ## General notes
