@@ -9,7 +9,8 @@
     * [[Ranges]] -- a small guide to C++ Ranges
     * [[Concepts TS]] -- a small guide to C++ Concepts
   * [[General Design Decisions]]
-  * [[Headers and Namespaces]] -- structuring your file
+  * [[Library structure]] -- filesystem, module and namespace hierarchies
+  * [[File structure]] -- where to find/put what in a file
   * [[General formatting]] -- Spacing, Indention, Alignment and Naming
   * [[Functions]]
   * [[Metafunctions]]
