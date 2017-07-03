@@ -56,17 +56,30 @@ In the following situations you might want to restrict something to the develope
   * `public` non-static class data members of POD types: as per [[Classes and Structs]] PODTypes are preferable in many situations, but they don't allow you to make data members private. In these cases where you also gave a data member a `_` prefix, you should also hide it from the user documentation by `\privatesection` / `\publicsection`
   * any other more sophisticated documentation aimed at developers, e.g. "When sub-classing the CRTP base class, remember to...": Wrap the region in `\cond DEV` followed by `\endcond` later.
 
+## Annotating general
+
+The order of entries in a documentation block shall be
+1. \TYPE (e.g `\file`, `\class` ...) [this is only required for `\file` and if the definition is otherwise excluded]
+1. `\brief Brief description.` [everything should always have this; ENDS WITH A FULL STOP]
+1. `\ingroup (SUB-)MODULENAME` [every non-member shall provide this]
+1. `\author FIRST_NAME SECOND_NAME EMAIL` [only files should have this]
+1. `\tparam example_type Description of template parameter.` [Only templates have this. Should contain any constraints on the parameter, e.g. `Must satisfy seqan3::alphabet_concept.`]
+1. `\param foo Description of foo parameters.` [Only functions have this]
+1. `\details One-line detail comment.` OR
+```
+
+\details
+
+Multi-line
+Detailed description.
+```
+
 ## Annotating functions
 
-All functions shall provide in their `\details` section the following three paragraphs
-```
- * \par Complexity
- * A statement on the complexity, with an O-notation term, e.g. (\f$O(1)\f$).
- * \par Exceptions
- * The level of exception safety (see [[Exceptions]]). Independent of this any user defined exceptions possibly thrown, shall be annotated with `\throws` before the `\details` section-
- * \par Thread safety
- * The level of thread safety (see [[Thread Safety]]).
-```
+All functions shall additionally provide the following paragraphs in their `\details` section :
+1. `\par Complexity` A statement on the complexity, with an O-notation term, e.g. (\f$O(1)\f$).
+1. `\par Exceptions` [The level of exception safety (see [[Exceptions]]). Independent of this any user defined exceptions possibly thrown, shall be annotated with `\throws` before the `\details` section]
+1. `\par Thread safety` The level of thread safety (see [[Thread Safety]]).
 
 ## Handling shortcomings of Doxygen
 
