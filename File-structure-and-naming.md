@@ -85,7 +85,7 @@
 #include <range/v3/view/drop.hpp>
 #include <range/v3/view/take.hpp>
 
-#include <seqan3/container/concepts.hpp>
+#include <seqan3/range/container/concept.hpp>
 
 // here comes the code
 ```
