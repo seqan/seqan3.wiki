@@ -11,4 +11,6 @@ Every function starts with 1., but should at least guarantee 2.
 
 ## Use of exceptions in SeqAn3
 
-TODO
+* Always guarantee at least 2.!!!
+* If you can, enforce 3.
+* move construction, move assignment and swap should always be no-throw, for all other functions heed this advice: https://blog.quasardb.net/when-noexcept-2/
