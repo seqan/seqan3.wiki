@@ -97,7 +97,7 @@ General:
   * use return type auto, only if it actually improves readability
   * use trailing return type only when strictly necessary
 
-Spacing (independent of deceleration, definition or invocation):
+Spacing (independent of declaration, definition or invocation):
   * no space before, no space after `(`
   * always a newline/`;` after `)` except when using trailing return type
 
