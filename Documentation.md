@@ -92,7 +92,7 @@ All functions shall additionally provide the following paragraphs in their `\det
 ### Concepts
 
 Doxygen doesn't handle concepts at all, the current behaviour is:
-  * **(variable) concept definition:** is documented as template variable which is ok.
+  * **(variable) concept definition:** Should be escaped completely and documented as an interface.
   * **constrained templates:** are usually handled ok, an exception are local definitions with `requires requires` which can cause problems and should be escaped with `\cond` ... `\endcond`
   * **constrained function templates:** to prevent the entire requires clause from being added to the return type, move the required clause between function signature and body (instead of between template header and signature)
 
