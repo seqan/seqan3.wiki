@@ -25,11 +25,16 @@
      5. optionally a longer description
   3. **Single-inclusion:** `#pragma once` ([more information](https://en.wikipedia.org/wiki/Pragma_once)); we don't use header guards.
   4. **Names and order of includes:** (an empty line between each block, sorted alphabetically within)
-     1. C system headers (rarely)
-     2. C++ Standard Library headers
-     3. SDSL headers (in `<>`)
-     4. Ranges-V3 headers (in `<>`)
-     5. SeqAn3 headers (also in `<>` !)
+     1. C system library (rarely!)
+     2. C++ Standard Library
+     3. SDSL
+     4. Ranges-V3
+     5. SeqAn3
+     6. Cereal
+     7. UmeSIMD
+     * All headers are always included with `<header>` not with `"header"`, even SeqAn3!
+     * The reasoning for this order is System → required Dependencies → SeqAn → optional Dependencies (because the inclusion of optional dependencies might depend on values/macros from other headers, especially `platform.hpp`)
+     * Of course there are exceptions to this rule, but they should be very well argued!
 
   5. *rest of file* (likely starts with a namespace opening)
 
