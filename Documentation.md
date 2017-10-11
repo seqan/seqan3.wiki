@@ -9,7 +9,7 @@ TODO
 ## Configuration
 
 Documentation for users of SeqAn3 shall be generated with these custom settings:
-```
+```ini
 PROJECT_NAME           = "SeqAn3"
 INPUT                  = /where/is/seqan3/include
 STRIP_FROM_PATH        = /where/is/seqan3/include
@@ -24,15 +24,24 @@ COLLABORATION_GRAPH    = NO
 TEMPLATE_RELATIONS     = YES
 DOT_IMAGE_FORMAT       = svg
 INTERACTIVE_SVG        = YES
+ENABLE_PREPROCESSING   = YES
+MACRO_EXPANSION        = YES
+EXPAND_ONLY_PREDEF     = YES
+PREDEFINED             = "CEREAL_SERIALIZE_FUNCTION_NAME=serialize" \
+                         "CEREAL_LOAD_FUNCTION_NAME=load" \
+                         "CEREAL_SAVE_FUNCTION_NAME=save" \
+                         "CEREAL_LOAD_MINIMAL_FUNCTION_NAME=load_minimal" \
+                         "CEREAL_SAVE_MINIMAL_FUNCTION_NAME=save_minimal"
+```
 
+For the user documentation add:
+```ini
 EXCLUDE_SYMBOLS        = detail
-PREDEFINED             = NDEBUG
+PREDEFINED             += NDEBUG
 ```
 
-Developers set the following additionally/differently:
-```
-EXCLUDE_SYMBOLS        = 
-PREDEFINED             =
+For the developer documentation *instead* add:
+```ini
 ENABLED_SECTIONS       = DEV
 EXTRACT_PRIVATE        = YES
 ```
