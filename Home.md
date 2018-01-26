@@ -26,9 +26,9 @@
   * [[Continuous Integration]] -- how it works
   * Writing [[Documentation]] (doxygen)
   * Writing [[Tests]]
+  * All about [CodeReview](https://arne-mertz.de/2017/12/code-reviews-why/) -- worth reading
 
 # Specifications
 
   * I/O
      * [[Tokenization]] -- Specification of Tokenization
-
