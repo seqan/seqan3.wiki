@@ -18,4 +18,6 @@ Bonus, watch this short video:
 * https://www.youtube.com/watch?v=qHgM5UdzPQU
 
 ## Session
-TODO slides
+
+
+[slides](cppsession_slides_constexpr.pdf)
