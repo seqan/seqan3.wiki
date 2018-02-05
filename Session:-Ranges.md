@@ -16,10 +16,10 @@ Roughly speaking Ranges and views do what `seqan::Infix` and `seqan::ModifiedStr
 
 ## Task 1: Reverse complement view
 
-<details><summary>Template code (click to expand)</summary>
-<p>
+<details>
+<summary>Template code (click to expand)</summary>
 
-```c++
+```cpp
 #include <iostream>
 #include <range/v3/all.hpp>
 #include <string>
@@ -59,11 +59,9 @@ int main()
     return 0;
 }
 ```
+</details>
 
-</p></detail>
-
-Solution:
-<details><summary>Click to expand</summary><p>
+<details><summary>Solution: Click to expand</summary><p>
 
 ```c++
 #include <iostream>
@@ -165,7 +163,7 @@ int main()
 }
 ```
 
-</p></detail>
+</p></details>
 
 <details><summary>Solution (click to expand)</summary><p>
 
