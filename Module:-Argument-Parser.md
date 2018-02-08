@@ -41,3 +41,44 @@ Wishlist from h-2:
 Display name of option in help_page:
 Adding function display_type to print the type of the option in the help page. 
 https://gist.github.com/rrahn/443bada256d2d93c172a9eb89752e7ea
+
+Legal ways to specify flags (options without value; short):
+```
+Allowed:
+-i
+-fi (where f is another flag)
+```
+
+Legal ways to specify flags (options without value; long / GNU-style):
+```
+Allowed:
+--iter
+
+(not combinable)
+```
+
+Legal ways to specify options (short):
+```
+Allowed:
+-i 5
+-i5
+
+Not allowed:
+-i=5
+-fi 5 (where f is flag)
+-fi5  (where f is flag)
+-fi=5 (where f is flag)
+```
+
+Legal ways to specify options (long format / GNU-style):
+```
+Allowed:
+--iter 5
+--iter=5
+
+Not allowed:
+--iter5
+```
+
+Questions:
+  * rename option to parameter?
