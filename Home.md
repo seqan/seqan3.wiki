@@ -29,6 +29,21 @@
   * Writing [[Tests]]
   * All about [CodeReview](https://arne-mertz.de/2017/12/code-reviews-why/) -- worth reading
 
+# Modules
+
+* [[argument_parser|Module:-Argument-Parser]]
+* [[alphabet|Module:-Alphabets]]
+* [[ranges|Module:-Ranges]]
+* [[alignments|Module:-Alignments]] 
+* [[indexes|Module:-Indexes]]
+* io
+  * [[core|Module:-IO-General]] tokenisation, virtual_stream
+  * [[sequence|Module:-IO-Sequence]] (Fasta, Fastq...)
+  * [[alignments|Module:-IO-Alignments]] (SAM/BAM/CRAM, Blast)
+  * [[rna_structure|Module:-IO-RNA-Structure]]
+  * [[annotation|Module:-IO-Annotation]] (GTF, GFF...)
+
+
 # Specifications
 
   * I/O
