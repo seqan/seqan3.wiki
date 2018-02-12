@@ -34,7 +34,12 @@
 * [[argument_parser|Module:-Argument-Parser]]
 * [[alphabet|Module:-Alphabets]]
 * [[ranges|Module:-Ranges]]
-* [[alignments|Module:-Alignments]] 
+* [[alignments|Module:-Alignments]]
+  * core
+  * pairwise
+  * pairwise (Myers)
+  * multiple
+* [[find|Module:-Find]]
 * [[indexes|Module:-Indexes]]
 * io
   * [[core|Module:-IO-General]] tokenisation, virtual_stream
