@@ -106,6 +106,8 @@ struct enable_view<view_add_constant<irng_t>> : std::true_type
 
 # `add_constant_fn`
 
+Off to our second type definition:
+
 ```cpp
 struct add_constant_fn
 {
@@ -127,6 +129,8 @@ struct add_constant_fn
 
 };
 ```
+* The first operator facilitates something similar to the constructor, it enables traditional usage of the view a la `auto v = view::add_constant(other_range);`.
+* The second operator enables the pipe notation: `auto v = other_range | view::add_constant;`. It needs to be `friend` or a free function.
 
 # `view::add_constant` 
 
@@ -137,3 +141,5 @@ namespace view
     add_constant_fn const add_constant;
 }
 ```
+
+If you prepend all of the above to the test on [[HowTo write a View]] it should work.
