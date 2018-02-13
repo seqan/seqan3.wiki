@@ -33,3 +33,48 @@ private:
 * *Please note* that these constraints are specific to the view we are just creating. Other views will have different requirements on the reference type or even the range itself (e.g. it could be required to be a `random_access_sequence_concept`).
 * The only data member we have is the reference to original range. Since we know that we do not want to change the original values, i.e. we have a read-only view, we save a `irng_t const & irange`. Other views may very well want to expose the underlying range to modification, you would then have `irng_t && irange` member.
 * Next we define an iterator type. Since `view_add_constant` needs to satisfy basic range requirements, you need to be able to iterate over it. In our case we can stay close to the original and inherit from the original iterator (plus `const` because we hold a `const &` to the original, see above). We are only overloading one operation: the dereference operation, i.e. actually getting the value. This is the place where we interject and call the base class's dereference, but then add the constant 42. Note that this changes the return type of the operation (`reference_t`); it used to be `uint64_t const &` (actually `uint64_t &`, but we added `const` above), now it's `uint64_t` → A new value is always generated as the result of adding `42`.
+* *Note* that more complex views might require drastically more complex iterators and it might make sense to define those externally.
+
+We continue with the public interface:
+```cpp
+public:
+    /* member type definitions */
+    using reference         = uint64_t;
+    using const_reference   = uint64_t;
+    using value_type        = uint64_t;
+
+    using iterator          = iterator_t;
+    using const_iterator    = iterator_t;
+```
+
+* First we define the member types that are required for input ranges. Of course our value type is `uint64_t` as we only operate on ranges over `uint64_t` and we are just adding a number. As we mentioned above, our iterator will always generate new values when dereferenced so the reference types also value types. 
+* *Note:* Other view implementation might be agnostic of the actual value type, e.g. a view that just reverses the elements can do so independent of the type. In that case you pass the reference type through as `using reference = range_reference_t<irng_t>;`. The value type would then be the reference type with any references stripped (`using value_type = std::remove_cv_t<std::remove_reference_t<reference>>;` and the `const_reference` type would be the reference type with `const` added (except if the reference type already is only a value_type in which case it is also just the value type, like in our above example)¹.
+* The iterator type is just the type we defined above. Note that in views the `iterator` and `const_iterator` are always the same type. So for a view "foo" that can potentially modify the underlying range, a `const` version of "foo" **does not protect the underlying range from modification!** Instead create the view over a const version of the underlying range or use a wrapper like `ranges::view::const_` that changes the reference type in the pipe to be const and thereby prevents modification.
+
+```cpp
+    /* constructors and deconstructors */
+    view_add_constant() = default;
+    constexpr view_add_constant(view_add_constant const & rhs) = default;
+    constexpr view_add_constant(view_add_constant && rhs) = default;
+    constexpr view_add_constant & operator=(view_add_constant const & rhs) = default;
+    constexpr view_add_constant & operator=(view_add_constant && rhs) = default;
+    ~view_add_constant() = default;
+
+    view_add_constant(irng_t const & _irange)
+        : irange{_irange}
+    {}
+```
+
+* The constructors are pretty much standard. We have an extra constructor that initialises our range reference from the value passed in. In C++17 this also serves to determine the template parameter if not specified.
+
+
+
+
+
+
+
+
+
+
+
+¹ As new values (rvalues) are returned adding `const` makes no sense, in fact compilers warn if you do.
