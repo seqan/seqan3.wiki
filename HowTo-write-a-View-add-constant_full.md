@@ -64,10 +64,29 @@ public:
         : irange{_irange}
     {}
 ```
-
 * The constructors are pretty much standard. We have an extra constructor that initialises our range reference from the value passed in. In C++17 this also serves to determine the template parameter if not specified.
 
+```
+    /* begin and end */
+    iterator begin() const
+    {
+        return std::cbegin(data_members->irange);
+    }
+    iterator cbegin() const
+    {
+        return begin();
+    }
 
+    iterator end() const
+    {
+        return std::cend(data_members->irange);
+    }
+
+    iterator cend() const
+    {
+        return end();
+    }
+```
 
 
 
