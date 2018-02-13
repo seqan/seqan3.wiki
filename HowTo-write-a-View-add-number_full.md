@@ -106,7 +106,7 @@ struct add_number_fn
                 std::is_same_v<std::decay_t<ranges::range_reference_t<irng_t>>, uint64_t>
     friend auto operator|(irng_t && irange, decltype(std::bind(add_number_fn(),
                                                                std::placeholders::_1,
-                                                               foo)) const & bound_view)
+                                                               uint64_t{0})) const & bound_view)
     {
         bound_view(std::forward<irng_t>(irange));
     }
