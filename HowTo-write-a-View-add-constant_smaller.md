@@ -10,7 +10,7 @@ struct add_constant_fn
                 std::is_same_v<std::decay_t<ranges::range_reference_t<irng_t>>, uint64_t>
     auto operator()(irng_t && irange) const
     {
-        return ranges::view::transform(std::forward<irng_t>(irange), [] (uint64_t const in) { return in + 42});
+        return ranges::view::transform(std::forward<irng_t>(irange), [] (uint64_t const in) { return in + 42; });
     }
 
     template <typename irng_t>
@@ -18,7 +18,7 @@ struct add_constant_fn
                 std::is_same_v<std::decay_t<ranges::range_reference_t<irng_t>>, uint64_t>
     friend auto operator|(irng_t && irange, add_constant_fn const &)
     {
-        return ranges::view::transform(std::forward<irng_t>(irange), [] (uint64_t const in) { return in + 42});
+        return ranges::view::transform(std::forward<irng_t>(irange), [] (uint64_t const in) { return in + 42; });
     }
 
 };
@@ -40,7 +40,7 @@ Or you can even get rid of the generator and use the transform directly:
 ```cpp
 namespace view
 {
-    auto const add_constant =  ranges::transform([] (uint64_t const in) { return in + 42});
+    auto const add_constant =  ranges::view::transform([] (uint64_t const in) { return in + 42; });
 }
 ```
 
