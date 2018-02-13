@@ -122,7 +122,7 @@ struct add_constant_fn
     template <typename irng_t>
         requires /*input_range_concept<irng_t> &&*/
                 std::is_same_v<std::decay_t<ranges::range_reference_t<irng_t>>, uint64_t>
-    friend auto operator|(irng_t && irange)
+    friend auto operator|(irng_t && irange, add_constant_fn const &)
     {
         return view_add_constant{std::forward<irng_t>(irange)};
     }
@@ -130,7 +130,7 @@ struct add_constant_fn
 };
 ```
 * The first operator facilitates something similar to the constructor, it enables traditional usage of the view a la `auto v = view::add_constant(other_range);`.
-* The second operator enables the pipe notation: `auto v = other_range | view::add_constant;`. It needs to be `friend` or a free function.
+* The second operator enables the pipe notation: `auto v = other_range | view::add_constant;`. It needs to be `friend` or a free function and takes two arguments (both sides of the operation).
 
 # `view::add_constant` 
 
