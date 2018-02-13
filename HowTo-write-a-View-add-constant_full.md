@@ -70,7 +70,7 @@ public:
     /* begin and end */
     iterator begin() const
     {
-        return std::cbegin(data_members->irange);
+        return std::cbegin(irange);
     }
     iterator cbegin() const
     {
@@ -79,15 +79,16 @@ public:
 
     iterator end() const
     {
-        return std::cend(data_members->irange);
+        return std::cend(irange);
     }
 
     iterator cend() const
     {
         return end();
     }
+};
 ```
-
+* Finally we add begin and end iterators. Our iterator type can be created from the underlying iterator type, because we added a constructor above. And, as noted above, the `const` and non-`const` versions are the same.
 
 
 
