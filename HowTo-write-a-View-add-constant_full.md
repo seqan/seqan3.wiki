@@ -106,3 +106,34 @@ struct enable_view<view_add_constant<irng_t>> : std::true_type
 
 # `add_constant_fn`
 
+```cpp
+struct add_constant_fn
+{
+    template <typename irng_t>
+        requires /*input_range_concept<irng_t> &&*/
+                std::is_same_v<std::decay_t<ranges::range_reference_t<irng_t>>, uint64_t>
+    auto operator()(irng_t && irange) const
+    {
+        return view_add_constant{std::forward<irng_t>(irange)};
+    }
+
+    template <typename irng_t>
+        requires /*input_range_concept<irng_t> &&*/
+                std::is_same_v<std::decay_t<ranges::range_reference_t<irng_t>>, uint64_t>
+    friend auto operator|(irng_t && irange)
+    {
+        return view_add_constant{std::forward<irng_t>(irange)};
+    }
+
+};
+```
+
+# `view::add_constant` 
+
+Finally we add an instance of `add_constant_fn` to namespace `view`:
+```cpp
+namespace view
+{
+    add_constant_fn const add_constant;
+}
+```
