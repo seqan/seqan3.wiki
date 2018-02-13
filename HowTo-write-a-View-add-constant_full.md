@@ -66,7 +66,7 @@ public:
 ```
 * The constructors are pretty much standard. We have an extra constructor that initialises our range reference from the value passed in. In C++17 this also serves to determine the template parameter if not specified.
 
-```
+```cpp
     /* begin and end */
     iterator begin() const
     {
@@ -89,12 +89,20 @@ public:
 };
 ```
 * Finally we add begin and end iterators. Our iterator type can be created from the underlying iterator type, because we added a constructor above. And, as noted above, the `const` and non-`const` versions are the same.
+* *Note* that if you want your view to be stronger that an `input_range`, e.g. be a `sized_range` or even a `random_access_range`, you would need to define additional member types (`size_type`, `difference_type`) and additional member functions (`size()`, `operator[]`...).
+* To have your new view actually be treated as such by the range-v3-library, you need to also overload this metafunction:
+```cpp
+namespace ranges::v3
+{
 
+template <typename irng_t>
+struct enable_view<view_add_constant<irng_t>> : std::true_type
+{};
 
+} // namespace ranges::v3
+```
 
+<sub>¹ As new values (rvalues) are returned adding `const` makes no sense, in fact compilers warn if you do.</sub>
 
+# `add_constant_fn`
 
-
-
-
-¹ As new values (rvalues) are returned adding `const` makes no sense, in fact compilers warn if you do.
