@@ -22,9 +22,9 @@ int main()
     std::cout << '\n'; // should print: 43 47 64 131 98 87 49
 
     // combine it with other views:
-    for (auto && i : in | view::add_constant | ranges::view::reverse)
-        std::cout << i << ' ';
-    std::cout << '\n'; // should print: 49 87 98 131 48 46 43
+//    for (auto && i : in | view::add_constant | ranges::view::reverse)
+//        std::cout << i << ' ';
+//    std::cout << '\n'; // should print: 49 87 98 131 48 46 43
 }
 ```
 
@@ -47,9 +47,9 @@ int main()
     std::cout << '\n'; // should print: 43 47 64 131 98 87 49
 
     // combine it with other views:
-    for (auto && i : in | view::add_number(42) | ranges::view::reverse)
-        std::cout << i << ' ';
-    std::cout << '\n'; // should print: 49 87 98 131 48 46 43
+//    for (auto && i : in | view::add_number(42) | ranges::view::reverse)
+//        std::cout << i << ' ';
+//    std::cout << '\n'; // should print: 49 87 98 131 48 46 43
 }
 ```
 
