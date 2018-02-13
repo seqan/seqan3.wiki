@@ -17,10 +17,14 @@ int main()
 {
     std::vector<uint64_t> in{1, 4, 6, 89, 56, 45, 7};
 
-    for (auto && i : in | view::add_number)
+    for (auto && i : in | view::add_constant)
         std::cout << i << ' ';
-    std::cout << '\n';
-    // should print: 43 47 64 131 98 87 49
+    std::cout << '\n'; // should print: 43 47 64 131 98 87 49
+
+    // combine it with other views:
+    for (auto && i : in | view::add_constant | ranges::view::reverse)
+        std::cout << i << ' ';
+    std::cout << '\n'; // should print: 49 87 98 131 48 46 43
 }
 ```
 
@@ -31,3 +35,25 @@ We will first develop a full solution and then see how we can use existing range
 
 # The `add_number` view
 
+Now, we will do the same as above, but this time our view will take a variable that is to be added (it could be a number other than 42, but it isn't of course):
+
+```cpp
+int main()
+{
+    std::vector<uint64_t> in{1, 4, 6, 89, 56, 45, 7};
+
+    for (auto && i : in | view::add_number(42))
+        std::cout << i << ' ';
+    std::cout << '\n'; // should print: 43 47 64 131 98 87 49
+
+    // combine it with other views:
+    for (auto && i : in | view::add_number(42) | ranges::view::reverse)
+        std::cout << i << ' ';
+    std::cout << '\n'; // should print: 49 87 98 131 48 46 43
+}
+```
+
+Again, we will first develop a full solution and then see how we can use existing ranges to simplify this.
+
+*  [[The full solution|HowTo-write-a-View-add-number_full]] with an implementation of `view_add_number`, `add_number_fn` and `view::add_number`
+*  [[A smaller solution|HowTo-write-a-View-add-number_smaller]] with an implementation of `view_add_number` omitted, but not as minimal as before (we need `add_number_fn`).
