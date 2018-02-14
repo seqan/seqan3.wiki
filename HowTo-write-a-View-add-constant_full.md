@@ -6,20 +6,45 @@ We start with the first part of the implementation:
 #include <iostream>
 
 template <typename irng_t>
-    requires /*input_range_concept<irng_t> &&*/
+    requires (bool)ranges::Range<irng_t>() &&
              std::is_same_v<std::decay_t<ranges::range_reference_t<irng_t>>, uint64_t>
 class view_add_constant
 {
 private:
     /* data members == "the state" */
-    irng_t const & irange;
+    struct data_members_t
+    {
+        irng_t const & irange;
+    };
+    std::shared_ptr<data_members_t> data_members;
+```
+* For convenience we have included all of range-v3; in production code, you will want to actually select your required headers
+* `view_add_constant` is a class template, because it needs to hold a reference to the original range it operates on; this range's type is passed in a as template parameter on which we enforce certain constraints. The most basic constraint is to enforce that it actually is an input range (we have commented this out for demonstration purposes, because the concept is not yet available in ranges – it is available in SeqAn, though, so if you write code in SeqAn, do check this!). The second constraint is that the input range is actually a range over `uint64_t` (possibly with reference or `const`). 
+* *It is important to remember* that we always deal with the `range_reference_t` (not the `range_value_t`) as dereferencing an iterator or calling `[]` on a range returns something of the `range_reference_t` not the `range_value_t` (the reference type may or may not actually contain a `&`).
+* *Please note* that these constraints are specific to the view we are just creating. Other views will have different requirements on the reference type or even the range itself (e.g. it could be required to satisfy `random_access_range_concept`).
+* The only data member we have is the reference to original range. Since we know that we do not want to change the original values, i.e. we have a read-only view, we save a `irng_t const & irange`. Other views may very well want to expose the underlying range to modification, you would then have `irng_t & irange` member.
+* Why do we put the member variables inside an extra data structure stored in a smart pointer? A requirement of views is that they be copy-able in constant time, e.g. there should be no expensive operations like allocations during copying. An easy and good way to achieve implicit sharing of the data members is to put them inside a `shared_ptr`. Thereby all copies share the data_members and they get deleted with the last copy.
+* While this is not strictly necessary in this example, because the state is just a single reference (and copying that would always be constant time) it is good practice and it also enables our data structure to be default-constructible. This is another requirement of views – and having a top-level reference member prevents this. [Of course you can use a top-level pointer instead of a reference, but we don't like raw pointers anymore!]
 
+```cpp
     /* the iterator type */
     struct iterator_t : ranges::iterator_t<irng_t const>
     {
         using base = ranges::iterator_t<irng_t const>;
 
+        iterator_t() = default;
         iterator_t(base const & b) : base{b} {}
+
+        iterator_t operator++(int)
+        {
+            return static_cast<base&>(*this)++;
+        }
+
+        iterator_t & operator++()
+        {
+            ++static_cast<base&>(*this);
+            return (*this);
+        }
 
         uint64_t operator*() const
         {
@@ -27,13 +52,10 @@ private:
         }
     };
 ```
-* For convenience we have included all of range-v3; in production code, you will want to actually select your required headers
-* `view_add_constant` is a class template, because it needs to hold a reference to the original range it operates on; this range's type is passed in a as template parameter on which we enforce certain constraints. The most basic constraint is to enforce that it actually is an input range (we have commented this out for demonstration purposed, because the concept is not yet available in ranges – it is available in SeqAn, though, so if you write code in SeqAn, do check this!). The second constraint is that the input range is actually a range over `uint64_t` (possibly with reference or `const`). 
-* *It is important to remember* that we always deal with the `range_reference_t` (not the `range_value_t`) as dereferencing an iterator or calling `[]` on a range returns something of the `range_reference_t` not the `range_value_t` (there reference type may or may not actually contain a `&`).
-* *Please note* that these constraints are specific to the view we are just creating. Other views will have different requirements on the reference type or even the range itself (e.g. it could be required to be a `random_access_sequence_concept`).
-* The only data member we have is the reference to original range. Since we know that we do not want to change the original values, i.e. we have a read-only view, we save a `irng_t const & irange`. Other views may very well want to expose the underlying range to modification, you would then have `irng_t && irange` member.
-* Next we define an iterator type. Since `view_add_constant` needs to satisfy basic range requirements, you need to be able to iterate over it. In our case we can stay close to the original and inherit from the original iterator (plus `const` because we hold a `const &` to the original, see above). We are only overloading one operation: the dereference operation, i.e. actually getting the value. This is the place where we interject and call the base class's dereference, but then add the constant 42. Note that this changes the return type of the operation (`reference_t`); it used to be `uint64_t const &` (actually `uint64_t &`, but we added `const` above), now it's `uint64_t` → A new value is always generated as the result of adding `42`.
-* *Note* that more complex views might require drastically more complex iterators and it might make sense to define those externally.
+
+* Next we define an iterator type. Since `view_add_constant` needs to satisfy basic range requirements, you need to be able to iterate over it. In our case we can stay close to the original and inherit from the original iterator (plus `const` because we hold a `const &` to the original, see above).
+* For the iterator to satisfy the input_iterator_concept we need to overload the increment operators so that their return type is of our class and not the base class. The actually important overload is of the dereference operation, i.e. actually getting the value. This is the place where we interject and call the base class's dereference, but then add the constant 42. Note that this changes the return type of the operation (`reference_t`); it used to be `uint64_t const &` (actually `uint64_t &`, but we added `const` above), now it's `uint64_t` → A new value is always generated as the result of adding `42`.
+* *Note* that more complex views might require drastically more complex iterators and it might make sense to define those externally. In general iterators involve a lot of boilerplate code, depending on the scope of your project it might make sense to add your own iterator base classes, using CRTP also helps re-use code and not having to create "non-functional" overloads.
 
 We continue with the public interface:
 ```cpp
@@ -60,8 +82,8 @@ public:
     constexpr view_add_constant & operator=(view_add_constant && rhs) = default;
     ~view_add_constant() = default;
 
-    view_add_constant(irng_t const & _irange)
-        : irange{_irange}
+    view_add_constant(irng_t const & irange)
+        : data_members{new data_members_t{irange}}
     {}
 ```
 * The constructors are pretty much standard. We have an extra constructor that initialises our range reference from the value passed in. In C++17 this also serves to determine the template parameter if not specified.
@@ -102,6 +124,14 @@ struct enable_view<view_add_constant<irng_t>> : std::true_type
 } // namespace ranges::v3
 ```
 
+Now is also a good time to check whether your class satisfies the concepts it needs to meet:
+
+```cpp
+static_assert((bool)ranges::InputRange<view_add_constant<std::vector<uint64_t>>>());
+static_assert((bool)ranges::View<view_add_constant<std::vector<uint64_t>>>());
+```
+If these fail, you have done something wrong somewhere. The compilers don't yet tell you why certain concept checks fail (especially when using the range library's hacked concept implementation) so you need to add more basic concept checks and try which ones succeed and which break to get hints on which requirements you are failing. A likely candidate is your iterator not meeting the input_iterator_concept.
+
 <sub>¹ As new values (rvalues) are returned adding `const` makes no sense, in fact compilers warn if you do.</sub>
 
 # `add_constant_fn`
@@ -138,7 +168,9 @@ Finally we add an instance of `add_constant_fn` to namespace `view`:
 ```cpp
 namespace view
 {
-    add_constant_fn const add_constant;
+
+add_constant_fn const add_constant;
+
 }
 ```
 
