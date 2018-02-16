@@ -6,9 +6,6 @@
 
 ## Task 1: Reverse complement view
 
-<details>
-<summary>Template code (click to expand)</summary>
-
 ```cpp
 #include <iostream>
 #include <range/v3/all.hpp>
@@ -49,7 +46,6 @@ int main()
     return 0;
 }
 ```
-</details>
 
 <details><summary>Solution: Click to expand</summary><p>
 
@@ -97,8 +93,6 @@ int main()
 </p></details>
 
 ## Task 2: Translation
-
-<details><summary>Template code (click to expand)</summary><p>
 
 ```c++
 #include <iostream>
@@ -152,8 +146,6 @@ int main()
     return 0;
 }
 ```
-
-</p></details>
 
 <details><summary>Solution (click to expand)</summary><p>
 
