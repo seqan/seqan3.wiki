@@ -147,7 +147,7 @@ int main()
 }
 ```
 
-<details><summary>Solution (click to expand)</summary><p>
+<details><summary>Solution (click to expand)</summary>
 
 ```c++
 #include <iostream>
@@ -210,10 +210,10 @@ int main()
 }
 ```
 
-</p></detail>
+</details>
 
 
-<details><summary>Solution 6-frame translation in view-of-views (click to expand)</summary><p>
+<details><summary>Solution 6-frame translation in view-of-views (click to expand)</summary>
 
 ```c++
 #include <iostream>
@@ -316,11 +316,10 @@ int main()
 }
 ```
 
-</p></detail>
-
 The last code generates:
 
 ```
 [[T,F,M,F,T,X],[R,L,C,L,R],[V,Y,V,Y,X],[T,*,T,*,T,X],[R,K,H,K,R],[V,N,I,N,X]]
 [[T,*,R,H,T,X],[L,S,G,I,R],[L,A,A,Y,X],[T,*,A,A,K,X],[R,K,P,L,S],[V,S,R,*,X]]
 ```
+</details>
