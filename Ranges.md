@@ -25,11 +25,11 @@ std::cout << *v.begin() << '\n'; // prints '36'
 ```
 And the point here is that only one "squaring-operation" actually happens and that it happens when we dereference the iterator, not before(because of lazy evaluation!).
 
-What type is `v`?  It is some implementation defined type that is guaranteed to satisfy certain range concepts: the input-range concept (it is iterable and readable) and the view concept. The view concept has some important requirements, among them that the type is "light-weight", i.e. copy'able in constant time.
+What type is `v`?  It is some implementation defined type that is guaranteed to satisfy certain range concepts: the input-range concept (it is iterable and readable) and the view concept. The view concept has some important requirements, among them that the type is "light-weight", i.e. copy'able in constant time. So while views *appear* like containers, they behave more like iterators.
 
 ## Writing view types
 
-[[Tutorial 1|HowTo write a Small View]]: A small tutorial to write basic views as combinations/modifications of existing views.
+[[Tutorial 1|HowTo write a Small View]]: A small tutorial to write basic views as combinations/modifications of existing views. **Everyone working on SeqAn3 should understand this.**
 
-[[Tutorial 2|HowTo write a View]] : An in-depth look at writing complete view implementations.
+[[Tutorial 2|HowTo write a View]] : An in-depth look at writing complete view implementations. **Relevant for people implementing a complete view** :wink:
 
