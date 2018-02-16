@@ -1,6 +1,6 @@
 # A smaller version without custom `view_add_constant`
 
-This time we will make use of `ranges::view::transform` and not implement our own view. `ranges::view::transform` takes a lambda function that it applies to all elements:
+This time we will make use of `ranges::view::transform` and not implement our own view. This means from the three entities described previously, the first is no longer needed. `ranges::view::transform` takes a lambda function that it applies to all elements:
 
 ```cpp
 struct add_constant_fn
@@ -44,6 +44,6 @@ namespace view
 }
 ```
 
-This creates a new generator that has the lambda hardcoded, but otherwise acts like transform and in our case does all we want.
+This creates a new generator that has the lambda hardcoded, but otherwise acts like transform and in our case does all we want. In this case, the first and second entities are no longer needed.
 
 **If you can, write your views as combinations of existing views. But be aware that this is not always possible and sometimes the performance overhead or the loss of flexibility make writing your own complete implementation necessary.**
