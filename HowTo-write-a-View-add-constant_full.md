@@ -55,7 +55,7 @@ private:
 
 * Next we define an iterator type. Since `view_add_constant` needs to satisfy basic range requirements, you need to be able to iterate over it. In our case we can stay close to the original and inherit from the original iterator (plus `const` because we hold a `const &` to the original, see above).
 * For the iterator to satisfy the input_iterator_concept we need to overload the increment operators so that their return type is of our class and not the base class. The actually important overload is of the dereference operation, i.e. actually getting the value. This is the place where we interject and call the base class's dereference, but then add the constant 42. Note that this changes the return type of the operation (`reference_t`); it used to be `uint64_t const &` (actually `uint64_t &`, but we added `const` above), now it's `uint64_t` → A new value is always generated as the result of adding `42`.
-* *Note* that more complex views might require drastically more complex iterators and it might make sense to define those externally. In general iterators involve a lot of boilerplate code, depending on the scope of your project it might make sense to add your own iterator base classes, using CRTP also helps re-use code and not having to create "non-functional" overloads.
+* *Note* that more complex views might require drastically more complex iterators and it might make sense to define those externally. In general iterators involve a lot of [boilerplate code](https://en.wikipedia.org/wiki/Boilerplate_code), depending on the scope of your project it might make sense to add your own iterator base classes, using CRTP also helps re-use code and not having to create "non-functional" overloads.
 
 We continue with the public interface:
 ```cpp
