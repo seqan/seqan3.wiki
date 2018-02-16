@@ -4,8 +4,8 @@
 #include <functional>
 
 template <typename irng_t>
-    requires /*input_range_concept<irng_t> &&*/
-             std::is_same_v<std::decay_t<ranges::range_reference_t<irng_t>>, uint64_t>
+//     requires (bool)ranges::InputRange<irng_t>() &&
+//              std::is_same_v<std::decay_t<ranges::range_reference_t<irng_t>>, uint64_t>
 class view_add_number
 {
 private:
@@ -16,21 +16,40 @@ private:
         uint64_t const the_number;
     };
     std::shared_ptr<data_members_t> data_members;
+```
+* We have added an additional member, the number that we want to add
 
+```cpp
     /* the iterator type */
     struct iterator_t : ranges::iterator_t<irng_t const>
     {
-        uint64_t const the_number;
+        uint64_t the_number;
 
         using base = ranges::iterator_t<irng_t const>;
 
+        iterator_t() = default;
         iterator_t(base const & b, uint64_t const n) : base{b}, the_number{n} {}
+
+        iterator_t operator++(int)
+        {
+            return static_cast<base&>(*this)++;
+        }
+
+        iterator_t & operator++()
+        {
+            ++static_cast<base&>(*this);
+            return (*this);
+        }
 
         uint64_t operator*() const
         {
             return *static_cast<base>(*this) + the_number;
         }
     };
+```
+* The iterator is basically the same, but it also holds a copy of the number and add that variable when dereferenced. In cases where the iterator needs access to more parts of the view's state, it might be more practical to save a (raw) pointer to the views `data_members`
+
+```cpp
 
 public:
     /* member type definitions */
@@ -41,8 +60,6 @@ public:
     using iterator          = iterator_t;
     using const_iterator    = iterator_t;
 
-    using size_type         = ranges::size_type_t<irng_t>;
-    using difference_type   = ranges::difference_type_t<irng_t>;
 
     /* constructors and deconstructors */
     view_add_number() = default;
@@ -76,8 +93,10 @@ public:
         return end();
     }
 };
-
-namespace ranges::v3
+```
+* Nothing has changed here, except that constructors also take the number second argument
+```cpp
+namespace ranges
 {
 
 template <typename irng_t>
@@ -86,14 +105,20 @@ struct enable_view<view_add_number<irng_t>> : std::true_type
 
 } // namespace ranges::v3
 
+static_assert((bool)ranges::InputRange<view_add_number<std::vector<uint64_t>>>());
+static_assert((bool)ranges::View<view_add_number<std::vector<uint64_t>>>());
+```
+* Nothing has changed here, either.
+
+```cpp
 struct add_number_fn
 {
     template <typename irng_t>
-        requires /*input_range_concept<irng_t> &&*/
-                std::is_same_v<std::decay_t<ranges::range_reference_t<irng_t>>, uint64_t>
+//         requires (bool)ranges::InputRange<irng_t>() &&
+//                  std::is_same_v<std::decay_t<ranges::range_reference_t<irng_t>>, uint64_t>
     auto operator()(irng_t && irange, uint64_t const the_number) const
     {
-        return view_add_number{irange, the_number};
+        return view_add_number{std::forward<irng_t>(irange), the_number};
     }
 
     auto operator()(uint64_t const the_number) const
@@ -101,18 +126,21 @@ struct add_number_fn
         return std::bind(add_number_fn(), std::placeholders::_1, the_number);
     }
 
-    template <typename irng_t>
-        requires /*input_range_concept<irng_t> &&*/
-                std::is_same_v<std::decay_t<ranges::range_reference_t<irng_t>>, uint64_t>
-    friend auto operator|(irng_t && irange, decltype(std::bind(add_number_fn(),
-                                                               std::placeholders::_1,
-                                                               uint64_t{0})) const & bound_view)
-    {
-        bound_view(std::forward<irng_t>(irange));
-    }
-
 };
 
+template <typename irng_t>
+//         requires (bool)ranges::InputRange<irng_t>() &&
+//                  std::is_same_v<std::decay_t<ranges::range_reference_t<irng_t>>, uint64_t>
+auto operator|(irng_t && irange, decltype(std::bind(add_number_fn(),
+                                                    std::placeholders::_1,
+                                                    static_cast<uint64_t const &>(0))) const & bound_view)
+{
+    return bound_view(std::forward<irng_t>(irange));
+}
+```
+* TODO explain
+
+```cpp
 namespace view
 {
 
@@ -120,4 +148,4 @@ add_number_fn const add_number;
 
 }
 ```
-operator| doesn't work, yet.
+* This again, is the same as before.
