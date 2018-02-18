@@ -1,3 +1,7 @@
+# `view_add_number`
+
+The view data structure has changed little:
+
 ```cpp
 #include <range/v3/all.hpp>
 #include <iostream>
@@ -60,7 +64,6 @@ public:
     using iterator          = iterator_t;
     using const_iterator    = iterator_t;
 
-
     /* constructors and deconstructors */
     view_add_number() = default;
     constexpr view_add_number(view_add_number const & rhs) = default;
@@ -69,7 +72,7 @@ public:
     constexpr view_add_number & operator=(view_add_number && rhs) = default;
     ~view_add_number() = default;
 
-    view_add_number(irng_t irange, uint64_t const number)
+    view_add_number(irng_t const & irange, uint64_t const number)
         : data_members{new data_members_t{irange, number}}
     {}
 
@@ -94,7 +97,7 @@ public:
     }
 };
 ```
-* Nothing has changed here, except that constructors also take the number second argument
+* Nothing has changed here, except that constructors also take the number as second argument
 ```cpp
 namespace ranges
 {
@@ -109,6 +112,10 @@ static_assert((bool)ranges::InputRange<view_add_number<std::vector<uint64_t>>>()
 static_assert((bool)ranges::View<view_add_number<std::vector<uint64_t>>>());
 ```
 * Nothing has changed here, either.
+
+# `add_number_fn`
+
+We have some structural changes here:
 
 ```cpp
 struct add_number_fn
@@ -140,6 +147,10 @@ auto operator|(irng_t && irange, decltype(std::bind(add_number_fn(),
 ```
 * TODO explain
 
+# `view::add_number`
+
+This again, is the same as before:
+
 ```cpp
 namespace view
 {
@@ -148,4 +159,3 @@ add_number_fn const add_number;
 
 }
 ```
-* This again, is the same as before.
