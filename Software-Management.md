@@ -1,7 +1,5 @@
 # Description
 
-## Github Issue Template
-
 ## Github-Project Note Template
 
 ```
