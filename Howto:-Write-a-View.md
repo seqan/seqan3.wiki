@@ -4,6 +4,7 @@ All of these HowTos require:
 * GCC >= 6 or Clang >= 3.7
 * an up-to-date cone of the [range-v3 git repository](https://github.com/ericniebler/range-v3)
 * building your apps with `-std=c++14 -I/path/to/range-v3/include`
+* SeqAn is not required
 
 ## Combining existing views
 
@@ -29,7 +30,7 @@ auto orig_inf =                      // TODO: implement
 std::cout << orig_inf << '\n';       // should print [T,T,A,T,G]
 ```
 
-[[View the HowTo|HowTo: Write a View - RevComp]]
+→[[Visit the HowTo|HowTo: Write a View - RevComp]]←
 
 ### Translation view
 
