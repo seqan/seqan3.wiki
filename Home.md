@@ -33,10 +33,15 @@ TODO: rework or remove these:
     * The [[Contributor License Agreement]] -- you need to sign this
     * [Good Code Reviews](https://arne-mertz.de/2017/12/code-reviews-why/) -- worth reading
     * The [[Software Management]]
-  * [[Documentation]]
-  * [[Tests]]
-  * [[Benchmarks]]
-  * [[Continuous Integration]]
+  * Documentation:
+    * [[Setup|Setting up Documentation]]
+    * [[Guidelines for Writing|Writing Documentation]]
+  * Testing:
+    * [[Unit tests|Tests]] -- Maintaining correctness
+    * [[Benchmarks]] -- Maintaining performance
+    * [[Continuous Integration]]
+  * Deployment:
+    * ?
 
 # HowTos
 
