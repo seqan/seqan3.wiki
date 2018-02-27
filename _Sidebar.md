@@ -1,11 +1,14 @@
+
 # General Reading
 
-  * [[C++17]]
-  * [[Concepts TS]]
-  * [[Dynamic and Static Polymorphism]]
-  * [[Ranges]]
-  * [[Strong Types]]
-  * [[CRTP]]
+On Modern C++ and design patterns used in SeqAn:
+
+* [[C++17]]
+* [[Concepts TS]]
+* [[Dynamic and Static Polymorphism]]
+* [[Ranges]]
+* [[Strong Types]]
+* [[CRTP]]
 
 # Library Coding Guide
 
@@ -16,20 +19,28 @@
   * [[Metafunctions]]
   * [[Classes and Structs]]
 
-TODO: rework or remove these:
-  * [[General Design Decisions]] 
-  * [[Design Patterns]]
 
 # Infrastructure
+
+### Hosting / version control / contributing:
 
   * The [[Git repositories]]
   * The [[Git workflow]]
   * The [[Contributor License Agreement]]
+  * [Good Code Reviews](https://arne-mertz.de/2017/12/code-reviews-why/)
   * The [[Software Management]]
+
+### Documentation
+  * [[Setup|Setting up Documentation]]
+  * [[Guidelines for Writing|Writing Documentation]]
+
+### Testing
+  * [[Unit tests|Tests]]
+  * [[Benchmarks]]
   * [[Continuous Integration]]
-  * Writing [[Documentation]] (doxygen)
-  * Writing [[Tests]]
-  * All about [CodeReview](https://arne-mertz.de/2017/12/code-reviews-why/)
+
+### Deployment:
+  * ?
 
 # HowTos
 
