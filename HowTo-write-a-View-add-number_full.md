@@ -148,11 +148,11 @@ auto operator|(irng_t && irange, decltype(std::bind(add_number_fn(),
 * First of all we need to acknowledge that we need both the input range **and** the number to construct our `view_add_number`, see our constructor above
 * The first overloaded `operator()` takes just these and easily facilitates the "functional" use of the view:
 ```cpp
-auto v = view::take(view::add_number(my_vector, 7), 3)
+auto v = view::take(view::add_number(my_vector, 7), 3);
 ```
-* but what we also want is the pipe notation:
+* but we also want the pipe notation:
 ```cpp
-auto v = my_vector | view::add_number(7) | view::take(3)
+auto v = my_vector | view::add_number(7) | view::take(3);
 ```
 * To make this work we need to be able to call our generator class's `operator()` with one argument, the number, but *delay* the actual construction until we also get input range from `operator|`; we do this in the second `operator()` definition by *binding* the first `operator()` (the one that takes two arguments) with the given number argument and a *placeholder* for input range.
 * We then overload the `operator|` as we did before (with the input range as left argument), but this time we take a right argument of exactly the bound type that the second `operator()` returns! (You gotta love modern C++!)
