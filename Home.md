@@ -1,27 +1,29 @@
 [[OLD_HOME]]
 
 
-# Code Guide
+# General Reading
 
-  * [[Introduction]] to SeqAn3
-  * Modern C++
-    * [[C++17]] -- a small guide to modern C++
-    * [[Concepts TS]] -- a small guide to C++ Concepts
-    * [[Ranges]] -- a small guide to C++ Ranges
-    * [[Stong Types]] -- a small guide to use strong types for expressive coding
-  * [[General Design Decisions]]
+On Modern C++ and design patterns used in SeqAn:
+
+* [[C++17]] -- a small guide to modern C++
+* [[Concepts TS]] -- a small guide to C++ Concepts
+* [[Dynamic and Static Polymorphism]]
+* [[Ranges]] -- a small guide to C++ Ranges
+* [[Strong Types]] -- a small guide to use strong types for expressive coding
+* [[CRTP]] -- the Curiously Recurring Template Pattern
+
+# Library Coding Guide
+
   * [[Library structure]] -- filesystem, module and namespace hierarchies
-  * [[File structure and naming]] -- where to find/put what in a file
+  * [[File structure and naming]] -- where to find/put what inside a file
   * [[General formatting]] -- Spacing, Indention, Alignment and Naming
-  * [[Functions]]
-  * [[Metafunctions]]
-  * [[Classes and Structs]]
-  * [[Dynamic and Static Polymorphism]]
+  * [[Functions]] -- functions, arguments, return types...
+  * [[Metafunctions]] -- "functions" always evaluated at compile time
+  * [[Classes and Structs]] -- 
+
+TODO: rework or remove these:
+  * [[General Design Decisions]] 
   * [[Design Patterns]]
-
-# HowTos
-
-  * [[Write a View|HowTo: Write a View]]
 
 # Infrastructure
 
@@ -34,7 +36,13 @@
   * Writing [[Tests]]
   * All about [CodeReview](https://arne-mertz.de/2017/12/code-reviews-why/) -- worth reading
 
+# HowTos
+
+  * [[Write a View|HowTo: Write a View]]
+
 # Modules
+
+Documents on high-level design decisions in certain modules:
 
 * [[argument_parser|Module:-Argument-Parser]]
 * [[alphabet|Module:-Alphabets]]
