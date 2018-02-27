@@ -1,47 +1,36 @@
-# Code Guide
+# General Reading
 
-  * [[Introduction]] to SeqAn3
-  * Modern C++
-    * [[C++17]]
-    * [[Concepts TS]]
-    * [[Ranges]]
-    * [[Stong Types]]
-  * [[General Design Decisions]]
+  * [[C++17]]
+  * [[Concepts TS]]
+  * [[Dynamic and Static Polymorphism]]
+  * [[Ranges]]
+  * [[Strong Types]]
+  * [[CRTP]]
+
+# Library Coding Guide
+
   * [[Library structure]]
   * [[File structure and naming]]
   * [[General formatting]]
   * [[Functions]]
   * [[Metafunctions]]
   * [[Classes and Structs]]
-  * [[Dynamic and Static Polymorphism]]
+
+TODO: rework or remove these:
+  * [[General Design Decisions]] 
   * [[Design Patterns]]
 
 # Infrastructure
 
-  * [[Git repositories]] -- what to find where
-  * [[Git workflow]] -- how to create commits and pull requests
-  * [[Contributor License Agreement]] -- you need to sign this
-  * [[Software Management]]
+  * The [[Git repositories]]
+  * The [[Git workflow]]
+  * The [[Contributor License Agreement]]
+  * The [[Software Management]]
   * [[Continuous Integration]]
-  * [[Documentation]]
-  * [[Tests]]
-  * [→CodeReview](https://arne-mertz.de/2017/12/code-reviews-why/)
+  * Writing [[Documentation]] (doxygen)
+  * Writing [[Tests]]
+  * All about [CodeReview](https://arne-mertz.de/2017/12/code-reviews-why/)
 
-# Modules
+# HowTos
 
-* [[argument_parser|Module:-Argument-Parser]]
-* [[alphabet|Module:-Alphabets]]
-* [[ranges|Module:-Ranges]]
-* [[alignments|Module:-Alignments]]
-  * core
-  * pairwise
-  * pairwise (Myers)
-  * multiple
-* [[find|Module:-Find]]
-* [[indexes|Module:-Indexes]]
-* io
-  * [[core|Module:-IO-General]] tokenisation, virtual_stream
-  * [[sequence|Module:-IO-Sequence]] (Fasta, Fastq...)
-  * [[alignments|Module:-IO-Alignments]] (SAM/BAM/CRAM, Blast)
-  * [[rna_structure|Module:-IO-RNA-Structure]]
-  * [[annotation|Module:-IO-Annotation]] (GTF, GFF...)
+  * [[Write a View|HowTo: Write a View]]
