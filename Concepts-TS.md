@@ -159,7 +159,7 @@ int main()
 * static polymorphism, no runtime overhead
 
 **Con**:
-* if we uncomment `print2("foo");` we get an error inside `print2`, not it's signature:
+* if we uncomment `print2("foo");` we get an error *inside* `print2`, not it's signature:
 ```
 doubleTheValue_crtp.cpp: In instantiation of 'void print2(const T&) [with T = char [4]]':
 doubleTheValue_crtp.cpp:42:17:   required from here
