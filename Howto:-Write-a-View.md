@@ -9,30 +9,30 @@ A small tutorial to write basic views as combinations/modifications of existing 
 ### Reverse complement view
 
 ```cpp
-    std::string s{"ACGTTTATGT"};
+std::string s{"ACGTTTATGT"};
 
-    // make reverse complement view
-    auto comp_view =                     // TODO: implement
-    std::cout << comp_view << '\n';      // should print [A,C,A,T,A,A,A,C,G,T]
+// make reverse complement view
+auto comp_view =                     // TODO: implement
+std::cout << comp_view << '\n';      // should print [A,C,A,T,A,A,A,C,G,T]
 
-    // create infix from [1, 6)
-    auto comp_view_inf =                 // TODO: implement
-    std::cout << comp_view_inf << '\n';  // should print [C,A,T,A,A]
+// create infix from [1, 6)
+auto comp_view_inf =                 // TODO: implement
+std::cout << comp_view_inf << '\n';  // should print [C,A,T,A,A]
 
-    // transform back
-    auto orig_inf =                      // TODO: implement
-    std::cout << orig_inf << '\n';       // should print [T,T,A,T,G]
+// transform back
+auto orig_inf =                      // TODO: implement
+std::cout << orig_inf << '\n';       // should print [T,T,A,T,G]
 ```
 
 [[View the HowTo|HowTo: Write a View - RevComp]]
 
 ### Translation view
 
-```
-    std::string s{"ACGTTTATGTTTACGT"};
+```cpp
+std::string s{"ACGTTTATGTTTACGT"};
 
-    auto v =                              // TODO: implement
-    std::cout << v << '\n';               // should print [T,F,M,F,T,X]
+auto v =                              // TODO: implement
+std::cout << v << '\n';               // should print [T,F,M,F,T,X]
 ```
 [[View the HowTo|HowTo: Write a View - Translation]]
 
