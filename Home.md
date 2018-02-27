@@ -27,14 +27,16 @@ TODO: rework or remove these:
 
 # Infrastructure
 
-  * The [[Git repositories]] -- what to find where
-  * The [[Git workflow]] -- how to create commits and pull requests
-  * The [[Contributor License Agreement]] -- you need to sign this
-  * The [[Software Management]]
-  * [[Continuous Integration]] -- how it works
-  * Writing [[Documentation]] (doxygen)
-  * Writing [[Tests]]
-  * All about [CodeReview](https://arne-mertz.de/2017/12/code-reviews-why/) -- worth reading
+  * Hosting / version control / contributing:
+    * The [[Git repositories]] -- what to find where
+    * The [[Git workflow]] -- how to create commits and pull requests
+    * The [[Contributor License Agreement]] -- you need to sign this
+    * [Good Code Reviews](https://arne-mertz.de/2017/12/code-reviews-why/) -- worth reading
+    * The [[Software Management]]
+  * [[Documentation]]
+  * [[Tests]]
+  * [[Benchmarks]]
+  * [[Continuous Integration]]
 
 # HowTos
 
