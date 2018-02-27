@@ -1,5 +1,10 @@
 See [[Ranges]] for an explanation of what a view is.
 
+All of these HowTos require:
+* GCC >= 6 or Clang >= 3.7
+* an up-to-date cone of the [range-v3 git repository](https://github.com/ericniebler/range-v3)
+* building your apps with `-std=c++14 -I/path/to/range-v3/include`
+
 ## Combining existing views
 
 A small tutorial to write basic views as combinations/modifications of existing views. **Everyone working on SeqAn3 should understand this.**
