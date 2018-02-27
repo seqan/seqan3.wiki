@@ -8,7 +8,7 @@ Other stuff:
   - http://cplusplus.github.io/concepts-ts/
   - "Concepts without Concepts" https://akrzemi1.wordpress.com/2016/03/21/concepts-without-concepts/
 
-# Concepts-based polymorphism VS other forms of specialisation
+# Concepts-based specialisation VS other forms of specialisation
 
 In the following we will specialize the operation of doubling a number. In the general case we will want to use multiplication by two, but for integral types we want to use bit shifting.
 We also want to check how programming errors are shown to the user, because it is an important indicator of how easy a solution is (in addition to code complexity).
