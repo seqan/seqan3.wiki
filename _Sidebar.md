@@ -1,7 +1,4 @@
-
 # General Reading
-
-On Modern C++ and design patterns used in SeqAn:
 
 * [[C++17]]
 * [[Concepts TS]]
