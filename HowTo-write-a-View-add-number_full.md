@@ -140,12 +140,24 @@ template <typename irng_t>
 //                  std::is_same_v<std::decay_t<ranges::range_reference_t<irng_t>>, uint64_t>
 auto operator|(irng_t && irange, decltype(std::bind(add_number_fn(),
                                                     std::placeholders::_1,
-                                                    static_cast<uint64_t const &>(0))) const & bound_view)
+                                                    static_cast<uint64_t const &>(0ul))) const & bound_view)
 {
     return bound_view(std::forward<irng_t>(irange));
 }
 ```
-* TODO explain
+* First of all we need to acknowledge that we need both the input range **and** the number to construct our `view_add_number`, see our constructor above
+* The first overloaded `operator()` takes just these and easily facilitates the "functional" use of the view:
+```cpp
+auto v = view::take(view::add_number(my_vector, 7), 3)
+```
+* but what we also want is the pipe notation:
+```cpp
+auto v = my_vector | view::add_number(7) | view::take(3)
+```
+* To make this work we need to be able to call our generator class's `operator()` with one argument, the number, but *delay* the actual construction until we also get input range from `operator|`; we do this in the second `operator()` definition by *binding* the first `operator()` (the one that takes two arguments) with the given number argument and a *placeholder* for input range.
+* We then overload the `operator|` as we did before (with the input range as left argument), but this time we take a right argument of exactly the bound type that the second `operator()` returns! (You gotta love modern C++!)
+* You may have noticed that the `operator|` is no longer a friend inside `add_number_fn` but instead a free function; this is because clang requires the type definition to be complete for the call to `decltype()` to succeed (GCC on the other hand can also handle a definition as `friend`).
+* Another clang-curiosity is the `static_cast<uint64_t const &>(0ul)`; GCC just accepts `0ul` or `uint64_t{}`.
 
 # `view::add_number`
 
