@@ -21,7 +21,7 @@
 
 # HowTos
 
-  * [[Write a View]]
+  * [[Write a View|HowTo: Write a View]]
 
 # Infrastructure
 
