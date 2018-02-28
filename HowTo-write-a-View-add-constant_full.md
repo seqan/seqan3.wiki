@@ -92,7 +92,7 @@ public:
     /* begin and end */
     iterator begin() const
     {
-        return std::cbegin(irange);
+        return std::cbegin(data_members->irange);
     }
     iterator cbegin() const
     {
@@ -101,7 +101,7 @@ public:
 
     iterator end() const
     {
-        return std::cend(irange);
+        return std::cend(data_members->irange);
     }
 
     iterator cend() const
