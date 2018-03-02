@@ -27,9 +27,9 @@ private:
     std::shared_ptr<data_members_t> data_members;
 ```
 
-* The only data member we have is the reference to original range. It may look like we are saving a value here, but depending on the actual specialisation of the class template, `urng_t` may also contain `&` or `const &`. This is desired, of course, if the underlying range is something like a container that is expensive to copy.
+* The only data member we have is the reference to original range. It may look like we are saving a value here, but depending on the actual specialisation of the class template, `urng_t` may also contain `&` or `const &`.
 * Why do we put the member variables inside an extra data structure stored in a smart pointer? A requirement of views is that they be copy-able in constant time, e.g. there should be no expensive operations like allocations during copying. An easy and good way to achieve implicit sharing of the data members is to put them inside a `shared_ptr`. Thereby all copies share the data_members and they get deleted with the last copy.
-* In cases where we only hold a reference, this is not strictly required, but in those cases we still benefit from the fact that storing the reference inside the smart pointer makes our  view default-constructible. This is another requirement of views – and having a top-level reference member prevents this. [Of course you can use a top-level pointer instead of a reference, but we don't like raw pointers anymore!]
+* In cases where we only hold a reference, this is not strictly required, but in those cases we still benefit from the fact that storing the reference inside the smart pointer makes our view default-constructible. This is another requirement of views – and having a top-level reference member prevents this. [Of course you can use a top-level pointer instead of a reference, but we don't like raw pointers anymore!]
 * Other more complex views have more variables or "state" that they might be saving in this data_members.
 
 ```cpp
@@ -122,18 +122,18 @@ public:
 template <typename urng_t>
 //     requires (bool)ranges::InputRange<std::decay_t<urng_t>>() &&
 //              std::is_same_v<std::decay_t<ranges::range_reference_t<std::decay_t<urng_t>>>, uint64_t>
-view_add_constant(urng_t &&) -> view_add_constant<std::add_rvalue_reference_t<urng_t>>;
+view_add_constant(urng_t &&) -> view_add_constant<urng_t>;
 ```
-* We add n [user-defined type deduction guide](http://en.cppreference.com/w/cpp/language/class_template_argument_deduction)
+* We add a [user-defined type deduction guide](http://en.cppreference.com/w/cpp/language/class_template_argument_deduction)
  for our view.
 * Class template argument deduction enables people to use your class template without having to manually specify the template parameter.
-* In C++17 there is automatic deduction, as well, but we need user defined deduction, because we never want to have `urng_t` resolve to a value type. The above guide is sufficient to keep `&` as `&`, `const &` as `const &`, but turn value type into `&&`. For more information on this, see the rules for [reference collapsing and forwarding references](http://en.cppreference.com/w/cpp/language/reference).
+* In C++17 there is automatic deduction, as well, but we need user defined deduction here, if we want to cover both cases of `urng_t` (value tpye and reference type) and don't want to add more complex constructors.
 
 ```cpp
-static_assert((bool)ranges::InputRange<view_add_constant<std::vector<uint64_t>&>>());
-static_assert((bool)ranges::View<view_add_constant<std::vector<uint64_t>&>>());
+static_assert((bool)ranges::InputRange<view_add_constant<std::vector<uint64_t>>>());
+static_assert((bool)ranges::View<view_add_constant<std::vector<uint64_t>>>());
 ```
-* Now is a good time to check whether your class satisfies the concepts it needs to meet. We have picked `std::vector<uint64_t>&` as an underlying type, but others would work, too.
+* Now is a good time to check whether your class satisfies the concepts it needs to meet. We have picked `std::vector<uint64_t>` as an underlying type, but others would work, too.
 * If the checks fail, you have done something wrong somewhere. The compilers don't yet tell you why certain concept checks fail (especially when using the range library's hacked concept implementation) so you need to add more basic concept checks and try which ones succeed and which break to get hints on which requirements you are failing. A likely candidate is your iterator not meeting the InputIterator concept.
 
 <sub>¹ As new values (rvalues) are returned adding `const` makes no sense, in fact compilers warn if you do.</sub>
@@ -150,7 +150,7 @@ struct add_constant_fn
 //                  std::is_same_v<std::decay_t<ranges::range_reference_t<std::decay_t<urng_t>>>, uint64_t>
     auto operator()(urng_t && urange) const
     {
-        return view_add_constant{std::add_rvalue_reference_t<urng_t>(urange)};
+        return view_add_constant{std::forward<urng_t>(urange)};
     }
 
     template <typename urng_t>
@@ -158,14 +158,13 @@ struct add_constant_fn
 //                  std::is_same_v<std::decay_t<ranges::range_reference_t<std::decay_t<urng_t>>>, uint64_t>
     friend auto operator|(urng_t && urange, add_constant_fn const &)
     {
-        return view_add_constant{std::add_rvalue_reference_t<urng_t>(urange)};
+        return view_add_constant{std::forward<urng_t>(urange)};
     }
 
 };
 ```
 * The first operator facilitates something similar to the constructor, it enables traditional usage of the view in the so called function-style: `auto v = view::add_constant(other_range);`.
 * The second operator enables the pipe notation: `auto v = other_range | view::add_constant;`. It needs to be `friend` or a free function and takes two arguments (both sides of the operation).
-* We also add rvalue references here (instead of forwarding), because we want to prevent the `urng_t` type to deduce to a value type.
 
 # `view::add_constant` 
 
