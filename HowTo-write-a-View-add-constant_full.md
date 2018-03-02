@@ -6,19 +6,16 @@ We start with the first part of the implementation:
 #include <iostream>
 
 template <typename urng_t>
-//     requires (bool)ranges::InputRange<urng_t>() &&
-//              std::is_same_v<std::decay_t<ranges::range_reference_t<urng_t>>, uint64_t>
+//     requires (bool)ranges::InputRange<std::decay_t<urng_t>>() &&
+//              std::is_same_v<std::decay_t<ranges::range_reference_t<std::decay_t<urng_t>>>, uint64_t>
 class view_add_constant : public ranges::view_base
 {
-    static_assert(!std::is_same_v<urng_t, std::remove_reference_t<urng_t>>,
-                  "The view must retain either rvalue or lvalue reference to the underlying range.");
 ```
 * For convenience we have included all of range-v3; in production code, you will want to actually select your required headers
 * `view_add_constant` is a class template, because it needs to hold a reference to the original range it operates on; this range's type is passed in a as template parameter on which we enforce certain constraints. The most basic constraint is to enforce that it actually is an input range (we have commented this out for clang, but it works in GCC). The second constraint is that the input range is actually a range over `uint64_t` (possibly with reference or `const`). 
 * *It is important to remember* that we always deal with the `range_reference_t` (not the `range_value_t`) as dereferencing an iterator or calling `[]` on a range returns something of the `range_reference_t` not the `range_value_t` (the reference type may or may not actually contain a `&`).
 * *Please note* that these constraints are specific to the view we are just creating. Other views will have different requirements on the reference type or even the range itself (e.g. it could be required to satisfy `RandomAccessRange`).
 * We inherit from `view_base` which is an empty base class, because being derived from it signals to some library checks that this class is a really trying to be a view.
-* There is another hard constraint, and that is that we create the view over a **reference to another range**. This can be `&`, `const &` or `&&`. One of these has be "included" in the `urng_t` type. [With GCC this can also be enforced through a concept, but the assert is more verbose and the error is readable.]
 
 ```cpp
 private:
@@ -30,10 +27,10 @@ private:
     std::shared_ptr<data_members_t> data_members;
 ```
 
-* The only data member we have is the reference to original range. It may look like we are saving a value here, but we are not since we previously enforced that `urng_t` contains a reference. Why don't we just save `urng_t const & urange;`? Well, some views are not "read-only" they provide access to the underlying range so we generally don't want to enforce `const`. Another problem is that some ranges might not be `const`-iterable so we don't want to enforce `const`. But a regular lvalue-reference (`&`) is not satisfactory either, because we also want to be able to bind temporaries. This is especially necessary in a chain of views inside a pipe where every view functor returns a new temporary. The above solution gives us the possibility to have all kinds of references and automatically pick the least constrained one (more on this below).
+* The only data member we have is the reference to original range. It may look like we are saving a value here, but depending on the actual specialisation of the class template, `urng_t` may also contain `&` or `const &`. This is desired, of course, if the underlying range is something like a container that is expensive to copy.
 * Why do we put the member variables inside an extra data structure stored in a smart pointer? A requirement of views is that they be copy-able in constant time, e.g. there should be no expensive operations like allocations during copying. An easy and good way to achieve implicit sharing of the data members is to put them inside a `shared_ptr`. Thereby all copies share the data_members and they get deleted with the last copy.
-* Remember that our reference type could be `&&` and that makes the enclosing type not copy-able by default, another reason to put it in the shared member! Other more complex views have more variables or "state" that they might be saving in this data structure.
-* Another plus is that it enables our view to be default-constructible. This is another requirement of views – and having a top-level reference member prevents this. [Of course you can use a top-level pointer instead of a reference, but we don't like raw pointers anymore!]
+* In cases where we only hold a reference, this is not strictly required, but in those cases we still benefit from the fact that storing the reference inside the smart pointer makes our  view default-constructible. This is another requirement of views – and having a top-level reference member prevents this. [Of course you can use a top-level pointer instead of a reference, but we don't like raw pointers anymore!]
+* Other more complex views have more variables or "state" that they might be saving in this data_members.
 
 ```cpp
     /* the iterator type */
@@ -91,17 +88,16 @@ public:
     constexpr view_add_constant & operator=(view_add_constant && rhs) = default;
     ~view_add_constant() = default;
 
-    view_add_constant(urng_t urange)
+    view_add_constant(urng_t && urange)
         : data_members{new data_members_t{std::forward<urng_t>(urange)}}
     {}
 ```
-* The constructors are pretty much standard. We have an extra constructor that initialises our range reference from the value passed in. Note that also here the `urng_t` is of a reference type so there are no copies happening anywhere.
-
+* The constructors are pretty much standard. We have an extra constructor that initialises our urange rom the value passed in. Note that this constructor covers all cases of input types (`&`, `const &`, `&&`), because more attributes can be stuck in the actual `urng_t` and because of [reference collapsing](http://en.cppreference.com/w/cpp/language/reference)
 ```cpp
     /* begin and end */
     iterator begin() const
     {
-        return std::cbegin(data_members->irange);
+        return std::cbegin(data_members->urange);
     }
     iterator cbegin() const
     {
@@ -110,7 +106,7 @@ public:
 
     iterator end() const
     {
-        return std::cend(data_members->irange);
+        return std::cend(data_members->urange);
     }
 
     iterator cend() const
@@ -124,8 +120,8 @@ public:
 
 ```cpp
 template <typename urng_t>
-//     requires (bool)ranges::InputRange<urng_t>() &&
-//              std::is_same_v<std::decay_t<ranges::range_reference_t<urng_t>>, uint64_t>
+//     requires (bool)ranges::InputRange<std::decay_t<urng_t>>() &&
+//              std::is_same_v<std::decay_t<ranges::range_reference_t<std::decay_t<urng_t>>>, uint64_t>
 view_add_constant(urng_t &&) -> view_add_constant<std::add_rvalue_reference_t<urng_t>>;
 ```
 * We add n [user-defined type deduction guide](http://en.cppreference.com/w/cpp/language/class_template_argument_deduction)
@@ -150,16 +146,16 @@ Off to our second type definition:
 struct add_constant_fn
 {
     template <typename urng_t>
-//         requires (bool)ranges::InputRange<urng_t>() &&
-//                  std::is_same_v<std::decay_t<ranges::range_reference_t<urng_t>>, uint64_t>
+//         requires (bool)ranges::InputRange<std::decay_t<urng_t>>() &&
+//                  std::is_same_v<std::decay_t<ranges::range_reference_t<std::decay_t<urng_t>>>, uint64_t>
     auto operator()(urng_t && urange) const
     {
         return view_add_constant{std::add_rvalue_reference_t<urng_t>(urange)};
     }
 
     template <typename urng_t>
-//         requires (bool)ranges::InputRange<urng_t>() &&
-//                  std::is_same_v<std::decay_t<ranges::range_reference_t<urng_t>>, uint64_t>
+//         requires (bool)ranges::InputRange<std::decay_t<urng_t>>() &&
+//                  std::is_same_v<std::decay_t<ranges::range_reference_t<std::decay_t<urng_t>>>, uint64_t>
     friend auto operator|(urng_t && urange, add_constant_fn const &)
     {
         return view_add_constant{std::add_rvalue_reference_t<urng_t>(urange)};
