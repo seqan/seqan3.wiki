@@ -7,16 +7,18 @@ The view data structure has changed little:
 #include <iostream>
 #include <functional>
 
-template <typename irng_t>
-//     requires (bool)ranges::InputRange<irng_t>() &&
-//              std::is_same_v<std::decay_t<ranges::range_reference_t<irng_t>>, uint64_t>
-class view_add_number
+template <typename urng_t>
+//     requires (bool)ranges::InputRange<urng_t>() &&
+//              std::is_same_v<std::decay_t<ranges::range_reference_t<urng_t>>, uint64_t>
+class view_add_number : public ranges::view_base
 {
+    static_assert(!std::is_same_v<urng_t, std::remove_reference_t<urng_t>>,
+                  "The view must retain either rvalue or lvalue reference to the underlying range.");
 private:
     /* data members == "the state" */
     struct data_members_t
     {
-        irng_t const & irange;
+        urng_t urange;
         uint64_t const the_number;
     };
     std::shared_ptr<data_members_t> data_members;
@@ -25,11 +27,11 @@ private:
 
 ```cpp
     /* the iterator type */
-    struct iterator_t : ranges::iterator_t<irng_t const>
+    struct iterator_t : ranges::iterator_t<std::remove_reference_t<urng_t> const>
     {
         uint64_t the_number;
 
-        using base = ranges::iterator_t<irng_t const>;
+        using base = ranges::iterator_t<std::remove_reference_t<urng_t> const>;
 
         iterator_t() = default;
         iterator_t(base const & b, uint64_t const n) : base{b}, the_number{n} {}
@@ -72,14 +74,14 @@ public:
     constexpr view_add_number & operator=(view_add_number && rhs) = default;
     ~view_add_number() = default;
 
-    view_add_number(irng_t const & irange, uint64_t const number)
-        : data_members{new data_members_t{irange, number}}
+    view_add_number(urng_t urange, uint64_t const number)
+        : data_members{new data_members_t{std::forward<urng_t>(urange), number}}
     {}
 
     /* begin and end */
     iterator begin() const
     {
-        return {std::cbegin(data_members->irange), data_members->the_number};
+        return {std::cbegin(data_members->urange), data_members->the_number};
     }
     iterator cbegin() const
     {
@@ -88,7 +90,7 @@ public:
 
     iterator end() const
     {
-        return {std::cend(data_members->irange), data_members->the_number};
+        return {std::cend(data_members->urange), data_members->the_number};
     }
 
     iterator cend() const
@@ -99,19 +101,15 @@ public:
 ```
 * Nothing has changed here, except that constructors also take the number as second argument
 ```cpp
-namespace ranges
-{
-
-template <typename irng_t>
-struct enable_view<view_add_number<irng_t>> : std::true_type
-{};
-
-} // namespace ranges::v3
+template <typename urng_t>
+//     requires (bool)ranges::InputRange<urng_t>() &&
+//              std::is_same_v<std::decay_t<ranges::range_reference_t<urng_t>>, uint64_t>
+view_add_number(urng_t &&, uint64_t const) -> view_add_number<std::add_rvalue_reference_t<urng_t>>;
 
 static_assert((bool)ranges::InputRange<view_add_number<std::vector<uint64_t>>>());
 static_assert((bool)ranges::View<view_add_number<std::vector<uint64_t>>>());
 ```
-* Nothing has changed here, either.
+* Nothing has changed here, either, except that the type deduction guide also handles number.
 
 # `add_number_fn`
 
@@ -120,12 +118,12 @@ We have some structural changes here:
 ```cpp
 struct add_number_fn
 {
-    template <typename irng_t>
-//         requires (bool)ranges::InputRange<irng_t>() &&
-//                  std::is_same_v<std::decay_t<ranges::range_reference_t<irng_t>>, uint64_t>
-    auto operator()(irng_t && irange, uint64_t const the_number) const
+    template <typename urng_t>
+//         requires (bool)ranges::InputRange<urng_t>() &&
+//                  std::is_same_v<std::decay_t<ranges::range_reference_t<urng_t>>, uint64_t>
+    auto operator()(urng_t && urange, uint64_t const the_number) const
     {
-        return view_add_number{std::forward<irng_t>(irange), the_number};
+        return view_add_number{std::add_rvalue_reference_t<urng_t>(urange), the_number};
     }
 
     auto operator()(uint64_t const the_number) const
@@ -135,14 +133,14 @@ struct add_number_fn
 
 };
 
-template <typename irng_t>
-//         requires (bool)ranges::InputRange<irng_t>() &&
-//                  std::is_same_v<std::decay_t<ranges::range_reference_t<irng_t>>, uint64_t>
-auto operator|(irng_t && irange, decltype(std::bind(add_number_fn(),
+template <typename urng_t>
+//         requires (bool)ranges::InputRange<urng_t>() &&
+//                  std::is_same_v<std::decay_t<ranges::range_reference_t<urng_t>>, uint64_t>
+auto operator|(urng_t && urange, decltype(std::bind(add_number_fn(),
                                                     std::placeholders::_1,
                                                     static_cast<uint64_t const &>(0ul))) const & bound_view)
 {
-    return bound_view(std::forward<irng_t>(irange));
+    return bound_view(std::add_rvalue_reference_t<urng_t>(urange));
 }
 ```
 * First of all we need to acknowledge that we need both the input range **and** the number to construct our `view_add_number`, see our constructor above
@@ -154,7 +152,7 @@ auto v = view::take(view::add_number(my_vector, 7), 3);
 ```cpp
 auto v = my_vector | view::add_number(7) | view::take(3);
 ```
-* To make this work we need to be able to call our generator class's `operator()` with one argument, the number, but *delay* the actual construction until we also get input range from `operator|`; we do this in the second `operator()` definition by *binding* the first `operator()` (the one that takes two arguments) with the given number argument and a *placeholder* for input range.
+* To make this work we need to be able to call our generator functor's `operator()` with one argument, the number, but *delay* the actual construction until we also get input range from `operator|`; we do this in the second `operator()` definition by *binding* the first `operator()` (the one that takes two arguments) with the given number argument and a *placeholder* for input range.
 * We then overload the `operator|` as we did before (with the input range as left argument), but this time we take a right argument of exactly the bound type that the second `operator()` returns! (You gotta love modern C++!)
 * You may have noticed that the `operator|` is no longer a friend inside `add_number_fn` but instead a free function; this is because clang requires the type definition to be complete for the call to `decltype()` to succeed (GCC on the other hand can also handle a definition as `friend`).
 * Another clang-curiosity is the `static_cast<uint64_t const &>(0ul)`; GCC just accepts `0ul` or `uint64_t{}`.
