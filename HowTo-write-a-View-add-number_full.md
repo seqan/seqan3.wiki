@@ -8,12 +8,10 @@ The view data structure has changed little:
 #include <functional>
 
 template <typename urng_t>
-//     requires (bool)ranges::InputRange<urng_t>() &&
-//              std::is_same_v<std::decay_t<ranges::range_reference_t<urng_t>>, uint64_t>
+//     requires (bool)ranges::InputRange<std::decay_t<urng_t>>() &&
+//              std::is_same_v<std::decay_t<ranges::range_reference_t<std::decay_t<urng_t>>>, uint64_t>
 class view_add_number : public ranges::view_base
 {
-    static_assert(!std::is_same_v<urng_t, std::remove_reference_t<urng_t>>,
-                  "The view must retain either rvalue or lvalue reference to the underlying range.");
 private:
     /* data members == "the state" */
     struct data_members_t
@@ -74,7 +72,7 @@ public:
     constexpr view_add_number & operator=(view_add_number && rhs) = default;
     ~view_add_number() = default;
 
-    view_add_number(urng_t urange, uint64_t const number)
+    view_add_number(urng_t && urange, uint64_t const number)
         : data_members{new data_members_t{std::forward<urng_t>(urange), number}}
     {}
 
@@ -99,12 +97,12 @@ public:
     }
 };
 ```
-* Nothing has changed here, except that constructors also take the number as second argument
+* Nothing has changed here, except that constructor also take the number as second argument.
 ```cpp
 template <typename urng_t>
-//     requires (bool)ranges::InputRange<urng_t>() &&
-//              std::is_same_v<std::decay_t<ranges::range_reference_t<urng_t>>, uint64_t>
-view_add_number(urng_t &&, uint64_t const) -> view_add_number<std::add_rvalue_reference_t<urng_t>>;
+//     requires (bool)ranges::InputRange<std::decay_t<urng_t>>() &&
+//              std::is_same_v<std::decay_t<ranges::range_reference_t<std::decay_t<urng_t>>>, uint64_t>
+view_add_number(urng_t &&, uint64_t const) -> view_add_number<urng_t>;
 
 static_assert((bool)ranges::InputRange<view_add_number<std::vector<uint64_t>>>());
 static_assert((bool)ranges::View<view_add_number<std::vector<uint64_t>>>());
@@ -119,11 +117,11 @@ We have some structural changes here:
 struct add_number_fn
 {
     template <typename urng_t>
-//         requires (bool)ranges::InputRange<urng_t>() &&
-//                  std::is_same_v<std::decay_t<ranges::range_reference_t<urng_t>>, uint64_t>
+//         requires (bool)ranges::InputRange<std::decay_t<urng_t>>() &&
+//                  std::is_same_v<std::decay_t<ranges::range_reference_t<std::decay_t<urng_t>>>, uint64_t>
     auto operator()(urng_t && urange, uint64_t const the_number) const
     {
-        return view_add_number{std::add_rvalue_reference_t<urng_t>(urange), the_number};
+        return view_add_number{std::forward<urng_t>(urange), the_number};
     }
 
     auto operator()(uint64_t const the_number) const
@@ -134,13 +132,13 @@ struct add_number_fn
 };
 
 template <typename urng_t>
-//         requires (bool)ranges::InputRange<urng_t>() &&
-//                  std::is_same_v<std::decay_t<ranges::range_reference_t<urng_t>>, uint64_t>
+//     requires (bool)ranges::InputRange<std::decay_t<urng_t>>() &&
+//              std::is_same_v<std::decay_t<ranges::range_reference_t<std::decay_t<urng_t>>>, uint64_t>
 auto operator|(urng_t && urange, decltype(std::bind(add_number_fn(),
                                                     std::placeholders::_1,
                                                     static_cast<uint64_t const &>(0ul))) const & bound_view)
 {
-    return bound_view(std::add_rvalue_reference_t<urng_t>(urange));
+    return bound_view(std::forward<urng_t>(urange));
 }
 ```
 * First of all we need to acknowledge that we need both the input range **and** the number to construct our `view_add_number`, see our constructor above
