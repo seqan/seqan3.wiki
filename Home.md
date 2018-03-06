@@ -64,6 +64,7 @@ Documents on high-level design decisions in certain modules:
   * pairwise (Myers)
   * multiple
 * [[find|Module:-Find]]
+* [[graph|Module:-Graph]]
 * [[indexes|Module:-Indexes]]
 * io
   * [[core|Module:-IO-General]] tokenisation, virtual_stream
