@@ -1,6 +1,6 @@
 ### There were 3 ideas for graphs in SeqAn3:
-1. use Boost Graph Library
-2. use Lemon Graph Library
+1. use [Boost Graph Library](http://www.boost.org/doc/libs/1_66_0/libs/graph)
+2. use [Lemon Graph Library](http://lemon.cs.elte.hu/trac/lemon)
 3. implement our own graph code
 
 ### We decided to use Lemon for the following reasons:
@@ -21,4 +21,3 @@
 * The fork is included as a sub-module in SeqAn3 repository. It is an optional dependency, but it will be downloaded with a recursive clone of SeqAn3 by default. 
 * The absence of Lemon will disable all graph-dependent modules, like MSA (Multiple Sequence Alignment) and HMM (Hidden Markov Model). 
 * We manually created the `config.h` file in the Lemon fork to set necessary macros. Platform-specific settings for Lemon can be found in `include/seqan3/core/platform.hpp`. 
-
