@@ -8,6 +8,7 @@
 * Lemon is very stable, even if there are no frequent releases.
 * Lemon has Boost license, which is compatible for SeqAn3.
 * Lemon can be used header-only.
+* Lemon has a good [Documentation](http://lemon.cs.elte.hu/pub/doc/latest/modules.html) and [Tutorial](http://lemon.cs.elte.hu/pub/tutorial/index.html).
 
 ### Aspects we considered for (1) and (3):
 * Boost implements even more data structures and algorithms.
