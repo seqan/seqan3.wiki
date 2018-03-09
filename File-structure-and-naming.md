@@ -21,7 +21,7 @@
      1. `\file` This says doxygen that the documentation block belongs to this file
      2. `\brief` + one-line description starting with upper case and ending in `.`
      3. `\author your name <your AT mail.com>`
-     4. `\ingroup MODULENAME` (e.g. `alphabet`, `core` ...)
+     4. ~~`\ingroup MODULENAME`~~ (files don't get this!)
      5. optionally a longer description
   3. **Single-inclusion:** `#pragma once` ([more information](https://en.wikipedia.org/wiki/Pragma_once)); we don't use header guards.
   4. **Names and order of includes:** (an empty line between each block, sorted alphabetically within)
@@ -45,8 +45,8 @@
 //                 SeqAn - The Library for Sequence Analysis
 // ============================================================================
 //
-// Copyright (c) 2006-2017, Knut Reinert & Freie Universitaet Berlin
-// Copyright (c) 2016-2017, Knut Reinert & MPI Molekulare Genetik
+// Copyright (c) 2006-2018, Knut Reinert & Freie Universitaet Berlin
+// Copyright (c) 2016-2018, Knut Reinert & MPI Molekulare Genetik
 // All rights reserved.
 //
 // Redistribution and use in source and binary forms, with or without
