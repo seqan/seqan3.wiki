@@ -31,7 +31,7 @@
      4. Ranges-V3
      5. SeqAn3
      6. Cereal
-     7. UmeSIMD
+     7. Lemon
      * All headers are always included with `<header>` not with `"header"`, even SeqAn3!
      * The reasoning for this order is System → required Dependencies → SeqAn → optional Dependencies (because the inclusion of optional dependencies might depend on values/macros from other headers, especially `platform.hpp`)
      * Of course there are exceptions to this rule, but they should be very well argued!
