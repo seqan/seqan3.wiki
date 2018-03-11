@@ -44,26 +44,25 @@ Goal: The project will transport the journaled sequence functionality, the Journ
 - [ ] [ TEST/IMPL ] Member function front() and back()
 - [ ] [ TEST/IMPL ] comparator operations '==' and '!='
 - [ ] [ TEST/IMPL ] Function swap(val1, val2) and member function swap(val)
-[ TEST/IMPL ] Member functions size()
-[ TEST/IMPL ] Member function empty()
-[ TEST/IMPL ] Member function clear()
+- [ ] [ TEST/IMPL ] Member functions size()
+- [ ] [ TEST/IMPL ] Member function empty()
+- [ ] [ TEST/IMPL ] Member function clear()
 Support initializer list?
-WP 1.4 - bidirectional iterator
-Delete…
-0%
+
+### WP 1.4 - bidirectional iterator
 See old implementation of the JS iterator (https://github.com/seqan/seqan/blob/master/include/seqan/sequence_journaled/sequence_journaled_iterator.h) and adapt semantic to the new requirements
-[ TEST - journaled_string_iterator_test.cpp ] Simply adapt the generic test for the journaled strings (https://github.com/seqan/seqan3/blob/master/test/range/detail/random_access_iterator_test.cpp)
-[ IMPL - journaled_string_iterator.hpp ] Adapt typedefs
-[ IMPL - journaled_string_iterator.hpp ] Implement constructors
-[ IMPL - journaled_string_iterator.hpp ] Implement comparison operators
-[ IMPL - journaled_string_iterator.hpp ] Implement dereferencing operators
-[ IMPL - journaled_string_iterator.hpp ] Implement arithmetic operators (biodirectional means only -- and ++)
-WP 1.5 - Functionality Features
-Delete…
-0%
-[ TEST/IMPL ] subscript operator[]
-[ TEST/IMPL ] Member function insert(pos, value_type/container<value_type>), insert(begin(), value_type/container<value_type>)
-[ TEST/IMPL ] erase(pos), erase(pos, length), erase(begin), erase(begin, end)
-[ TEST/IMPL ] Member function replace(pos, value_type/container<value_type>), replace(begin(), value_type/container<value_type>)
-[ TEST/IMPL ] stream operator << ?
-[ TEST/IMPL ] Member function flatten() or action::flatten - will apply all changes that are kept as journal entries to the reference.
+
+- [ ] [ TEST - journaled_string_iterator_test.cpp ] Simply adapt the generic test for the journaled strings (https://github.com/seqan/seqan3/blob/master/test/range/detail/random_access_iterator_test.cpp)
+- [ ] [ IMPL - journaled_string_iterator.hpp ] Adapt typedefs
+- [ ] [ IMPL - journaled_string_iterator.hpp ] Implement constructors
+- [ ] [ IMPL - journaled_string_iterator.hpp ] Implement comparison operators
+- [ ] [ IMPL - journaled_string_iterator.hpp ] Implement dereferencing operators
+- [ ] [ IMPL - journaled_string_iterator.hpp ] Implement arithmetic operators (biodirectional means only -- and ++)
+### WP 1.5 - Functionality Features
+
+- [ ] [ TEST/IMPL ] subscript operator[]
+- [ ] [ TEST/IMPL ] Member function insert(pos, value_type/container<value_type>), insert(begin(), value_type/container<value_type>)
+- [ ] [ TEST/IMPL ] erase(pos), erase(pos, length), erase(begin), erase(begin, end)
+- [ ] [ TEST/IMPL ] Member function replace(pos, value_type/container<value_type>), replace(begin(), value_type/container<value_type>)
+- [ ] [ TEST/IMPL ] stream operator << ?
+- [ ] [ TEST/IMPL ] Member function flatten() or action::flatten - will apply all changes that are kept as journal entries to the reference.
