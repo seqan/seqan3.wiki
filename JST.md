@@ -34,9 +34,8 @@ Goal: The project will transport the journaled sequence functionality, the Journ
 - [ ] WP 1.3.0 Implement a Proxy Iterator (Needed for the JS iterator)
 - [ ] WP 1.4 Implement a bidirectional iterator for the JS (See WP 1.4) 
 - [ ] WP 1.5 Functionality features (See WP 1.5)
-- [ ] WP 1.3 - Basic Functionality
 
-### WP 1.3
+### WP 1.3 - Basic Functionality
 - [ ] [ TEST/IMPL ] types: value_type, reference, const_reference, iterator, const_iterator, difference_type, size_type
 - [ ] [ TEST/IMPL ] Construction: default{} and with the reference as a parameter, copy/move{val}, assignment=, iterator+copy{val.begin(), val.end()},
 - [ ] [ TEST/IMPL ] Member function assign(val2) assign(val2.begin(), val2.end())
