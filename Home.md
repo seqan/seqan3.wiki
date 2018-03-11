@@ -78,3 +78,4 @@ Documents on high-level design decisions in certain modules:
 
   * I/O
      * [[Tokenization]] -- Specification of Tokenization
+     * [[Stream]] -- Streams in SeqAn3
