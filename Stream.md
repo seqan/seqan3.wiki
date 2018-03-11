@@ -20,6 +20,7 @@ concept bool istream_concept = std::is_base_of_v<std::ios_base, stream_type> &&
 
     { os >> val } -> std::basic_istream<typename stream_type::char_type, typename stream_type::traits_type> &;
 };
+```
 ### ostream_concept
 ```cpp
 template <typename stream_type, typename value_type>
