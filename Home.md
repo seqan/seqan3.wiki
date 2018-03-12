@@ -62,7 +62,7 @@ Documents on high-level design decisions in certain modules:
   * core
   * pairwise
   * pairwise (Myers)
-  * multiple
+  * [[multiple|Module:-Multiple-Sequence-Alignment]]
 * [[find|Module:-Find]]
 * [[graph|Module:-Graph]]
 * [[indexes|Module:-Indexes]]
