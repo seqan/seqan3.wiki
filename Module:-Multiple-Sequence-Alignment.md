@@ -8,11 +8,11 @@ based on Lemon Graph library
 ```c++
 class alignment_graph
 {
-    lemon::Digraph graph                          // the graph
-    lemon::EdgeMap weights                        // edge weights
-    TSequenceContainer const & seq                // underlying sequences
-    std::tuple<unsigned, unsigned, unsigned> frag // fragments 
-    //         seq_id,   offset,   length
+    lemon::Digraph graph                     // the graph
+    lemon::EdgeMap weights                   // edge weights
+    TSequenceContainer const & seq           // underlying sequences
+    vector<tuple<unsigned, unsigned, unsigned>> fragments
+    //           seq_id    offset    length
 }
 ```
 
