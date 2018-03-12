@@ -26,5 +26,9 @@
 ### Applications
 * Alignment graph in [[MSA|Module:-Multiple-Sequence-Alignment]] module
 * Guide tree, BFS search
-* Component search for fragments in [[MSA|Module:-Multiple-Sequence-Alignment]] module
+* Component search in [[MSA|Module:-Multiple-Sequence-Alignment]] module
+* Maximum Weighted Matching in Lara2
 * Hidden Markov Model
+
+<img src="http://lemon.cs.elte.hu/pub/doc/latest/connected_components.png" height="200">
+<img src="http://lemon.cs.elte.hu/pub/doc/latest/matching.png" height="200">
