@@ -49,6 +49,7 @@ A tuple contains all data of the current record. Desired data can be queried eit
 ### Files to be created
 * seqan3/io/structured_seq/ *(directory)*
 * structured_seq_file.hpp
-* dot_bracket3.hpp
-* bpp_matrix.hpp
-* stockholm.hpp
+* dot_bracket3_file.hpp
+* vienna_bpp_file.hpp
+* stockholm_file.hpp
+* ... further formats
