@@ -9,15 +9,22 @@
 ## Internal Parsing of the command line
 There are to ways to handle command line parsing and bridge the developer-user communication. both have advantaes and disadvantages: 
 
-1. **[Developer->User]** Store the options/parameters/flags/.. specified by the developer in a list. When parsing starts, we already now the names, types and properties of every option and can dissect the command line piece by piece by looking for expected options.
- _Advantages_:
-    - Knowing the options/.. beforehand can solve ambiguousness and help to throw helpful errors. E.g. `-i hello` could be a flag `i` and argument/positional `hello` or it could be an option-value pair. The developer is not restricted to specify the parser set up in a certain order.
- _Disadvantage_:
-    - Storing options/.. is difficult for type handling. SeqAn2: define extra types like SEQAN::ARGUMENT_TYPE::INTEGER, which is a lot of overhead, limits the types, and requires maintenance. A > C++-11 solution would be to store the options/.., which are templetized by the option type, in vector of std::any or via an std::variant. This gets tedious for a lot of functionality like transforming the ocmmand line string into the value type because I would always need to ask for the type. 
+### 1. **[Developer->User]** 
+Store the options/parameters/flags/.. specified by the developer in a list. When parsing starts, we already now the names, types and properties of every option and can dissect the command line piece by piece by looking for expected options.
 
-2. **[User->Developer]** Parse the command line first and store user defined options/flags/parameters/.. in a list. Now check every option specified by the developer directly for existence.
- _Disadvantages_:
-    - I need to take care of ambiguousness, e.g. `-i hello` flag+argument vs. option-value, by storing both possibilities and **restricting the developer to set up the parser in a strict order** first specify all flags, than all options.  
+Advantages:
+ * Knowing the options/.. beforehand can solve ambiguousness and help to throw helpful errors. E.g. `-i hello` could be a flag `i` and argument/positional `hello` or it could be an option-value pair. The developer thus is **not restricted to specify the parser set up in a certain order**.
+
+Disadvantages:
+* Storing options. is **difficult for type handling**. SeqAn2: define extra types like SEQAN::ARGUMENT_TYPE::INTEGER, which is a lot of overhead, limits the types, and requires maintenance. A >C++-11 solution would be to store the options/.., which are templetized by the option type, in vector of std::any or via an std::variant. This gets tedious for a lot of functionality like transforming the command line string into the value type because I would always need to ask for the type. 
+
+### 2. **[User->Developer]** 
+Parse the command line first and store user defined options/flags/parameters/.. in a list. Now check every option specified by the developer directly for existence.
+Advantages:
+* Since the developer specified options are retrieved directly I can have functions working on **any type**, because I don't need to store them.
+
+Disadvantages:
+* I need to take care of ambiguousness, e.g. `-i hello` flag+argument vs. option-value, by storing both possibilities and **restricting the developer to set up the parser in a strict order**, e.g. first specify all flags, than all options.
 
   
 
