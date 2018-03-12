@@ -23,14 +23,12 @@ Parse the command line first and store user defined options/flags/parameters/.. 
 Advantages:
 * Since the developer specified options are retrieved directly I can have functions working on **any type**, because I don't need to store them.
 
-### Our approach :1st_place_medal: 
-
-To avoid the above mentioned disadvantages our current approach combines the two others. We do not want to store the options in a list but parse them directly, but we also want to allow the developer to specify options and arguments in an independent order. 
-
 Disadvantages:
 * I need to take care of ambiguousness, e.g. `-i hello` flag+argument vs. option-value, by storing both possibilities and **restricting the developer to set up the parser in a strict order**, e.g. first specify all flags, than all options.
 
-  
+### Our approach :1st_place_medal: 
+
+To avoid the above mentioned disadvantages our current approach combines the two others. We do not want to store the options in a list but parse them directly, but we also want to allow the developer to specify options and arguments in an independent order. 
 
 ## Current interface:
 ```c++
