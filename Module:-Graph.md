@@ -22,3 +22,9 @@
 * The fork is included as a sub-module in SeqAn3 repository. It is an optional dependency, but it will be downloaded with a recursive clone of SeqAn3 by default. 
 * The absence of Lemon will disable all graph-dependent modules, like MSA (Multiple Sequence Alignment) and HMM (Hidden Markov Model). 
 * We manually created the `config.h` file in the Lemon fork to set necessary macros. Platform-specific settings for Lemon can be found in `include/seqan3/core/platform.hpp`. 
+
+### Applications
+* Alignment graph in [[MSA|Module:-Multiple-Sequence-Alignment]] module
+* Guide tree, BFS search
+* Component search for fragments in [[MSA|Module:-Multiple-Sequence-Alignment]] module
+* Hidden Markov Model
