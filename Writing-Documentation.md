@@ -7,6 +7,7 @@
 
   * Qt-Style, i.e. documentation begins with `//!` or `/*!`, not `///` or `/**`
   * Commands begin with `\`, not with `@`
+  * Use Markdown instead of doxygen specific constructs whenever possible! (E.G. `###` instead of `\par`)
 
 ## User documentation vs developer documentation
 
@@ -27,9 +28,10 @@ The order of entries in a documentation block shall be
 1. \TYPE (e.g `\file`, `\class` ...) [this is only required for `\file` and if the definition is otherwise excluded]
 1. `\brief Brief description.` [everything should always have this; ENDS WITH A FULL STOP]
 1. `\ingroup (SUB-)MODULENAME` [every non-member shall provide this]
+1. `\implements CONCEPT` [only structs/classes have this]
 1. `\author FIRST_NAME SECOND_NAME EMAIL` [only files should have this]
 1. `\tparam example_type Description of template parameter.` [Only templates have this. Should contain any constraints on the parameter, e.g. `Must satisfy seqan3::alphabet_concept.`]
-1. `\param foo Description of foo parameters.` [Only functions have this]
+1. `\param[in] foo Description of foo parameters.` [Only functions have this, choose [in] or [out] or [in,out]]
 1. `\details One-line detail comment.` OR
 ```
 
@@ -38,13 +40,27 @@ The order of entries in a documentation block shall be
 Multi-line
 Detailed description.
 ```
+## Annotating classes
+
+When documenting a class, make sure to group the members:
+1. `Member types`
+1. `Constructors, destructor and assignment`
+2. `Comparison operators` (if these behave as expected, it is sufficient to document only the group, not each operator!)
+
+For structs that implement something a range, choose the same member groups as in the documentation on cppreference, e.g. [std::vector](http://en.cppreference.com/w/cpp/container/vector):
+1. `Element access`
+1. `Iterators`
+1. `Capacity`
+1. `Modifiers`
 
 ## Annotating functions
 
 All functions shall additionally provide the following paragraphs in their `\details` section :
-1. `\par Complexity` A statement on the complexity, with an O-notation term, e.g. (\f$O(1)\f$).
-1. `\par Exceptions` [The level of exception safety (see [[Exceptions]]). Independent of this any user defined exceptions possibly thrown, shall be annotated with `\throws` before the `\details` section]
-1. `\par Thread safety` The level of thread safety (see [[Thread Safety]]).
+1. `### Complexity` A statement on the complexity, with an O-notation term, e.g. (\f$O(1)\f$).
+1. `### Exceptions` [The level of exception safety (see [[Exceptions]]). Independent of this any user defined exceptions possibly thrown, shall be annotated with `\throws` before the `\details` section]
+1. `### Thread safety` The level of thread safety (see [[Thread Safety]]).
+
+For member functions of a class the `Thread safety` can be documented once inside the class, unless if the behaviour of a function is unexpected in this context of course.
 
 ## Handling shortcomings of Doxygen
 
