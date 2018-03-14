@@ -8,12 +8,12 @@ based on Lemon Graph library
 ```c++
 class alignment_graph
 {
-    lemon::ListDigraph graph                 // the graph
-    lemon::ListDigraph::EdgeMap weights      // edge weights
-    TSequenceContainer const & seq           // underlying sequences
-    vector<tuple<unsigned, unsigned, unsigned>> fragments
-    //           seq_id    offset    length
+    using fragment_type = std::tuple<unsigned, unsigned, unsigned>;
+    //                               seq_id    offset    length
+
+    lemon::ListDigraph graph;
+    lemon::ListDigraph::ArcMap<double> weights;
+    TSequenceContainer & sequences;
+    std::vector<fragment_type> fragments;
 }
 ```
-
-also a Guide tree, BFS search and number of components can be obtained with Lemon
