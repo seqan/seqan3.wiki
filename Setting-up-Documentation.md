@@ -25,6 +25,7 @@ INTERACTIVE_SVG        = YES
 ENABLE_PREPROCESSING   = YES
 MACRO_EXPANSION        = YES
 EXPAND_ONLY_PREDEF     = YES
+SORT_BRIEF_DOCS        = YES
 PREDEFINED             = "CEREAL_SERIALIZE_FUNCTION_NAME=serialize" \
                          "CEREAL_LOAD_FUNCTION_NAME=load" \
                          "CEREAL_SAVE_FUNCTION_NAME=save" \
