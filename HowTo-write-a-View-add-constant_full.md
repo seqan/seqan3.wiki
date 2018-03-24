@@ -116,7 +116,7 @@ public:
 };
 ```
 * Finally we add begin and end iterators. Our iterator type can be created from the underlying iterator type, because we added a constructor above. And, as noted above, the `const` and non-`const` versions are the same.
-* *Note* that if you want your view to be stronger that an `input_range`, e.g. be a `sized_range` or even a `random_access_range`, you would need to define additional member types (`size_type`, `difference_type`) and additional member functions (`size()`, `operator[]`...).
+* *Note* that if you want your view to be stronger that an `input_range`, e.g. be a `sized_range` or even a `random_access_range`, you might want to define additional member types (`size_type`, `difference_type`) and additional member functions (`size()`, `operator[]`...). *Although strictly speaking the range "traits" are now deduced completely from the range's iterator so you don't *need* additional member functions on the range.*
 
 ```cpp
 template <typename urng_t>
