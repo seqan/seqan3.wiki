@@ -30,7 +30,8 @@ PREDEFINED             = "CEREAL_SERIALIZE_FUNCTION_NAME=serialize" \
                          "CEREAL_LOAD_FUNCTION_NAME=load" \
                          "CEREAL_SAVE_FUNCTION_NAME=save" \
                          "CEREAL_LOAD_MINIMAL_FUNCTION_NAME=load_minimal" \
-                         "CEREAL_SAVE_MINIMAL_FUNCTION_NAME=save_minimal"
+                         "CEREAL_SAVE_MINIMAL_FUNCTION_NAME=save_minimal" \
+                         "SEQAN3_DOXYGEN_ONLY(x)= x"
 ```
 
 For the user documentation add:
