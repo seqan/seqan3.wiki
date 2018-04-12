@@ -75,6 +75,7 @@ int main()
 
 We will first develop a full solution and then see how we can use existing ranges to simplify this.
 
+* [A generic solution to this problem, independent of SeqAn and without using SeqAn specifics](https://hannes.hauswedell.net/post/2018/04/11/view1/)
 *  [[The full solution|HowTo-write-a-View-add-constant_full]] with an implementation of `view_add_constant`, `add_constant_fn` and `view::add_constant`
 *  [[A smaller solution|HowTo-write-a-View-add-constant_smaller]] with an implementation of `view_add_constant` and `add_constant_fn` omitted.
 
