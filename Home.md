@@ -51,6 +51,10 @@ TODO: rework or remove these:
 
   * [[Write a View|HowTo: Write a View]]
 
+# Migrating from SeqAn2
+
+TODO
+
 # Modules
 
 Documents on high-level design decisions in certain modules:
