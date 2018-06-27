@@ -101,6 +101,9 @@ _Bitvector Gaps_
 * using rank-support query data structure to lookup a position in view space.
    * sdsl::rank_support_v5? (+0.0625n bits)
    * sdsl::rank_support_il? (+128 bits)
+   * all compressed sdsl bit vector data structures have to be rebuilt in case of modification, i.e. insertion/deletion of gaps!
+   * therefore, constant runtime only when reading
+
 ```cpp
 template <typename host_t>
 class aligned_sequence_adaptor_constant_access
