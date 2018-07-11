@@ -67,6 +67,7 @@ Documents on high-level design decisions in certain modules:
   * pairwise
   * pairwise (Myers)
   * [[multiple|Module:-Multiple-Sequence-Alignment]]
+  * [[score|Module:-Score Class]]
 * [[find|Module:-Find]]
 * [[graph|Module:-Graph]]
 * [[indexes|Module:-Indexes]]
