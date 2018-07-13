@@ -19,6 +19,7 @@ PROJECT_NAME           = "SeqAn3"
 INPUT                  = /where/is/seqan3/include
 STRIP_FROM_PATH        = /where/is/seqan3/include
 STRIP_FROM_INC_PATH    = /where/is/seqan3/include
+EXAMPLE_PATH           = /where/is/seqan3/
 OUTPUT_DIRECTORY       = /where/should/it/go
 RECURSIVE              = YES
 DISABLE_INDEX          = YES
