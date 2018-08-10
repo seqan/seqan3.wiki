@@ -6,8 +6,8 @@ Currently [doxygen](http://www.stack.nl/~dimitri/doxygen/) is being used. At a l
 2. create a directory, e.g. `~/devel/seqan3-doc/`
 3. create two subdirectories `~/devel/seqan3-doc/user` and `~/devel/seqan3-doc/dev`
 4. in each directory create the directory `output`
-4. in the `dev` and `user` directory, create a `Doxyfile` with content described below (user and dev respectively, adapt the paths)
-5. running `doxygen` in the `dev` or `user` directory will create the html documentation in the output subfolder
+4. in the `dev` and `user` directory, create a `my-doxygen-file` by copying the configurations below into a new file (user and dev respectively, adapt the paths)
+5. running `doxygen my-doxygen-file` in the `dev` or `user` directory will create the html documentation in the output subfolder
 
 It might be helpful to filter the output for warnings, e.g. `doxygen 2>&1 | grep warning` to see if you forgot or broke something.
 
