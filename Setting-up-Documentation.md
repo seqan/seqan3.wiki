@@ -1,5 +1,7 @@
 Currently [doxygen](http://www.stack.nl/~dimitri/doxygen/) is being used. At a later point in time we want to re-evaluate [standardese](https://github.com/foonathan/standardese). See also the [issue on the concepts ts](https://github.com/foonathan/standardese/issues/58).
 
+Another option would be [doxypress](https://github.com/copperspice/doxypress) which supposedly supports more modern C++.
+
 ## Installation
 
 1. Install Doxygen on your system if not installed.
