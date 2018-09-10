@@ -37,11 +37,19 @@ General:
   * otherwise the closing brace goes on a newline as well
   * always balance braces, i.e. if you have `if` and `else` and one body has braces, the other must, too. 
 
-# Variable declaration and initialization
+# Variable
 
 General:
-  * always use brace initialization
-  * TODO
+  * for all types that are not builtin arithmetic types, use brace initialization if at all possible (not `()` or `=`
+  * initialise all variables upon declaration, unless you really know what you are doing (if in doubt, initialise with empty `{}`)
+
+`const`-ness:
+  * when possible, make variable `constexpr` or `const` (in that order)
+  * always use "east-const", i.e. put `const` on the right of the type that is modified; see http://slashslash.info/eastconst/ for more infos
+  * if a variable is `constexpr`, put the `constexpr` where you would otherwise put the `const` 
+
+Global variables:
+  * should be `inline` **and** `constexpr`
 
 # Examples I
 
@@ -94,7 +102,7 @@ std::for_each(v.begin(), v.end(), [] (int & i)
 # Functions
 
 General:
-  * use return type auto, only if it actually improves readability
+  * use return type auto only if it actually improves readability
   * use trailing return type only when strictly necessary
 
 Spacing (independent of declaration, definition or invocation):
@@ -110,6 +118,8 @@ Linebreaks:
 Alignment:
   * if you have linebreaks, align lines after opening `(`
 
+
+  * place `inline` or`constexpr` **before** the return type of the function (note that in contrast to variable definitions the `constexpr` keyword does not make the influence the return type of the function so it doesn't go to the right of the type)
 
 # Classes and structs
 
