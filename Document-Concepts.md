@@ -50,3 +50,5 @@ concept bool alphabet_concept = requires (t t1, t t2)
 };
 //!\endcond
 ```
+
+Source: https://github.com/seqan/seqan3/issues/72
