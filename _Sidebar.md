@@ -30,6 +30,7 @@
 ### Documentation
   * [[Setup|Setting up Documentation]]
   * [[Guidelines for Writing|Writing Documentation]]
+  * [[Document Concepts|Document Concepts]]
 
 ### Testing
   * [[Unit tests|Tests]]
