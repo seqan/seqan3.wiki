@@ -2,7 +2,7 @@
 
 In this wiki entry we discuss the general project structure and management of the group, which roles exist and how new team members will be involved in the SeqAn project.
 
-
+Goal of this structure is to establish a agile software development cycle, to adapt to the different requirements that rise within a scientiffic software group.
 
 ## Github-Project Note Template
 
