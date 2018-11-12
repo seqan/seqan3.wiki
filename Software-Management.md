@@ -1,5 +1,9 @@
 # Description
 
+In this wiki entry we discuss the general project structure and management of the group, which roles exist and how new team members will be involved in the SeqAn project.
+
+
+
 ## Github-Project Note Template
 
 ```
