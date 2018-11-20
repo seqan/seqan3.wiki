@@ -21,5 +21,11 @@ Apllication developers are those team member that will, in the time of their pdh
 3. :dancing_women: The external developers
 External developers are users of the library that are interested in testing or contributing to our code base. They will be invited to regular feeback meetings to inform them about the progress of the library, animate them to test new feature or ask what ideas or wishes they may have regarding other features.
 
+## Meetings
 
-
+### Weekly SeqAn Team Meeting on Monday at 1pm
+...
+### Weekly SeqAn DEV Meeting on Tuesday at 1pm
+...
+### Monthly All Meeting on the first Monday of every month at 3 pm
+:beer: 
