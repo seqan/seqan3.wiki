@@ -1,3 +1,7 @@
+# Group Organization
+
+*  [[Group Organization (WIP)]]
+
 # General Reading
 
 * [[C++17]]
