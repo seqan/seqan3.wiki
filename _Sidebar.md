@@ -1,4 +1,4 @@
-# Group Organization
+# Organization
 
 *  [[Group Organization (WIP)]]
 
