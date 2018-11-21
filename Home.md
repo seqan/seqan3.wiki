@@ -1,5 +1,8 @@
 [[OLD_HOME]]
 
+# Organization
+
+* [[Group organiyation (WIP)]] -- Never miss a meeting!
 
 # General Reading
 
