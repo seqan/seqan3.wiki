@@ -1,4 +1,6 @@
-# Classes
+# Notes
+- TODO: Right now the REF_ID field for the SAM format is a string but it should be a number, like in BAM files. That way SAM and BAM formats are consistent about the REF_ID
+
 - ~Alignment Class~ update : There is no alignment class anymore since we just have a pair of aligned sequences and a class wrapper would introduce unneccessary overhead.
   - [ ] replace `stream_alignment` function from PR #233 when the concept of a "seqan pretty debug 
 stream" is implemented (#121)  
