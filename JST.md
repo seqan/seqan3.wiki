@@ -30,22 +30,22 @@ Goal: The project will transport the journaled sequence functionality, the Journ
 
 - [x] WP 1.1 Port the journalEntry to seqan3 (change name conventions)
 - [x] WP 1.2 [ journaled_decorator.hpp ] Define journaled_decorator class 
-- [ ] WP 1.3 Implement and test basic functionality (See WP 1.3) 
+- [x] WP 1.3 Implement and test basic functionality (See WP 1.3) 
 - [ ] WP 1.3.0 Implement a Proxy Iterator (Needed for the JS iterator)
 - [ ] WP 1.4 Implement a bidirectional iterator for the JS (See WP 1.4) 
 - [ ] WP 1.5 Functionality features (See WP 1.5)
 
 ### WP 1.3 - Basic Functionality
-- [ ] [ TEST/IMPL ] types: value_type, reference, const_reference, iterator, const_iterator, difference_type, size_type
+- [x] [ TEST/IMPL ] types: value_type, reference, const_reference, iterator, const_iterator, difference_type, size_type
 - [x] [ TEST/IMPL ] Construction: default{} and with the reference as a parameter, copy/move{val}, assignment=, iterator+copy{val.begin(), val.end()},
-- [ ] [ TEST/IMPL ] Member function assign(val2) assign(val2.begin(), val2.end())
-- [ ] [ TEST/IMPL ] Member functions begin(), cbegin(), end(), cend()
-- [ ] [ TEST/IMPL ] Member function front() and back()
-- [ ] [ TEST/IMPL ] comparator operations '==' and '!='
-- [ ] [ TEST/IMPL ] Function swap(val1, val2) and member function swap(val)
-- [ ] [ TEST/IMPL ] Member functions size()
-- [ ] [ TEST/IMPL ] Member function empty()
-- [ ] [ TEST/IMPL ] Member function clear()
+- [x] [ TEST/IMPL ] Member function assign(val2) assign(val2.begin(), val2.end())
+- [x] [ TEST/IMPL ] Member functions begin(), cbegin(), end(), cend()
+- [x] [ TEST/IMPL ] Member function front() and back()
+- [x] [ TEST/IMPL ] comparator operations '==' and '!='
+- [x] [ TEST/IMPL ] Function swap(val1, val2) and member function swap(val)
+- [x] [ TEST/IMPL ] Member functions size()
+- [x] [ TEST/IMPL ] Member function empty()
+- [x] [ TEST/IMPL ] Member function clear()
 Support initializer list?
 
 ### WP 1.4 - bidirectional iterator
@@ -60,7 +60,7 @@ See old implementation of the JS iterator (https://github.com/seqan/seqan/blob/m
 ### WP 1.5 - Functionality Features
 
 - [ ] [ TEST/IMPL ] subscript operator[]
-- [ ] [ TEST/IMPL ] Member function insert(pos, value_type/container<value_type>), insert(begin(), value_type/container<value_type>)
+- [x] [ TEST/IMPL ] Member function insert(pos, value_type/container<value_type>), insert(begin(), value_type/container<value_type>)
 - [ ] [ TEST/IMPL ] erase(pos), erase(pos, length), erase(begin), erase(begin, end)
 - [ ] [ TEST/IMPL ] Member function replace(pos, value_type/container<value_type>), replace(begin(), value_type/container<value_type>)
 - [ ] [ TEST/IMPL ] stream operator << ?
