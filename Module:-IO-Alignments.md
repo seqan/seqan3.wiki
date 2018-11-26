@@ -7,9 +7,7 @@ stream" is implemented (#121)
 - [x] SAM tag dictionary (#415)
     - [ ] PR #415 introduced a consexpr string literal in file sam_tag_dictionary.hpp that introduces a warning on clang. If we support clang and require C++20 on GCC we can replace this with a constexpr string. This bullet point is also in meta issue #404 
 - [ ] cigar_op and cigar alphabet class (#414)
-- [ ] Alignment Input File
-- [x] Alignment Output File
-- [ ] Dummy Sequence Class (Always throws on access)
+
 # Specific Alignment Formats
 - [x] Sam Format
 - [ ] Bam Format
