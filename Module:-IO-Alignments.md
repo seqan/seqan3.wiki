@@ -1,222 +1,80 @@
-## Files
+# Classes
+- ~Alignment Class~ update : There is no alignment class anymore since we just have a pair of aligned sequences and a class wrapper would introduce unneccessary overhead.
+  - [ ] replace `stream_alignment` function from PR #233 when the concept of a "seqan pretty debug 
+stream" is implemented (#121)  
+  - [ ] close PR #233 if code is really not needed anymore
+  - [x] Add `get_cigar_vector` function (introduced in PR #414)
+- [x] SAM tag dictionary (#415)
+    - [ ] PR #415 introduced a consexpr string literal in file sam_tag_dictionary.hpp that introduces a warning on clang. If we support clang and require C++20 on GCC we can replace this with a constexpr string. This bullet point is also in meta issue #404 
+- [ ] cigar_op and cigar alphabet class (#414)
+- [ ] Alignment Input File
+- [x] Alignment Output File
+- [ ] Dummy Sequence Class (Always throws on access)
+# Specific Alignment Formats
+- [x] Sam Format
+- [ ] Bam Format
+- [ ] Blast Format (For time and simplicity reasons only the tabular format is considered for now and the Blast format will only be available as output format)
+
+# Parsing
+* Read binary data
+* Write binary data
+* Endianness
+* Formatted Numbers
+
+# Dependencies 
+* BGZF input stream (#317)
+* BGZF output stream (#317)
+
+Summary Alignment Record Discussion
+----------------------------------------------------
+
+The key field of the alignment record will be `seqan3::field::alignment` that features an `seqan3::alignment` object with two sequences. The alignment IO thereby only considers pairwise alignment as multiple alignments are a different use case. The two sequences in the alignment object will preferably be of the `gap_decorator` type that only stores the gap information and a reference to the `seqan3::field::SEQ`/`seqan3::field::REF_SEQ` objects. 
+
+For SAM/BAM file the alignment is usually incomplete since the reference sequence is unknown. This will be handled by introducing a dummy/proxy sequence that consists of `N`'s. If the reference characters are queried, an exception is thrown to warn the user that no reference information is available. The alignment file (at least for BAM/SAM format) should be also constructable with a second file, the reference sequence file, in which case the reference is loaded and the alignments properly instantiated. There is also the idea of "lazy loading" where the provided reference sequence file is not opened unless an alignment is queried for reference related information, at which point the reference sequence file is accessed (via the index?) and the corresponding information extracted.
+
+### SAM required format column names (as in the [SAM specifications](https://samtools.github.io/hts-specs/SAMv1.pdf)) to filelds:
+
+| #   | SAM name |  FIELD name |
+|:-----:|:-----------|:--------------|
+| 1   | QNAME  |   **ID**               |
+| 2   | FLAG     |   FLAG        |
+| 3   | RNAME  |   **REF_ID**   |
+| 4   | POS       |   **REF_OFFSET**         |
+| 5   | MAPQ    |   MAPQ    |
+| 6   | CIGAR   |   implicilty stored in **ALIGNMENT**  |
+| 7   | RNEXT  |    MATE (tuple pos 0) |
+| 8   | PNEXT  |    MATE (tuple pos 1) |
+| 9   | TLEN     |    MATE (tuple pos 2) |
+| 10 | SEQ      |    SEQ    |
+| 11 | QUAL    |    QUAL  |
+
+The **REF_SEQ** field will be required to store the alignment information correctly.
+The (sequence/query) **OFFSET** will be required to store the soft clipping information at the read start (end clipping will be visible by the length of the alignment that holds the infix of SEQ). 
+
+Note: Due to representing the alignment as an infix of only the aligned parts of the two sequences, clipping and local alignments of BLAST can be easily visulized via the alignment and the (REF_)OFFSET values with view_to_position/position_to_view/view_to_clipped_position etc. The only downside is that **Hard clipping information in the SAM file will be lost** and cannot be recovered. As Hard clipping is usually a quality cut off and the respective sequence part is not present in the SAM file, we expect that this information is in 99% of the cases irrelevant. If requested, the hard clipping information could be stored in a seperate field later on. 
+
+### BLAST tabular format default columns to fields:
+Column names as in the [NCBI Handbook](https://unmc.edu/bsbc/docs/NCBI_blast.pdf)
+
+| #   | BLAST name |  FIELD name |
+|:-----:|:-----------|:--------------|
+| 1   | Query id              |   **ID**               |
+| 2   | Subject id            |   **REF_ID**      |
+| 3   | % identity            |   implicilty stored in **ALIGNMENT**   |
+| 4   | alignment length |   implicilty stored in **ALIGNMENT**  |
+| 5   | mismatches        |   implicilty stored in **ALIGNMENT**  |
+| 6   | gap openings     |   implicilty stored in **ALIGNMENT**  |
+| 7   | q. start               |    **OFFSET**     |
+| 8   | q. end                |    implicilty stored in **OFFSET** and **ALIGNMENT** |
+| 9   | s. start               |    **REF_OFFSET** |
+| 10 | s. end                |    implicilty stored in **REF_OFFSET** and **ALIGNMENT** |
+| 11 | e-value              |    EVALUE        |
+| 11 | hit                      |    BIT_SCORE |
+
+in bold are the fields that occur in BLAST and SAM 
+BLAST output format will always print the 12 default columns, so no extra fields will be present for the user to specify. 
+
+### Default fields for the alignment file in
+ID, SEQ, REF_ID, REF_SEQ, ALIGNMENT, OFFSET, REF_OFFSET
 
 
-## Draft
-
-Right now, the draft does not work, as it is not possible to initialise a constexpr vector. No such constructor.
-Either we use a tuple or remove the constexpr, as it has anyway no benefit here.
-Or maybe we can use boost::hana?
-
-align_file_out.hpp:
-```c++
-#pragma once
-
-#include <string>
-#include <variant>
-
-namespace seqan3
-{
-
-// ==================================================================
-// align_file_out_traits
-// ==================================================================
-
-template <typename t>
-concept bool align_file_out_traits_concept = requires (t v)
-{
-    t::stream_type;
-    t::valid_formats;
-
-    t::valid_compression_formats;
-};
-
-struct align_file_out_traits_default
-{
-#ifdef BOOST
-    using stream_type = boost::io::filtering_ostream;
-    using valid_formats = std::variant<align_file_out_format_sam, align_file_out_format_bam>;
-
-    using _compressor_variant = std::variant<boost::io::gzip_compressor, boost::io::bzip2_compressor>;
-    static constexpr std::vector<std::pair<std::string, _compressor_variant>> valid_compression_formats
-    {
-        { ".gz",  variant_alternative_t<0, _compressor_variant> },
-        { ".bz2", variant_alternative_t<1, _compressor_variant> }
-    };
-#else
-    using stream_type = std::ofstream;
-    using valid_formats = std::variant<align_file_out_format_sam>;
-    static constexpr std::vector<std::pair<std::string, void>> valid_compression_formats{};
-#endif
-};
-
-// ==================================================================
-// align_file_out
-// ==================================================================
-
-template <typename align_file_out_traits = align_file_out_traits_default>
-    requires align_file_out_traits_concept<align_file_out_traits>
-class align_file_out
-{
-public:
-    using align_file_out_traits::stream_type;               // e.g. std::ostream concept
-    using align_file_out_traits::valid_compression_formats; // = std::vector<std::pair<std::string, t>>
-    using align_file_out_traits::valid_formats;             // = std::variant<gzip_compressor, align_file_out_format_bam>
-
-    // constructor with arg
-    align_file_out(std::string const & _file_name);
-
-    // copy construction and assignment are deleted
-    // implicitly because we don't want multiple access to file
-    align_file_out(align_file_out const &) = delete;
-    align_file_out & operator=(align_file_out const &) = delete;
-
-    // move construction and assignment are defaulted
-    align_file_out(align_file_out &&) = default;
-    align_file_out & operator=(align_file_out &&) = default;
-
-    void write_record();
-    // only tag-dispatch once for multiple writes
-    void write_records();
-
-protected:
-    ~align_file_out() = default;
-
-private:
-    /* file format */
-    std::string file_name;
-    stream_type stream;
-    valid_formats format;
-
-    /* private functions */
-    void select_decompression(std::string const & compress_ext);
-    template <size_t index>
-    void assign_format(std::string const & ext);
-
-    /* context? */
-    query_seqs_type * query_seqs;
-    query_ids_type * query_ids;
-
-    std::string program_name;
-    std::string program_version;
-    bool write_sequence;
-};
-
-// ------------------------------------------------------------------
-// public API
-// ------------------------------------------------------------------
-
-align_file_out::align_file_out(std::string const & _file_name) :
-        file_name(_file_name)
-{
-    // open stream
-#ifdef BOOST
-    std::string compress_ext{get_compressed_file_extension(file_name, valid_compression_formats)};
-
-    if (!compress_ext.empty())
-    {
-        select_decompression(stream, compress_ext);
-        file_name = file_name.substr(file_name.size() - compress_ext.size(), file_name.size());
-    }
-
-    stream.push(file_sink(_file_name));
-#else
-    stream.open(_file_name, std::ios::binary);
-#endif
-
-    // initialize format handler
-    std::string ext{get_file_extension(file_name)};
-    select_format<0>(format, ext);
-}
-
-inline void align_file_out::write_record()
-{
-    assert(!format.valueless_by_exception);
-    std::visit([] (align_file_out_format_concept & f) { f->write_record(); }, format);
-}
-
-inline void align_file_out::write_records()
-{
-    assert(!format.valueless_by_exception);
-    std::visit([] (align_file_out_format_concept & f) { f->write_records(); }, format);
-}
-
-// ------------------------------------------------------------------
-// private functions
-// ------------------------------------------------------------------
-
-inline void
-align_file_out::select_decompression(std::string const & compress_ext)
-{
-    for (auto const & pair : valid_compression_formats)
-    {
-        if (compress_ext == std::get<0>(pair))
-        {
-            std::visit([&stream] (auto & compressor) { stream.push(compressor); }, std::get<1>(pair));
-            break;
-        }
-    }
-}
-
-template <size_t index>
-inline void align_file_out::select_format(std::string const & ext)
-{
-    if (index == variant_size_v<valid_formats>)
-        throw std::runtime_error("No valid format found for this extension");
-    else if (variant_alternative_t<index, valid_formats>::file_extensions().contains(ext))
-        format = variant_alternative_t<index, valid_formats>{};
-    else
-        select_format<index+1>(format, ext);
-}
-
-} // namespace seqan
-```
-
-`align_file_out_format.hpp`:
-```c++
-#pragma once
-
-namespace seqan3
-{
-
-template <typename t>
-concept bool align_file_out_format_concept = requires (t v)
-{
-    t::file_extensions();
-
-    v.write_record();
-    v.write_records();
-};
-
-} // namespace seqan3
-```
-
-`align_file_out_format_sam.hpp`:
-```c++
-#pragma once
-
-#include <vector>
-#include <string>
-
-namespace seqan3
-{
-
-class align_file_out_format_sam
-{
-public:
-    static constexpr std::vector<std::string> file_extensions
-    {
-        {"sam"}
-    };
-
-    void write_record();
-    void write_records();
-};
-
-static_assert(align_file_out_format_concept<align_file_out_format_sam>,
-              "align_file_out_format_sam does not satisfy align_file_out_format_concept");
-
-/** implementations **/
-
-
-} // namespace seqan3
-```
