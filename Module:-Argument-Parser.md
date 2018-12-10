@@ -83,6 +83,9 @@ Not allowed:
 -fi5  (where f is flag)
 -fi=5 (where f is flag)
 ```
+# Validators
+Validators are designed as functors which throw if a value does not pass validation and thus terminate the program. They are not Semi-regular since default construction is not possible right now. The reason for this decision was that there is no obvious use case to default construct a validator and change its state later on, as most validators are given directly as rvalues to the `add_option(myint, ..., range_validator{0,10})` call. If default construction is implemented later on, it would be preferable that a default constructed validator always accepts every value (type dependent).  
+
 # Outstanding decisions:
 * Naming convention: parameter option argument positional anonymous...
 * Should the parser be put into it's own repo?
