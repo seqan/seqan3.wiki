@@ -46,7 +46,7 @@ General:
 `const`-ness:
   * when possible, make variable `constexpr` or `const` (in that order)
   * always use "east-const", i.e. put `const` on the right of the type that is modified; see http://slashslash.info/eastconst/ for more infos
-  * if a variable is `constexpr`, put the `constexpr` where you would otherwise put the `const` 
+  * if a variable is `constexpr`, put the `constexpr` on the left of the type (west-constexpr)
 
 Global variables:
   * should be `inline` **and** `constexpr`
