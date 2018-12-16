@@ -14,7 +14,7 @@ SeqAn3 index wrappers only construct and hold the data structures and allow seri
 
 ### Algorithms
 
-Currently only search schemes are implemented. To keep the maintenance low and since other search algorithms based on indices can be formulated as search schemes (e.g. 01*0 seeds, pigeonhole, etc.), this is the only (index-based) search algorithm. A trivial backtracking approach is implemented for unit testing only. If for a given error number a precomputed optimal search scheme does not exist, a (most likely not-optimal) search scheme is constructed using the pigeonhole principle, 01*0 seeds or similar.
+Currently only search schemes are implemented. To keep the maintenance low and since other search algorithms based on indices can be formulated as search schemes (e.g. 01\*0 seeds, pigeonhole, etc.), this is the only (index-based) search algorithm. A trivial backtracking approach is implemented for unit testing only. If for a given error number a precomputed optimal search scheme does not exist, a (most likely not-optimal) search scheme is constructed using the pigeonhole principle, 01*0 seeds or similar.
 
 Search schemes can be stored in either `search_scheme_type` or `search_scheme_dyn_type`. The first is based on `std::array`, the second on `std::vector`. Since the size of search schemes (number of searches and number of blocks) are known for optimal search schemes at compile time, they are of type `search_scheme_type`. Search schemes computed at compile time for larger errors (for which no optimal search scheme has been computed and implemented yet) are usually of type `search_scheme_dyn_type` since the number of blocks and searches are not known at compile time (mainly because the number of errors is not a compile-time parameter).
 
