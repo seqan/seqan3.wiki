@@ -40,6 +40,7 @@ Only the core developers (group 1) will take part in these meetings. Points of d
 The results of this meeting will be noted down and made available to others.
 
 * [[DEV Meeting 1|DEV-Meeting-1]]
+* [[DEV Meeting 2|DEV-Meeting-2]]
 
 ### Monthly All Meeting on the first Monday of every month at 3 pm
 :beer: 
