@@ -2,7 +2,7 @@
 We will try to drop the dependency of both libraries by successively implementing what we need ourself.
 
 * Try to avoid using the range library and instead use our views
-* For ranges: Check whether the range you'd like to use is [is included in C++20](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0896r3.pdf). If the range IS going to be included, add it to our std header. If NOT, see the point before, or propose to implement it ourselves.
+* For ranges: Check whether the range you'd like to use [is included in C++20](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0896r3.pdf). If the range IS going to be included, add it to our std header. If NOT, see the point before, or propose to implement it ourselves.
 
 ####  2) view::subrange(begin, end) vs. view::slice(pos, pos) vs std::span(begin, length)
 Use `std::span` wherever you can (only works on container that are contiguous in memory, e.g. vector/array/string) because it has type erasure.
