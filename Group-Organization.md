@@ -43,4 +43,4 @@ The results of this meeting will be noted down and made available to others.
 * [[DEV Meeting 2|DEV-Meeting-2]]
 
 ### Monthly All Meeting on the first Monday of every month at 3 pm
-:beer: Every month and at the end of a sprint, we are holding a sprint report meeting. It will evaluate the achievements and the progress of the preceding sprint and give an overview about the new features. We warmly invite every external developer that is interested in the current status of SeqAn3!
+:beer: Every month, at the end of a sprint, we are holding a sprint report meeting. It will evaluate the achievements and the progress of the preceding sprint and give an overview about the new features. We warmly invite every external developer that is interested in the current status of SeqAn3!
