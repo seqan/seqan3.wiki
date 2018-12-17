@@ -2,7 +2,7 @@
 
 ## Organization
 
-* [[Group Organization (WIP)]] -- Never miss a meeting!
+* [[Group Organization]] -- Never miss a meeting!
 
 ## General Reading
 
