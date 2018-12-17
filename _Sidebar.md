@@ -1,6 +1,6 @@
 # Organization
 
-*  [[Group Organization (WIP)]]
+*  [[Group Organization]]
 
 # General Reading
 
