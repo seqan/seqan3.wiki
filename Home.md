@@ -75,7 +75,7 @@ Documents on high-level design decisions in certain modules:
 * [[find|Module:-Find]]
 * [[graph|Module:-Graph]]
 * [[indexes|Module:-Indexes]]
-* [[Search Module]]
+* [[search|Search Module]]
 * io
   * [[core|Module:-IO-General]] tokenisation, virtual_stream
   * [[sequence|Module:-IO-Sequence]] (Fasta, Fastq...)
