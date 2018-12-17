@@ -1,10 +1,10 @@
 [[OLD_HOME]]
 
-# Organization
+## Organization
 
 * [[Group Organization (WIP)]] -- Never miss a meeting!
 
-# General Reading
+## General Reading
 
 On Modern C++ and design patterns used in SeqAn:
 
@@ -15,7 +15,7 @@ On Modern C++ and design patterns used in SeqAn:
 * [[Strong Types]] -- a small guide to use strong types for expressive coding
 * [[CRTP]] -- the Curiously Recurring Template Pattern
 
-# Library Coding Guide
+## Library Coding Guide
 
   * [[Library structure]] -- filesystem, module and namespace hierarchies
   * [[File structure and naming]] -- where to find/put what inside a file
@@ -28,7 +28,7 @@ TODO: rework or remove these:
   * [[General Design Decisions]] 
   * [[Design Patterns]]
 
-# Infrastructure
+## Infrastructure
 
 ### Hosting / version control / contributing:
 
@@ -51,15 +51,15 @@ TODO: rework or remove these:
 ### Deployment:
   * ?
 
-# HowTos
+## HowTos
 
   * [[Write a View|HowTo: Write a View]]
 
-# Migrating from SeqAn2
+## Migrating from SeqAn2
 
 TODO
 
-# Modules
+## Modules
 
 Documents on high-level design decisions in certain modules:
 
@@ -83,7 +83,7 @@ Documents on high-level design decisions in certain modules:
   * [[annotation|Module:-IO-Annotation]] (GTF, GFF...)
 
 
-# Specifications
+## Specifications
 
   * I/O
      * [[Tokenization]] -- Specification of Tokenization
