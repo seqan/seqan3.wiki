@@ -16,7 +16,7 @@ Search schemes can be stored in either `search_scheme_type` or `search_scheme_dy
 
 Search schemes have a lower error bound. This is not part of the public interface, i.e. the user cannot specify a minimum number of errors. This feature is only used for internal implementations of strata searches.
 
-#### Code changes to SeqAn2
+### Code changes to SeqAn2
 
 Unfortunately, commits have been squashed so that the algorithmic differences of the search schemes from SeqAn2 and SeqAn3 are not visible in the history anymore. As those changes might be helpful if unexpected behaviour occurs, the changes are reported below. Some _if_ clauses were superfluous and the behaviour for insertion/deletion at the beginning and end of a sequence changed. All changes refer to `search/algorithm/detail/search_scheme_algorithm.hpp`.
 
