@@ -1,10 +1,8 @@
-# Search Module
-
-This gives an overview over the search module and is a good start to get familiar with the basics of it.
+This gives an overview of the search module and is a good start to get familiar with the basics of it.
 
 ## Overview
 
-The search module covers to areas: string indices (such as FM indices, suffix arrays or k-mer indices) and search algorithms (those that need a string index and those who don't). Currently only FM indices and search algorithms for FM indices are implemented.
+The search module covers to areas: string indices (such as FM indices, suffix arrays or k-mer indices) and search algorithms (those that need a string index and those who don't). Currently, only FM indices and search algorithms for FM indices are implemented.
 
 ### Indices
 
@@ -18,11 +16,11 @@ Currently only search schemes are implemented. To keep the maintenance low and s
 
 Search schemes can be stored in either `search_scheme_type` or `search_scheme_dyn_type`. The first is based on `std::array`, the second on `std::vector`. Since the size of search schemes (number of searches and number of blocks) are known for optimal search schemes at compile time, they are of type `search_scheme_type`. Search schemes computed at compile time for larger errors (for which no optimal search scheme has been computed and implemented yet) are usually of type `search_scheme_dyn_type` since the number of blocks and searches are not known at compile time (mainly because the number of errors is not a compile-time parameter).
 
-Search schemes have a lower error bound. This is not part of the public interface, i.e. user cannot specify a minimum number of errors. This feature is only used for internal implementations of strata searches.
+Search schemes have a lower error bound. This is not part of the public interface, i.e. the user cannot specify a minimum number of errors. This feature is only used for internal implementations of strata searches.
 
 #### Code changes to SeqAn2
 
-Unfortunately commits have been squashed. The algorithmic differences of the search schemes from SeqAn2 and SeqAn3 are not visible in the commits anymore. This might be helpful if unexpected behaviour occurs. Some _if_ clauses were superfluous and the behaviour for insertions/deletion at the beginning and end of a sequence changed. All changes refer to `search/algorithm/detail/search_scheme_algorithm.hpp`.
+Unfortunately, commits have been squashed. The algorithmic differences of the search schemes from SeqAn2 and SeqAn3 are not visible in the commits anymore. This might be helpful if unexpected behaviour occurs. Some _if_ clauses were superfluous and the behaviour for insertions/deletion at the beginning and end of a sequence changed. All changes refer to `search/algorithm/detail/search_scheme_algorithm.hpp`.
 
 ```diff cpp
 inline bool search_ss_deletion(...)
