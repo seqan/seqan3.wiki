@@ -74,7 +74,6 @@ Documents on high-level design decisions in certain modules:
   * [[score|Module:-Score Class]]
 * [[find|Module:-Find]]
 * [[graph|Module:-Graph]]
-* [[indexes|Module:-Indexes]]
 * [[search|Search Module]]
 * io
   * [[core|Module:-IO-General]] tokenisation, virtual_stream
