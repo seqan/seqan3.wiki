@@ -10,11 +10,11 @@ SeqAn3 index wrappers only construct and hold the data structures and allow seri
 
 ### Algorithms
 
-Currently, the *search schemes* is the only (index-based) search algorithm implemented in SeqAn3. Note that many other search algorithms on indices can be (re)formulated as search schemes (e.g. 01\*0 seeds, pigeonhole, etc.), this is. A trivial backtracking approach is implemented for unit testing only. If for a given error a precomputed optimal search scheme does not exist, a (most likely not-optimal) search scheme is constructed using the pigeonhole principle, 01*0 seeds or similar.
+Currently, the *search schemes* algorithm is the only (index-based) search algorithm implemented in SeqAn3 (Search schemes formulate a strategy for approximate string matching: they devide the query sequence into blocks and give a set of *searches*. A search specifies the order in which the blocks are searched with lower and upper error bounds for each block). Note that many other search algorithms on indices can be (re)formulated as search schemes (e.g. 01\*0 seeds, pigeonhole, etc.). A trivial backtracking approach is implemented for unit testing only. If for a given error a precomputed optimal search scheme does not exist, a (most likely not-optimal) search scheme is constructed using the pigeonhole principle, 01*0 seeds or similar.
 
 Search schemes can be stored in either `search_scheme_type` or `search_scheme_dyn_type`. The first is based on `std::array`, the second on `std::vector`. Since the size of search schemes (number of searches and number of blocks) are known for optimal search schemes at compile time, they are of type `search_scheme_type`. Search schemes computed at compile time for larger errors (for which no optimal search scheme has been computed and implemented yet) are usually of type `search_scheme_dyn_type` because the number of blocks and searches are not known at compile time (mainly because the number of errors is not a compile-time parameter).
 
-Search schemes have a lower error bound. This is not part of the public interface, i.e. the user cannot specify a minimum number of errors. This feature is only used for internal implementations of strata searches.
+The search scheme algorithms takes a lower error bound (i.e. a minimum number of errors that have to be spent when searching a query sequence). This is not part of the public interface, i.e. the user cannot specify a minimum number of errors. This feature is only used internally to speed up strata searches.
 
 ### Code changes to SeqAn2
 
