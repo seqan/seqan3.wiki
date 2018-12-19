@@ -39,8 +39,8 @@ Only the core developers (group 1) will take part in these meetings. Points of d
 
 The results of this meeting will be noted down and made available to others.
 
-* [[DEV Meeting 1|DEV-Meeting-1]]
-* [[DEV Meeting 2|DEV-Meeting-2]]
+* [[DEV Meeting 1|DEV-Meeting-1]] - alignment module, **alphabet refactoring**, file I/O
+* [[DEV Meeting 2|DEV-Meeting-2]] - **commits**, **project management**, **range library**, view::slice/span/subrange, concepts, constness
 
 ### Monthly All Meeting on the first Monday of every month at 3 pm
 :beer: Every month, at the end of a sprint, we are holding a sprint report meeting. It will evaluate the achievements and the progress of the preceding sprint and give an overview about the new features. We warmly invite every external developer that is interested in the current status of SeqAn3!
