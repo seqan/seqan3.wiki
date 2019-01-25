@@ -73,4 +73,19 @@ Now S_P is contained in S_T.
 
 ## Minimizer Shapes
 
+### Definition
+Given a text T with |T| = n, a k-mer size k and a window size w, the set of minimizing k-mers over T is the set of the lexicographically smallest k-mers in consecutive substrings of length w of T and its reverse complement.
+### Thresholding
+Heuristically we can look at the minimizer coverage of a pattern P and infer some consequences for the amount of minimizers destroyed by an error.
+### Example
+[...]
+
 ## Gapped Shapes
+### Definition
+We have a mask.
+### Thresholding
+NP-hard. There are heuristics.
+### Example
+[...]
+
+***
