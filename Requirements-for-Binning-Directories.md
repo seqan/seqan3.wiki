@@ -117,3 +117,11 @@ Decisions:
 - Since it is a vector, we may not enforce b (number bins) to be a multiple of the word size (64). This may cause a slow down for look ups though (check if that's the case).
 - Check if it is beneficial to use Fibonacci Hashing instead of a modulo to hash a k-mer to a position in the Binning directory. In this context also check if we always (especially if we enforce above constraint) always do a modulo by a power of 2 - this should be optimised by the compiler to a bit operation, but since the blockSize (the modulo operand) is decided at runtime this may not be the case (check) - in which case we could hard code the modulo as bit operation. Still, in this case, the Fibonacci hashing may have some advantaged regarding the distribution of the values ... yet again we have relatively uniform values to hash (arithmetic encoding of the k-mers, which we can assume as uniformly distributed), so Fibonacci Hashing may not have benefits in this regard.
 
+Terms:
+- bins: number of bins
+- Size: the size of the bitvector
+- Metadatasize: the size of the bits that are appended to the bitvector to store information like k, b and so on. Deprecated with the use of Cereal for serialisation.
+- binWidth: how many words do we need to represent the bins (64 bins=1 64-bit word, 70 bins=2 64-bit words)
+- blockBitSize: How long is a single block representing the bins (binWidth * wordsize)
+- noOfBlocks: How many blocks do we have available/number of hash values (size/blockbitsize)
+
