@@ -1,5 +1,5 @@
 ### PMSB projects
-- mini pairwise alignment app - structure IO format (PMSB) [@rrahn]
+- mini pairwise alignment app [@rrahn] 
 - structure IO format [@jwinkler]
 - mini tcoffee app [@jwinkler]
 - zstd stream (PMSB + Bachelor Arbeit Hannes) [@h-2]
