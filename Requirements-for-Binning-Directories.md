@@ -1,7 +1,11 @@
+<span class="math inline">log<sub>2</sub>(<em>k</em>)</span>
+
 # Shapes
 ## Consecutive Shapes
 ### Definition
-Given a text T with |T| = n and a k-mer size k, the set of consecutive k-mers S = [ [T_0, T_1, ..., T_k-1], [T_1, T_2, ..., T_k], ..., [T_n-k, T_n-k+1, ..., T_n-1] ].
+Given a text _T_ with |T| = n and a k-mer size _k_, the set of consecutive k-mers _S_ is defined as<br>
+S = {[T<sub>0</sub>, T<sub>1</sub>, ..., T<sub>k-1</sub>], [T<sub>1</sub>, T<sub>2</sub>, ..., T<sub>k</sub>], ..., [T<sub>n-k</sub>, T<sub>n-k+1</sub>, ..., T<sub>n-1</sub>]}
+
 ### Example
 ```
 k = 5
@@ -15,8 +19,8 @@ S = [ GACTA,
             GTAGC ]
 ```
 ### Thresholding
-To determine whether a pattern P with |P| = m occurs in the text T with up to e errors, the well known k-mer lemma can be applied:
-A text T of length n contains n-k+1 k-mers and a occurrence of pattern P with |P|=m shares at least m-(e+1)*k-1 k-mers with T.
+To determine whether a pattern _P_ with |P| = m occurs in the text _T_ with up to e errors, the well known k-mer lemma can be applied:
+A text _T_ of length n contains n-k+1 k-mers and a occurrence of pattern _P_ with |P| = m shares at least m-(e+1)*k-1 k-mers with T.
 
 ***
 
