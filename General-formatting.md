@@ -7,7 +7,7 @@
   * no trailing whitespaces. EVER.
   * maximum line length is 120.
 
-# Spacing around elements
+# Operators and parentheses 
 
 Some basic rules:
   * semicolon, comma `;`, `,`  – never a space before, always a newline or space after
@@ -26,6 +26,33 @@ Parenthesis `(` and `)`:
     * no space before `)`, newline after `)`
   * function declarations, definitions and call – no space before, no space after `(`
   * if you don't close an open parenthesis, align the next lines after opening `(`
+
+Splitting code over multiple lines:
+  * in general, put operators at the end of the line and begin a word on the next line aligned with the corresponding word of the current line, e.g.:
+```cpp
+if (foo &&
+    bar &&
+    bax)
+//...
+
+func(foo,
+     bar,
+     bax);
+
+my_enum e = my_enum::FOO |
+            my_enum::BAR |
+            my_enum::BAX;
+```
+* An exception to this rule is the pipe-symbol in the context of range and views where it is put on the beginning of the line, either aligned with a pipe-symbol on the previous line, or with the assignmen-operator:
+```cpp
+auto v = foo | view::bar
+             | view::bax;
+
+auto v = view::myvee(foo)
+       | view::myvee2
+       | view::myvee3;
+```
+
 
 # Braces
 
