@@ -9,6 +9,7 @@ There are three structures or hierarchies in the library:
 * **Modules** are sub-directories of the top-level include directory.
 * **Sub-modules** are all sub-directories of module directories with the exception of sub-folders called `detail` (see below).
 * Modules and sub-modules may contain a **`detail` folder** that does not constitute a sub-module, it belongs to the (sub-)module it is in and contains implementation detail (all headers inside are not part of the API / may change at any time).
+* There are no sub-sub-modules, a third level folder is only allowed, if it is a `detail` folder.
 * All (sub-)modules must provide a **"meta-header"**, called `all.hpp`.
   * The meta-header includes all headers of the module (except those with `_detail` in their name) and all of its sub-modules' meta-headers (but not explicitly any content from a `detail` sub-directory).
   * Unless otherwise required the order of includes shall be alphabetical with sub-modules before files [this is also the filesystem's order]
