@@ -15,6 +15,7 @@ There are three structures or hierarchies in the library:
   * Unless otherwise required the order of includes shall be alphabetical with sub-modules before files [this is also the filesystem's order]
   * There is a top-level "meta-header" that includes all modules.
   * The meta-header defines a doxygen module of it's name for the documentation.
+  * Library headers should never include `all.hpp` from other (sub-)modules, always include exactly the header required.
 * All **documented** entities that are not members (files, free functions, classes...) shall set the documentation property `\ingroup MODULENAME` to their respective (sub-)module, i.e. the name of the folder they are in, except where this is called `detail` (in that case it is it's parent).
 
 ## Example
@@ -37,8 +38,6 @@ seqan3/all.hpp                      // global meta-header that provides all of t
 
   * `namespace seqan3`: everything, except the following exceptions
   * `namespace seqan3::detail`: all free/global functions, metafunctions, static variables and class definitions that are considered implementation detail and **not part of the API** (and not a private/protected member of a class)
-  * `namespace seqan3::literals`: seqan-defined literals
-  * `namespace seqan3::action`: seqan-defined actions (usually in `seqan3/range/action`)
   * `namespace seqan3::view`: seqan-defined views (usually in `seqan3/range/view`)
   * `namespace std`: overloads of `std::` functions like  `std::begin` (rarely)
   * nothing should be in the global namespace
