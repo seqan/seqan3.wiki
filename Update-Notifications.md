@@ -1,6 +1,6 @@
-Outdated software is a huge issue in science workflows. Especially when software is not part of the packaging provided by the operating system, it tends to be installed once and never updated.
+Outdated software is a huge issue in science workflows. Especially when the software is not part of the packaging provided by the operating system, it tends to be installed once and never updated.
 
-We provide update notifications as a convenient service to app users so that they immediately see when a new version is available. When we assume that an application is being run by its developer we nag the developer to also keep their checkout of SeqAn up-to-date. This ensures new features get to app developers faster, applications have less bugs and we receive less bug reports on outdated versions.
+We provide update notifications as a convenient service to app users so that they immediately see when a new version is available. When we assume that an application is being run by its developer we nag the developer to also keep their checkout of the SeqAn library up-to-date. This ensures new features get to app developers faster, applications have fewer bugs and we receive fewer bug reports on outdated versions.
 
 ## How it works
 
@@ -19,9 +19,9 @@ If a newer app version is registered in our database (or can be automatically de
 
 ## Privacy Implications
 
-Only the information listed above is transmitted; no data is gathered about the usage of the app; and of course no information regarding your input/output files is transmitted. All our code is open source so this can be verified at any time.
+Only the information listed above is transmitted; no data is gathered about the usage of the app, and of course, no information regarding your input/output files is transmitted. All our code is open source so this can be verified at any time.
 
-The server does a simple form of non-personalised data aggregation that gives us a better overview of which apps are most commonly used and how well new SeqAn versions are picked up. This helps the SeqAn project a lot, also in acquiring funding. The web-server that receives the requests currently logs IP-Addresses as part of it's standard behaviour, however we are working on removing this behaviour.
+The server does a simple form of non-personalised data aggregation that gives us a better overview of which apps are most commonly used and how well new SeqAn versions are picked up. This helps the SeqAn project a lot, also in acquiring funding. The web-server that receives the requests currently logs IP-Addresses as part of its standard behaviour, however, we are working on removing this behaviour.
 
 We may publish aggregated and anonymised usage data irregularly, but the original data is never shared with a third party.
 
