@@ -19,7 +19,7 @@ If a newer app version is registered in our database (or can be automatically de
 
 ## Privacy Implications
 
-Only the information listed above is transmitted; no data is gathered about the usage of the app, and of course, no information regarding your input/output files is transmitted. All our code is open source so this can be verified at any time.
+Only the information listed above is transmitted; no data is gathered about the usage of the app, and, of course, no information regarding your input/output files is transmitted. All our code is open source so this can be verified at any time.
 
 The server does a simple form of non-personalised data aggregation that gives us a better overview of which apps are most commonly used and how well new SeqAn versions are picked up. This helps the SeqAn project a lot, also in acquiring funding. The web-server that receives the requests currently logs IP-Addresses as part of its standard behaviour, however, we are working on removing this behaviour.
 
