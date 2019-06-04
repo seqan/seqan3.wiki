@@ -4,7 +4,7 @@ We provide update notifications as a convenient service to app users so that the
 
 ## How it works
 
-Upon starting an application using the argument parser, it is determined whether the app is built in release mode (we assume a user is running it) or in debug mode (we assume the developer is running it).
+Upon starting an application using the [seqan3::argument_parser](http://docs.seqan.de/seqan/3-master-user/classseqan3_1_1argument__parser.html), it is determined whether the app is built in release mode (we assume a user is running it) or in debug mode (we assume the developer is running it).
 
 We then send a web-request to our server with the following:
 
