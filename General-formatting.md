@@ -148,6 +148,14 @@ Alignment:
 
   * place `inline` or`constexpr` **before** the return type of the function (note that in contrast to variable definitions the `constexpr` keyword does not make the influence the return type of the function so it doesn't go to the right of the type)
 
+Empty lines in function body:
+  * No double-newlines, ever.
+  * Always empty newline before new scopes if they are not part of `if` or a loop.
+  * Always empty newline after `}` that closes a scope.
+  * Newline after for-loop body that doesn't have `{}` is highly recommended
+  * No strict rules otherwise; try to improve readability.
+  * e.g. if a function only has three statements, it may be ok to not have any empty lines. If it is longer, group statements.
+
 # Classes and structs
 
 TODO
