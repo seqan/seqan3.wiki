@@ -13,5 +13,6 @@
   * minimum version for **all** test is 3.7.
   * we should add an extra test that only tests the config
 * std::hash overloads for ranges should not be linear, see https://github.com/seqan/seqan3/issues/1122
+* updated style-guide in regard to newlines in function bodies.
 
   
