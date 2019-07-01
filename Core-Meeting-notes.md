@@ -19,4 +19,5 @@
 
 * Let's wait for c++20 until we decide what needs to be done exactly for the 3.1.0 release
 * Const iterability of our views will still be supported even if the concept is broken itself.
-* Executors will be modeled as config elements that you can pass than alignment/search config element.
+* Executors will be modelled as config elements that you can pass than alignment/search config element.
+* Alignment result and Search result should always return a tuple of which sequence was aligned against which other / which sequences was found in which database sequence. 
