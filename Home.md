@@ -3,6 +3,7 @@
 ## Organization
 
 * [[Group Organization]] -- Never miss a meeting!
+* [[Core Meeting notes]] -- Summary of strategy meetings for design decisions.
 
 ## General Reading
 
