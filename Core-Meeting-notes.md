@@ -1,10 +1,21 @@
-### 2019-07-15 (@marehr):
+### 2019-07-15 (@eseiler):
+* We decided that we do not need a bulk `insert_gap` for the `gap_decorator`, but instead we make the `gap_decorator` use a hint when inserting (resulting in constant time inserts).
+[Card](https://github.com/orgs/seqan/projects/4#card-23954159)
+* We will try to fix the code coverage builds.
+[Card](https://github.com/orgs/seqan/projects/4#card-23843903), 
+[Issue](https://github.com/seqan/seqan3/issues/1188)
+* We will keep the name `binning_directory`.
+[Card](https://github.com/orgs/seqan/projects/4#card-22854478)
+* We postponed a decision about front and end coordinates in the alignment until we assessed whether this has any influence on performance.
+[Card](https://github.com/orgs/seqan/projects/4#card-22605030)
 
-* We decided that we want to exclude code lines from code coverage that are unhittable. https://github.com/orgs/seqan/projects/4#card-23635880
-* google tests and other google libraries live the ABSEIL philosophy that means `master` is always stable and should be used. We try to regularly update after releases the google version. The next version update is planned to after 3.0.1 release. https://github.com/orgs/seqan/projects/4#card-23541649, https://github.com/seqan/seqan3/issues/1165
-* We decided that we allow detail test, but that we exclude those from CODE_COVERAGE to see that we cover only public-API. https://github.com/orgs/seqan/projects/4#card-23536063, https://github.com/seqan/seqan3/issues/1166
-* We don't enforce to align `defaulted/deleted` in the comments on constructors. https://github.com/orgs/seqan/projects/4#card-21924834, https://github.com/orgs/seqan/projects/4#card-22452624, https://github.com/orgs/seqan/projects/4#card-23492183
-* We put a magic header on c++ files that don't have a c++ extension, s.t. they get automated highlighted in the editor. https://github.com/orgs/seqan/projects/4#card-23488696, https://github.com/seqan/seqan3/issues/1167
+### 2019-07-08 (@marehr):
+
+* We decided that we want to exclude code lines from code coverage that are unhittable. [Card](https://github.com/orgs/seqan/projects/4#card-23635880)
+* google tests and other google libraries live the ABSEIL philosophy that means `master` is always stable and should be used. We try to regularly update after releases the google version. The next version update is planned to after 3.0.1 release. [Card](https://github.com/orgs/seqan/projects/4#card-23541649), [Issue](https://github.com/seqan/seqan3/issues/1165)
+* We decided that we allow detail test, but that we exclude those from CODE_COVERAGE to see that we cover only public-API. [Card](https://github.com/orgs/seqan/projects/4#card-23536063), [Issue](https://github.com/seqan/seqan3/issues/1166)
+* We don't enforce to align `defaulted/deleted` in the comments on constructors. [Card](https://github.com/orgs/seqan/projects/4#card-21924834), [Card](https://github.com/orgs/seqan/projects/4#card-22452624), [Card](https://github.com/orgs/seqan/projects/4#card-23492183)
+* We put a magic header on c++ files that don't have a c++ extension, s.t. they get automated highlighted in the editor. [Card](https://github.com/orgs/seqan/projects/4#card-23488696), [Issue](https://github.com/seqan/seqan3/issues/1167)
 
 ### 2019-07-01 (@smehringer):
 
