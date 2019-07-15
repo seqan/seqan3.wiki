@@ -1,9 +1,10 @@
 ### 2019-07-15 (@marehr):
 
 * We decided that we want to exclude code lines from code coverage that are unhittable. https://github.com/orgs/seqan/projects/4#card-23635880
-* google tests and other google libraries live the ABSEIL philosophy that means `master` is always stable and should be used. We try to regularly update after releases the google version. The next version update is after 3.0.1 release. https://github.com/orgs/seqan/projects/4#card-23541649
-* We decided that we allow detail test, but that we exclude those from CODE_COVERAGE to see that we cover only public-API. https://github.com/orgs/seqan/projects/4#card-23536063
-* We don't align `defaulted/deleted` in the comments on constructors. https://github.com/orgs/seqan/projects/4#card-21924834, https://github.com/orgs/seqan/projects/4#card-22452624, https://github.com/orgs/seqan/projects/4#card-23492183
+* google tests and other google libraries live the ABSEIL philosophy that means `master` is always stable and should be used. We try to regularly update after releases the google version. The next version update is after 3.0.1 release. https://github.com/orgs/seqan/projects/4#card-23541649, https://github.com/seqan/seqan3/issues/1165
+* We decided that we allow detail test, but that we exclude those from CODE_COVERAGE to see that we cover only public-API. https://github.com/orgs/seqan/projects/4#card-23536063, https://github.com/seqan/seqan3/issues/1166
+* We don't enforce to align `defaulted/deleted` in the comments on constructors. https://github.com/orgs/seqan/projects/4#card-21924834, https://github.com/orgs/seqan/projects/4#card-22452624, https://github.com/orgs/seqan/projects/4#card-23492183
+* We put a magic header on c++ files that don't have a c++ extension, s.t. they get automated highlighted in the editor. https://github.com/orgs/seqan/projects/4#card-23488696, https://github.com/seqan/seqan3/issues/1167
 
 ### 2019-07-01 (@smehringer):
 
