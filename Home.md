@@ -13,7 +13,7 @@ On Modern C++ and design patterns used in SeqAn:
 * [[Dynamic and Static Polymorphism]]
 * [[Ranges]] -- a small guide to C++ Ranges
 * [[Strong Types]] -- a small guide to use strong types for expressive coding
-* [[CRTP]] -- the Curiously Recurring Template Pattern
+* [CRTP](https://www.fluentcpp.com/2017/05/12/curiously-recurring-template-pattern/) -- the Curiously Recurring Template Pattern
 
 ## Library Coding Guide
 
