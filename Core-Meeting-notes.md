@@ -3,7 +3,7 @@
 
 * Questions from Chris: add alphabet back to fm_index template parameters? @eseiler will discuss details with Chris. We might change it back.
 * Questions from Chris: EPR currently only supports alphabet sizes that fit perfectly into 64. This is a problem. We need a different bitvector.
-* Hannes presents design for `view::async_buffer`
+* Hannes presents design for `view::async_buffer`, use concurrent_queue
 
 
 ### 2019-07-15 (@eseiler):
