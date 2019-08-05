@@ -1,3 +1,11 @@
+
+### 2019-08-05 (@h-2):
+
+* Questions from Chris: add alphabet back to fm_index template parameters? @eseiler will discuss details with Chris. We might change it back.
+* Questions from Chris: EPR currently only supports alphabet sizes that fit perfectly into 64. This is a problem. We need a different bitvector.
+* Hannes presents design for `view::async_buffer`
+
+
 ### 2019-07-15 (@eseiler):
 * We decided that we do not need a bulk `insert_gap` for the `gap_decorator`, but instead we make the `gap_decorator` use a hint when inserting (resulting in constant time inserts).
 [Card](https://github.com/orgs/seqan/projects/4#card-23954159)
