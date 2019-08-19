@@ -1,3 +1,19 @@
+### 2019-08-19 (@h-2):
+
+* next week we will have larger meta-discussion about future roles and responsibilities in the core team
+* Changelog is ordered by release (#) → Feature vs API vs bug (##) → module (####) → bullet-point list
+* Guidelines for testing:
+  * enforce style guide
+  * give more weight to "element-of-least-surprise" than "don't-repeat-yourself"
+  * criterium should be understandability of the test
+  * care less about :nail_care: then in library code
+  * refactorisation/clean-up/unification of tests can happen incrementally (not part of API)
+* rename `is_collection` to `layout` in interface of `fm_index`
+* add alphabet type back to the fm_index template parameters
+* factor out interface of containers into a CRTP mixin so we can save writing 10 inserts and member swap...
+* our containers don't get range constructors
+* release plan 3.0.1: feature-based release based on vectorisation and large scale interface fixes
+
 
 ### 2019-08-05 (@h-2):
 
