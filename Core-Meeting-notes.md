@@ -1,8 +1,8 @@
 ### 2019-08-26 (@rrahn):
 
 * We evaluated the current team structure:
-|   core      | application               |
-|-------------|---------------------------|
+|   core             | application        |
+|:------------------:|:------------------:|
 | @h-2        (2019) | @jwinkler   (2022) |
 | @rrahn      (2023) | @svnbgnk    (2022) |
 | @marehr     (2021) | @MitraDarja (2023) |
