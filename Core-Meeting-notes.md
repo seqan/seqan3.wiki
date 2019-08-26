@@ -7,8 +7,8 @@
 | @h-2        (2019) | @jwinkler   (2022) |
 | @rrahn      (2023) | @svnbgnk    (2022) |
 | @marehr     (2021) | @MitraDarja (2023) |
-| @smehringer ()     |                    |
-| @eseiler    ()     |                    |
+| @smehringer (2023) |                    |
+| @eseiler    (2022) |                    |
 
 * We discussed the responsibilities for a membership in the core-team, the following list sumarises the responsibilities
 * Responsibilities of core-team members:
