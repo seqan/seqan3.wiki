@@ -1,3 +1,39 @@
+### 2019-08-26 (@rrahn):
+
+* We evaluated the current team structure:
+|   core      | application               |
+|-------------|---------------------------|
+| @h-2        (2019) | @jwinkler   (2022) |
+| @rrahn      (2023) | @svnbgnk    (2022) |
+| @marehr     (2021) | @MitraDarja (2023) |
+| @smehringer ()     |                    |
+| @eseiler    ()     |                    |
+
+* We discussed the responsibilities for a membership in the core-team, the following list sumarises the responsibilities
+* Responsibilities of core-team members:
+  * Must have a general overview over the SeqAn library 
+  * Per module we have at least 2 core members 
+  * Each core member has knowledge about at least 2 modules
+  * Must have knowledge about the **library design** 
+  * Has a general responsibility/awareness for the team's procedures and communication, e.g. announces absences early
+  * Must be acquainted with the release procedure
+  * Strategy meeting
+    * Reviews discussion items before the meeting
+    * Properly described cards for things to discuss, e.g. links to background information, PRs, issues etc.
+    * Items for the next meeting should be added 2 workdays before the meeting the latest
+    * For discussion more than 50% of the core-team member must be present
+    * By marking a card with his/hers name (@user) a member requests its presence for the discussion
+    * Votes for decisions are documented on the card
+    * Discussion can be postponed if 
+       * the card is marked with a name and the respective member cannot take part in the discussion
+       * the vote has not reached a clear consensus
+       * it was interrupted since no agreement could be found in time (any core member can interrupt the discussion)
+
+* CPOs
+   * Short overview about customisation point objects and how they are implemented
+   * No consensus found on how to deal with overloads for third libraries using seqan3::custom infrastructure 
+   * The open question is whether the custom objects should be in the most granular form, i.e. for every customisation point or in a higher level grouping where the granularity is not defined, e.g. custom_alphabet for alphabet custom overloads?
+
 ### 2019-08-19 (@h-2):
 
 * next week we will have larger meta-discussion about future roles and responsibilities in the core team
