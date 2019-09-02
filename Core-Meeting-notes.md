@@ -1,3 +1,22 @@
+### 2019-08-26 (@smehringer):
+
+* Module Responsibility:
+  * Alphabet: smehringer, eseiler
+  * Alignment: marehr, rrahn
+  * Argument Parser: smehringer, rrahn
+  * I/O: smehringer, rrahn
+  * Range: rrahn, marehr
+  * Search: eseiler, rrahn
+  * Core/std: all
+  * Infrastructure: marehr
+
+* Update library to new standards (before updating to the new range-v3 release):
+  * renaming of concepts
+  * move all of ranges c++20 namespace into std namespace with using inside an anonymous subnamespace
+  * change our subnamespace also to `views` and our directory too. The directory should be the same as the namespace.
+
+* The design fo the Binning directory is kept as is: The binning directory will not hash anything (such that the risk of inconsistent hash functions from filling and querying the binning directory is given to the developer. The BD will only perform setting and loop up of hashed values). The BD will not be able to be used with the search interface. But the dream index will wrap binning directories and then can be used with the search interface.
+
 ### 2019-08-26 (@rrahn):
 
 * We evaluated the current team structure:
