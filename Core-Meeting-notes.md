@@ -1,3 +1,10 @@
+### 2019-09-09 (@smehringer):
+
+* Re-discussion about begin_ra of the gap-decorator.
+  We will add random-access-functionality to the normal begin()/end() iterators in order to provide the most efficient interface to the user. The iterator tag will still be bidirectional. Begin_ra and end_ra are goind to be made private (private section in doxygen).
+* Do we want implicit conversion for alphabet_tuples? 
+  **No** but we do want extra member functions.
+
 ### 2019-08-26 (@smehringer):
 
 * Module Responsibility:
