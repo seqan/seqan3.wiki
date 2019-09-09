@@ -5,6 +5,9 @@
 * Do we want implicit conversion for alphabet_tuples? 
   **No** but we do want extra member functions.
 
+* If we HAVE use a private member variable in a test, what do we do?
+We will make an accessor struct that will be befriended by the respective class
+
 ### 2019-08-26 (@smehringer):
 
 * Module Responsibility:
