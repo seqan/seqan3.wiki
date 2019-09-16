@@ -1,3 +1,9 @@
+### 2019-09-16 (@marehr):
+
+* We import rannges::v3::common_pair and implement our own version later [Card](https://github.com/orgs/seqan/projects/4#card-26412593)
+* We out-of-class define nested classes if they take more than one screen. (Most nested `some_range::iterator` must be defined out-of-class with this rule)
+* There is no need for this now since assert does what we expect. We can reevaluate a pretty assert if someone has time to do this. [Card](https://github.com/orgs/seqan/projects/4#card-26246874)
+
 ### 2019-09-09 (@smehringer):
 
 * Re-discussion about begin_ra of the gap-decorator.
