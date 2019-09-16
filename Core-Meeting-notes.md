@@ -2,7 +2,8 @@
 
 * We import rannges::v3::common_pair and implement our own version later [Card](https://github.com/orgs/seqan/projects/4#card-26412593)
 * We out-of-class define nested classes if they take more than one screen. (Most nested `some_range::iterator` must be defined out-of-class with this rule) [Card](https://github.com/orgs/seqan/projects/4#card-26302033)
-* There is no need for this now since assert does what we expect. We can reevaluate a pretty assert if someone has time to do this. [Card](https://github.com/orgs/seqan/projects/4#card-26246874)
+* We will not introduce a new `SEQAN3_CONSTEXPR_ASSERT` macro to assert in constexpr context and do not introduce an assert macro that uses exceptions internally to provide stack traces. We can reevaluate a pretty assert if someone has time to do this. [Card](https://github.com/orgs/seqan/projects/4#card-26246874)
+* Some decision on argument parser. [Card](https://github.com/orgs/seqan/projects/4#card-25899099), [Card](https://github.com/orgs/seqan/projects/4#card-25899244)
 
 ### 2019-09-09 (@smehringer):
 
