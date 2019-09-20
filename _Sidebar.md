@@ -4,7 +4,7 @@
 
 # General Reading
 
-* [[C++17]]
+* [[Modern Cpp]]
 * [[Concepts TS]]
 * [[Dynamic and Static Polymorphism]]
 * [[Ranges]]
