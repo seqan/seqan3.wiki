@@ -9,7 +9,7 @@
 * [[Dynamic and Static Polymorphism]]
 * [[Ranges]]
 * [[Strong Types]]
-* [[CRTP]]
+* [CRTP](https://www.fluentcpp.com/2017/05/12/curiously-recurring-template-pattern/)
 
 # Library Coding Guide
 
