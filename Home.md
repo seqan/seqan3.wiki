@@ -9,7 +9,7 @@
 
 On Modern C++ and design patterns used in SeqAn:
 
-* [[C++17]] -- a small guide to modern C++
+* [[Modern Cpp]] -- A list of recommended readings of modern C++
 * [[Concepts TS]] -- a small guide to C++ Concepts
 * [[Dynamic and Static Polymorphism]]
 * [[Ranges]] -- a small guide to C++ Ranges
