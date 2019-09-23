@@ -25,7 +25,7 @@
 
 ### Hosting / version control / contributing:
 
-  * The [[Git repositories]]
+  * The [[Git Repository Structure]]
   * The [[Git workflow]]
   * The [[Contributor License Agreement]]
   * [Good Code Reviews](https://arne-mertz.de/2017/12/code-reviews-why/)
