@@ -21,7 +21,6 @@
 * [[General Design Changes]]
 * [[Style-Guide]]
 * [[Namespaces]]
-* [[Classes and Structs]]
 * [[Function parameters]]
 * [[Thread Safety]]
 * [[Exceptions]]
