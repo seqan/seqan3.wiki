@@ -72,10 +72,11 @@ TODO
 
 Documents on high-level design decisions in certain modules:
 
-* [[argument_parser|Module:-Argument-Parser]]
-* [[alphabet|Module:-Alphabets]]
+* [[Argument Parser|Module:-Argument-Parser]] `seqan3/argument_parser`
+* [[Alphabet|Module:-Alphabets]] `seqan3/alphabet`
 * [[ranges|Module:-Ranges]]
-* [[alignments|Module:-Alignments]]
+  * [[Containers|Module:-Containers]] `seqan3/containers`
+* [[Alignment|Module:-Alignments]] `seqan3/alignment`
   * core
   * pairwise
   * pairwise (Myers)
@@ -84,13 +85,16 @@ Documents on high-level design decisions in certain modules:
 * [[find|Module:-Find]]
 * [[graph|Module:-Graph]]
 * [[search|Search Module]]
-* io
-  * [[core|Module:-IO-General]] tokenisation, virtual_stream
-  * [[sequence|Module:-IO-Sequence]] (Fasta, Fastq...)
-  * [[alignments|Module:-IO-Alignments]] (SAM/BAM/CRAM, Blast)
-  * [[rna_structure|Module:-IO-RNA-Structure]]
+* [[Indexes|Module:-Indexes]] `seqan3/index`
+* Input/Output `seqan3/io`
+  * [[stream|Module:-IO-General]] tokenisation, virtual_stream
+  * [[Sequence|Module:-IO-Sequence]] (Fasta, Fastq...)
+  * [[Alignment|Module:-IO-Alignments]] (SAM/BAM/CRAM, Blast)
+  * [[Structure|Module:-IO-RNA-Structure]] (vienna)
   * [[annotation|Module:-IO-Annotation]] (GTF, GFF...)
 
+Drafts for new modules:
+* [[Align module]]
 
 ## Specifications
 
