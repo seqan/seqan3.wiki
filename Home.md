@@ -5,11 +5,14 @@
 * [[Group Organization]] -- Never miss a meeting!
 * [[Core Meeting notes]] -- Summary of strategy meetings for design decisions.
 
+* [[Initial requirements]] (Seqan3 dependencies, compilers, platforms)
+
 ## General Reading
 
 On Modern C++ and design patterns used in SeqAn:
 
 * [[Modern Cpp]] -- A list of recommended readings of modern C++
+* [[CppSessions]] -- Slides to former cpp sessions about modern C++
 * [[Concepts TS]] -- a small guide to C++ Concepts
 * [[Dynamic and Static Polymorphism]]
 * [[Ranges]] -- a small guide to C++ Ranges
@@ -95,6 +98,10 @@ Documents on high-level design decisions in certain modules:
 
 Drafts for new modules:
 * [[Align module]]
+
+## External Submodules
+
+* [[SDSL|SDSL-Analysis]]
 
 ## Specifications
 
