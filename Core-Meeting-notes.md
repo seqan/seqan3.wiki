@@ -1,3 +1,7 @@
+### 2019-09-23 (@marehr):
+
+* We decided that module specific views / ranges / decorators should be placed in there module. E.g. `alphabet/views/` contains all alphabet related views, `alphabet/decorator`, `alphabet/container`. [Card](https://github.com/orgs/seqan/projects/4#card-26607301)
+
 ### 2019-09-16 (@marehr):
 
 * We import rannges::v3::common_pair and implement our own version later [Card](https://github.com/orgs/seqan/projects/4#card-26412593)
