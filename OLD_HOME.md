@@ -16,16 +16,6 @@
 * [[Git Repository Structure]]
 * [[Initial requirements]] (dependencies, compilers, platforms)
 
-## Code general
-
-* [[General Design Changes]]
-* [[Style-Guide]]
-* [[Namespaces]]
-* [[Function parameters]]
-* [[Thread Safety]]
-* [[Exceptions]]
-
-
 ## Modules
 
 * [[Argument Parser|Module:-Argument-Parser]] `seqan3/arg_parse`
