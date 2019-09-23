@@ -41,7 +41,7 @@ TODO: rework or remove these:
 
 ### Hosting / version control / contributing:
 
-  * The [[Git repositories]] -- what to find where
+  * The [[Git Repository Structure]] -- what to find where
   * The [[Git workflow]] -- how to create commits and pull requests
   * The [[Contributor License Agreement]] -- you need to sign this
   * [Good Code Reviews](https://arne-mertz.de/2017/12/code-reviews-why/) -- worth reading
