@@ -12,7 +12,7 @@
 
 ## Meta
 
-* [[Git Repository Structure]]
+
 * [[Initial requirements]] (dependencies, compilers, platforms)
 
 
