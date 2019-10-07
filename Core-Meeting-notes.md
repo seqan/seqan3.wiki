@@ -1,10 +1,17 @@
+### 2019-10-07 (@eseiler):
+* **Final decision: next week** All functions that take only const parameters / const qualified (do not change any state) and return something shall be declared `nodiscard`.
+All functions that may leak memory if the return value is ignored shall be declared `nodiscard`. [Card](https://github.com/orgs/seqan/projects/4#card-27217671) 
+* We will introduce `views::move`. Note: `std::ranges::move` algorithm also exists. [Card](https://github.com/orgs/seqan/projects/4#card-27169260) 
+* Argument parser CPO will be called `named_enumeration`. [Card](https://github.com/orgs/seqan/projects/4#card-27173043)
+* enums shall be lower case. [Card](https://github.com/orgs/seqan/projects/4#card-26893691)
+
 ### 2019-09-23 (@marehr):
 
-* We decided that module specific views / ranges / decorators should be placed in there module. E.g. `alphabet/views/` contains all alphabet related views, `alphabet/decorator`, `alphabet/container`. [Card](https://github.com/orgs/seqan/projects/4#card-26607301)
+* We decided that module specific views / ranges / decorators should be placed in their module. E.g. `alphabet/views/` contains all alphabet related views, `alphabet/decorator`, `alphabet/container`. [Card](https://github.com/orgs/seqan/projects/4#card-26607301)
 
 ### 2019-09-16 (@marehr):
 
-* We import rannges::v3::common_pair and implement our own version later [Card](https://github.com/orgs/seqan/projects/4#card-26412593)
+* We import ranges::v3::common_pair and implement our own version later [Card](https://github.com/orgs/seqan/projects/4#card-26412593)
 * We out-of-class define nested classes if they take more than one screen. (Most nested `some_range::iterator` must be defined out-of-class with this rule) [Card](https://github.com/orgs/seqan/projects/4#card-26302033)
 * We will not introduce a new `SEQAN3_CONSTEXPR_ASSERT` macro to assert in constexpr context and do not introduce an assert macro that uses exceptions internally to provide stack traces. We can reevaluate a pretty assert if someone has time to do this. [Card](https://github.com/orgs/seqan/projects/4#card-26246874)
 * Some decision on argument parser. [Card](https://github.com/orgs/seqan/projects/4#card-25899099), [Card](https://github.com/orgs/seqan/projects/4#card-25899244)
