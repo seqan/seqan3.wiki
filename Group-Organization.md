@@ -11,7 +11,7 @@ Moreover, since the SeqAn library is not our only project, we divide the team in
 
    Our core developers are in charge of maintaining the entire code base. This involves getting or keeping an overview on the repository structure, the code style, design patterns and the possible feature space. All core developers will be part in upcoming design decisions, thereby limiting major discussion to few people. The resulting projects and issues will be distributed by a pull-system in this group: Depending on what is to be done until the next sprint (sprint meetings), the core developers will choose high priority issues and assign those to themselves. Large projects will be worked out in smaller groups and, finally, single task issues should be created that can optionally be passed on (pushed) to group 2.  
 
-2. :dancing_women: The application developers ( [ gitter chat :speech_balloon: ](https://gitter.im/seqan/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link))
+2. :dancing_women: The application developers ( [![Gitter](https://badges.gitter.im/seqan/Lobby.svg)](https://gitter.im/seqan/Lobby?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge))
 
    Application developers are those team member that will, in the time of their PhD, most likely develop an application or algorithm on top of the existing code base but are limited in their time spend on actively developing the library. As an active part of the SeqAn team, they will receive issues following the push-system: Depending on what is to be done until the next sprint (sprint meetings), OR what features they might immediately need as part of their projects, issues are assigned (pushed) to them by the core developers.
 
