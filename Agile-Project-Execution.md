@@ -55,12 +55,12 @@ Also in the sprint planning meeting the team plays estimation poker.
 
 Good stories:
 
-I - Independent: The user story should be self-contained if at all possible to avoid dependencies on other user stories.
-N - Negotiable: User stories can always be changed or rewritten up until the point of coding.
-V - Valuable: A user story represents a goal of an end user or purchaser and should deliver functionality that is deemed valuable. 
-E - Estimable: You should always be able to estimate the size of a user story. 
-S - Sizable: User stories shouldn’t be too big or too small. 
-T - Testable: User stories must be testable in order to ensure that development is complete and has been done correctly. 
+* I - Independent: The user story should be self-contained if at all possible to avoid dependencies on other user stories.
+* N - Negotiable: User stories can always be changed or rewritten up until the point of coding.
+* V - Valuable: A user story represents a goal of an end user or purchaser and should deliver functionality that is deemed valuable. 
+* E - Estimable: You should always be able to estimate the size of a user story. 
+* S - Sizable: User stories shouldn’t be too big or too small. 
+* T - Testable: User stories must be testable in order to ensure that development is complete and has been done correctly. 
 
 What if there is no user involved?
 Well, there are different opinions to that. In general there is no "this is the right way to do it". In general the user story subject can be anyone related to the problem. So if it is a story about a technical internal project related thing you can write from the perspective of the subject that will benefit from it. 
