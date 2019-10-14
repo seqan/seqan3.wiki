@@ -1,3 +1,27 @@
+### 2019-10-14 (@h-2):
+
+* `[[nodiscard]]`: We add it to all functions that are guaranteed not to have side effects and return non-void:
+  * member functions that are const-qualified and have no parameters or only const-parameters
+  * free functions that only have const-qualified parameters
+  * functions with forwarding references are explicitly not part of this rule.
+* rule for formatting:
+  * if everything fits in one line, put it in one line
+  * if not, put all special keywords (`static`, `constexpr`, `friend`, `inline` and all attributes) in a single extra line
+  * `[[nodiscard]]` implies we need to use trailing `requires` syntax. That's ok.
+
+```cpp
+template <typename t>
+[[nodiscard]] friend constexpr 
+bool operator+(my_long_type_my_long_type_my_long_type_my_long_type_my_long_type_my_long_type_ const a,
+               my_long_type_my_long_type_my_long_type_my_long_type_my_long_type_my_long_type_ const b)
+```
+
+* temp filename path voodoo: Enrico and Marcel prepare examples of the different designs and post them to gitter
+* Either there is some consensus on the way forward this week, or this will be reevaluated when we do more refactoring at a later sprint.
+
+* Plan for next monday: Svenja and Rene figure out the plan and present it next Monday at 10am. 
+
+
 ### 2019-10-07 (@eseiler):
 * **Final decision: next week** All functions that take only const parameters / const qualified (do not change any state) and return something shall be declared `nodiscard`.
 All functions that may leak memory if the return value is ignored shall be declared `nodiscard`. [Card](https://github.com/orgs/seqan/projects/4#card-27217671) 
