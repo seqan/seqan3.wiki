@@ -1,34 +1,34 @@
 ### 21.10.2019
 Enrico: 
-- [ ] finish benchmarks on the thresholding app
-- [ ] prepare a presentation for the JC
-- [ ] get the visibility bug argument parser PR merged
+- [ ] Finish benchmarks on the thresholding app.
+- [ ] Prepare a presentation for the JC.
+- [ ] Get the visibility bug argument parser PR merged.
 
 Rene
-- [ ] prepare and hold a presenation at the MPI
-- [ ] finish a prototype for the vectorisation kernel for affine gap costs and asses further work 
+- [ ] Prepare and hold a presentation at the MPI.
+- [ ] Finish a prototype for the vectorisation kernel for affine gap costs and asses further work.
 
 Hannes:
-- [ ] debug search algorithms in lambda (seqan2 vs seqan3)
+- [ ] Debug search algorithms in lambda (SeqAn2 vs SeqAn3).
 
 Svenja
-- [ ] get first review approval for #1298
-- [ ] get PR for #1299 ready
-- [ ] get io visibility bug PR merged
+- [ ] Get first review approval for [#1298](https://github.com/seqan/seqan3/pull/1298).
+- [ ] Get PR for [#1299](https://github.com/seqan/seqan3/issues/1299) ready.
+- [ ] Get IO visibility bug PR merged.
 
 Marcel
-- [ ] take a look at hannes PR for 1-2 hours
-- [ ] get visibility bug PRs merged: Core, IO Std argument parser
-- [ ] trial and error with the matrix issue.
+- [ ] Take a look at Hannes' PR for 1-2 hours.
+- [ ] Get visibility bug PRs merged: Core, IO, Std, Argument parser.
+- [ ] Trial and error with the matrix issue.
 
 Joerg
-- [ ] get visibility bug PR std merged
+- [ ] Get visibility bug PR std merged.
 
 Sven
-- [ ] get visibility bug argument parser get merged
-- [ ] get PR ready to review for issue #1308 (CI passes)
+- [ ] Get visibility bug argument parser get merged.
+- [ ] Get PR ready to review for issue [#1308](https://github.com/seqan/seqan3/issues/1308) (CI passes).
 
 Lydia
-- [ ] prepare and hold lecture on friday
-- [ ] be done with all tutorials up to ranges.
-- [ ] pair programming with Marcel
+- [ ] Prepare and hold lecture on Friday.
+- [ ] Be done with all tutorials up to ranges.
+- [ ] Pair programming with Marcel.
