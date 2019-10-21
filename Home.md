@@ -2,7 +2,7 @@
 
 ## Organization
 
-* [[Weekly Todos]]
+* [[Weekly Todos]] -- let's track our weekly progress
 * [[Agile Project Execution]] -- Be an agile samurai ⚔️! 
 * [[Group Organization]] -- Never miss a meeting!
 * [[Core Meeting notes]] -- Summary of strategy meetings for design decisions.
