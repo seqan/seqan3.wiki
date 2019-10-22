@@ -23,6 +23,7 @@ Marcel
 
 Joerg
 - [ ] Get visibility bug PR std merged.
+- [ ] Create a PR for the new configurations vectorise and parallel
 
 Sven
 - [ ] Get visibility bug argument parser get merged.
