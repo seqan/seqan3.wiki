@@ -22,9 +22,9 @@ Marcel
 - [ ] Trial and error with the matrix issue.
 
 Joerg
-- [ ] Get visibility bug PR std merged.
+- [x] Get visibility bug PR std merged.
 - [x] Create a PR for the new configurations vectorise and parallel.
-- [ ] Explain the output format of LaRA in the Readme file and how to run T-Coffee.
+- [x] Explain the output format of LaRA in the Readme file and how to run T-Coffee.
 
 Sven
 - [ ] Get visibility bug argument parser get merged.
