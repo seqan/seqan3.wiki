@@ -32,5 +32,5 @@ Sven
 
 Lydia
 - [ ] Prepare and hold lecture on Friday.
-- [ ] Be done with all tutorials up to 'Parsing command line arguments with SeqAn'.
-- [ ] Pair programming with Joerg.
+- [x] Be done with all tutorials up to 'Parsing command line arguments with SeqAn'.
+- [x] Pair programming with Joerg.
