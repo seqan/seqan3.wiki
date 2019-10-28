@@ -1,3 +1,15 @@
+### 2019-10-21 (@rrahn)
+
+We discussed the todos before the 3.1 release:
+  * clean all interfaces and modules, including all.hpp and folder structures
+  * check all high-level API functions? Which can be removed.
+  * folder structure is fixed for 3.1 and should not be changed afterwards.
+
+In general when a new module functionality is added and it is not sure if it is stable yet mark it experimental.
+Within the next minor release it should be made stable.
+On https://github.com/seqan/seqan3/projects/23#column-6871080 we gathered all the stories/tasks that need to be done before 3.1 release.
+Ad fixed date is not known, but we should strive for a point in spring 2020 so that we have 3.1 for the paper ready.
+
 ### 2019-10-14 (@h-2):
 
 * `[[nodiscard]]`: We add it to all functions that are guaranteed not to have side effects and return non-void:
