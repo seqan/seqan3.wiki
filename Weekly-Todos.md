@@ -5,8 +5,8 @@ Enrico:
 - [ ] Get the visibility bug argument parser PR merged.
 
 Rene
-- [ ] Prepare and hold a presentation at the MPI.
-- [ ] Finish a prototype for the vectorisation kernel for affine gap costs and asses further work.
+- [x] Prepare and hold a presentation at the MPI.
+- [x] Finish a prototype for the vectorisation kernel for affine gap costs and asses further work.
 
 Hannes:
 - [ ] Debug search algorithms in lambda (SeqAn2 vs SeqAn3).
