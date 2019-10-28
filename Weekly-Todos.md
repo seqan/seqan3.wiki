@@ -1,37 +1,36 @@
 ### 28.10.2019
 Enrico 
-
--[ ] Finish paper
+- [ ] Finish paper
 
 Rene
--[ ] Final clean up PR ready
--[ ] Read up a little on story gathering 
+- [ ] Final clean up PR ready
+- [ ] Read up a little on story gathering 
 
 Svenja
--[ ] Get value_list validator PR merged
--[ ] Get level 2 vectorisation PR of result score_type ready
--[ ] Get bug fix for alignment IO short cigar string merged
+- [ ] Get value_list validator PR merged
+- [ ] Get level 2 vectorisation PR of result score_type ready
+- [ ] Get bug fix for alignment IO short cigar string merged
 
 Marcel
--[ ] Get together with hannes about the bug
--[ ] Get visibility bug PRs merged: IO, Alignment, Alphabet, Ranges.
--[ ] Trial and error with the matrix issue.
+- [ ] Get together with hannes about the bug
+- [ ] Get visibility bug PRs merged: IO, Alignment, Alphabet, Ranges.
+- [ ] Trial and error with the matrix issue.
 
 Joerg
--[ ] Get first review from Sven
--[ ] Get Level 3 PR of new configuration object ready
--[ ] Review PR about tutorials
--[ ] Brainstorming about my project
+- [ ] Get first review from Sven
+- [ ] Get Level 3 PR of new configuration object ready
+- [ ] Review PR about tutorials
+- [ ] Brainstorming about my project
 
 Sven
--[ ] Get the level 1 pr merged
--[ ] Review of Joergs PR level 2
--[ ] Get level 2 PR ready
+- [ ] Get the level 1 pr merged
+- [ ] Review of Joergs PR level 2
+- [ ] Get level 2 PR ready
 
 Lydia
--[ ] Tutorials bis Ranges, keep track of the time to adjust the timings in a PR. 
--[ ] Pair programming with Joerg level 2
--[ ] Prepare user stories.
+- [ ] Tutorials bis Ranges, keep track of the time to adjust the timings in a PR. 
+- [ ] Pair programming with Joerg level 2
+- [ ] Prepare user stories.
 
 ### 21.10.2019
 Enrico: 
