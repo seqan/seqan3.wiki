@@ -12,9 +12,9 @@ Hannes:
 - [ ] Debug search algorithms in lambda (SeqAn2 vs SeqAn3).
 
 Svenja
-- [ ] Get first review approval for [#1298](https://github.com/seqan/seqan3/pull/1298).
-- [ ] Get PR for [#1299](https://github.com/seqan/seqan3/issues/1299) ready.
-- [ ] Get IO visibility bug PR merged.
+- [x] Get first review approval for [#1298](https://github.com/seqan/seqan3/pull/1298).
+- [x] Get PR for [#1299](https://github.com/seqan/seqan3/issues/1299) ready.
+- [x] Get IO visibility bug PR merged.
 
 Marcel
 - [ ] Take a look at Hannes' PR for 1-2 hours.
