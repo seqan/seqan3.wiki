@@ -52,7 +52,7 @@ Svenja
 
 Marcel
 - [x] Take a look at Hannes' PR for 1-2 hours.
-- [ ] Get visibility bug PRs merged: Core, IO, Std, Argument parser.
+- [x] Get visibility bug PRs merged: Core, IO, Std, Argument parser.
 - [ ] Trial and error with the matrix issue.
 
 Joerg
