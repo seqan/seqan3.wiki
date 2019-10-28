@@ -28,7 +28,7 @@ Joerg
 
 Sven
 - [ ] Get visibility bug argument parser get merged.
-- [ ] Get PR ready to review for issue [#1308](https://github.com/seqan/seqan3/issues/1308) (CI passes).
+- [x] Get PR ready to review for issue [#1308](https://github.com/seqan/seqan3/issues/1308) (CI passes).
 
 Lydia
 - [x] Prepare and hold lecture on Friday.
