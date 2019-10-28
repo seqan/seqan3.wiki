@@ -1,3 +1,11 @@
+### 2019-10-28 (@smehringer)
+
+* inlcude what you use! Even if headers are included recursively, inlcude what you use explicitely. In the tutorials we will enforce always inlcudes headers for expressiveness, in the library we only enforce that the header tests pass.
+* test accessor will be befriended below the member of interest. (see pr #1304 for an example)
+* current: one pair for the end position of both sequences (inclusive) and one pair for front (inclusive). We want: one slice struct with four members (`aligned_region.first_begin_position`, ...)
+* std::string -> std::vector<cigar> via `views::to_char<cigar>`, `views::char_to<cigar>` (4 vs 1 votes)
+
+
 ### 2019-10-21 (@rrahn)
 
 We discussed the todos before the 3.1 release:
