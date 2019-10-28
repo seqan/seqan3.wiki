@@ -31,6 +31,6 @@ Sven
 - [ ] Get PR ready to review for issue [#1308](https://github.com/seqan/seqan3/issues/1308) (CI passes).
 
 Lydia
-- [ ] Prepare and hold lecture on Friday.
+- [x] Prepare and hold lecture on Friday.
 - [x] Be done with all tutorials up to 'Parsing command line arguments with SeqAn'. (reduced)
 - [x] Pair programming with Joerg.
