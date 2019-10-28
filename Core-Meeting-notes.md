@@ -4,6 +4,7 @@
 * test accessor will be befriended below the member of interest. (see pr #1304 for an example)
 * current: one pair for the end position of both sequences (inclusive) and one pair for front (inclusive). We want: one slice struct with four members (`aligned_region.first_begin_position`, ...)
 * std::string -> std::vector<cigar> via `views::to_char<cigar>`, `views::char_to<cigar>` (4 vs 1 votes)
+* seqan3::dynamic_bitset operator==: Use public interface (size() and raw_data()) and befriend all bitsets of different size
 
 
 ### 2019-10-21 (@rrahn)
