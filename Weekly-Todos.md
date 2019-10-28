@@ -14,7 +14,7 @@ Hannes:
 Svenja
 - [x] Get first review approval for [#1298](https://github.com/seqan/seqan3/pull/1298).
 - [x] Get PR for [#1299](https://github.com/seqan/seqan3/issues/1299) ready.
-- [x] Get IO visibility bug PR merged.
+- [ ] Get IO visibility bug PR merged.
 
 Marcel
 - [ ] Take a look at Hannes' PR for 1-2 hours.
