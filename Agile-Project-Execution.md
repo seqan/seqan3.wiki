@@ -1,5 +1,53 @@
 # The Agile Samurai
 
+## User stories
+
+### The big picture
+
+Before generating good stories the vision of the product/project must be clearly stated to every participant. From the vision we can derive features. The features are the goals necessary to accomplish the vision. After gathering all/many features it is the goal (of the Product Owner) to define the MVP (minimal viable product), i.e. select those features whose completion would generate the greatest value for the business.
+Note we also introduced the name epic which can be used interchangeably with feature. 
+From the features we can derive stories. A story provides all the information necessary for the dev team to implement it within one iteration. If a story is selected for an iteration the dev team breaks it into tasks, which are then worked on during the iteration. 
+
+### What is our business?
+
+Basically, we have several business models, but the research model is the most prominent one since it actually generates a revenue for us, that is third-party funding. This is something we need to keep in mind as it generates big uncertainty for our projects because it involves research which cannot be estimated well by its pure nature. 
+That means that features can be selected in a way that they result in a publication rather than a full functioning product. Why is this important? Because it affects the personas and the structure of the stories as we will see in the following.
+
+### How to describe an feature/epic.
+
+It should describe in a few sentence the three key points that are relevant in order to decide if it is part of the MVP or not. These three key points are the **who** the **what** and the **why**.
+
+* Who: "As a [persona]": Who are we building this for? We’re not just after a job title, we’re after the persona of the person. Max. Our team should have a shared understanding of who Max is. We’ve hopefully interviewed plenty of Max’s. We understand how that person works, how they think and what they feel. We have empathy for Max.
+* What: “Wants to”: Here we’re describing their intent — not the features they use. What is it they’re actually trying to achieve? This statement should be implementation free — if you’re describing any part of the UI and not what the user goal is you're missing the point.
+* Why: “So that”: how does their immediate desire to do something this fit into their bigger picture? What’s the overall benefit they’re trying to achieve? What is the big problem that needs solving?
+
+The "As a [role] I want [feature] so that [reason]." pattern can be used to focus on the three key points to extract the important information. I think we should strive for this pattern as often as possible but it also turns out that this is not an easy task. The biggest problem I see for our project structure is to define the persona. It should not be the rather unspecific "user" (see above). But for many projects complete work packages have been worked out already which are basically refined by one or more features. Some of them also include research aspects as stated above. This makes it hard to convey the information in the given format. 
+One approach would be to make the researcher a role and describe the feature from this perspective. 
+
+Another approach would be to use a different template: `[action] the [result] [by|for|of|to] a(n) [object]`
+So it could be something like: `Research|Investigate a better algorithm to get a bin division with a smaller effective text ratio then using naive bin division.` 
+
+This can then still be broken further down into stories and put into the global scope of the other stories and features.
+
+### So what is a story then?
+
+A story adds another level of refinement. If you will you can call a feature/epic a story as well, but on this level there is fundamental difference. There was more discussion about feature and its requirements. Note agile management tries to avoid the mentality of I specify everything at the beginning of the project. It rather tries to defer the specification of the requirements until the point they are actually needed. So from the workflow let's assume a specific feature has made it into the next release plan. This means the team will ask all possible questions about the feature that helps them to fully understand the scope of it and to see what the product owner actually wants. This involves also the conditions of satisfactions and the behavior on error conditions. Thus, the following acronym is advertised as a measure for a good story:
+
+* I - Independent: The story should be self-contained if at all possible to avoid dependencies on other stories. 
+* N - Negotiable: User stories can always be changed or rewritten up until the point of coding.
+* V - Valuable: A story represents a goal of an end user (remember that we need to find our roles!) and should deliver functionality that is deemed valuable. 
+* E - Estimable: You should always be able to estimate the size of a user story (something that will come later). 
+* S - Sizable: User stories shouldn’t be too big or too small. 
+* T - Testable: User stories must be testable in order to ensure that development is complete and has been done correctly. 
+
+While it is still valid to apply either template: `As a I want such that` or `action result object` I have seen examples where there was no strict format for this level of requirement description. I believe, that this is easier for us in our project structure at the moment since the general information are already conveyed by the associated feature/epic. That of course does not mean, that there can't be a single self-contained story without an epic. But then the information should be clear on that. As I said, the differences between feature/epic and story are subtle, but nonetheless they describe different states of requirements collections and thus different times in the project planning. 
+So I guess, something like "Compute a multiple sequence alignment for genomic sequences and break them into bins by the biggest overlaps." (sorry if not accurate) could be a story for the above mentioned feature. 
+On these kind of stories we can note the acceptance criteria which will make up the definition of done. So when all acceptance criteria are fulfilled, this story is done. The story should (if possible and something we should strive for) be of a size so that the team can develop it in one iteration after they defined all tasks to implement and test that story. There are several techniques to split a story into smaller ones. But this will come later.
+
+# Random thoughts and dumps
+
+In the following I just started to write up the stuff I read about. This is in no particular structure or format. So you can but don't have to read the following parts. 
+
 ## Agile project inception
 
 Some words before. Out of real life experiences we decided to change our project planning/execution to be more agile. There is no standard agile way that fits all. So instead of following a plain text-book approach it is important for every agile team/project to evolve over time. There are however, certain paradigms and techniques that are well spread in the agile community. Thus, since we are at the beginning of our journey to become more agile (note, that per definition this journey will never end), we will follow a text-book design from "The Agile Samurai". This only the first book related to this topic. More approaches will be probably tested and refined over time so stay tuned.
@@ -46,30 +94,6 @@ If the team estimates something higher than 5 - it will become an epic. A story 
 How to estimate: By reference. We take examples we already completed and use those as relative estimates for 1,3,5.
 Also in the sprint planning meeting the team plays estimation poker. 
 [TODO] write me
-
-### User stories
-
-"As a [persona]": Who are we building this for? We’re not just after a job title, we’re after the persona of the person. Max. Our team should have a shared understanding of who Max is. We’ve hopefully interviewed plenty of Max’s. We understand how that person works, how they think and what they feel. We have empathy for Max.
-“Wants to”: Here we’re describing their intent — not the features they use. What is it they’re actually trying to achieve? This statement should be implementation free — if you’re describing any part of the UI and not what the user goal is you're missing the point.
-“So that”: how does their immediate desire to do something this fit into their bigger picture? What’s the overall benefit they’re trying to achieve? What is the big problem that needs solving?
-
-Good stories:
-
-* I - Independent: The user story should be self-contained if at all possible to avoid dependencies on other user stories.
-* N - Negotiable: User stories can always be changed or rewritten up until the point of coding.
-* V - Valuable: A user story represents a goal of an end user or purchaser and should deliver functionality that is deemed valuable. 
-* E - Estimable: You should always be able to estimate the size of a user story. 
-* S - Sizable: User stories shouldn’t be too big or too small. 
-* T - Testable: User stories must be testable in order to ensure that development is complete and has been done correctly. 
-
-What if there is no user involved?
-Well, there are different opinions to that. In general there is no "this is the right way to do it". In general the user story subject can be anyone related to the problem. So if it is a story about a technical internal project related thing you can write from the perspective of the subject that will benefit from it. 
-`Like I as a library developer want to refactor the alignment matrix policy such that it abstracts away the banded and unbanded matrix implementation in order to faster implement the vectorisation of it.`
-
-This can be also formulated as a Feature-Driven-Design card, which follows the pattern: 
-[action] the [result] [by|for|of|to] a(n) [object]
-
-`Refactor the alignment matrix policy to abstract banded and unbanded alignment matrices and make the adaption to the vectorisation faster.`
 
 ### Burn-Down-Chart
 
