@@ -29,7 +29,7 @@ Sven
 
 Lydia
 - [ ] Tutorials bis Ranges, keep track of the time to adjust the timings in a PR. 
-- [ ] Pair programming with Joerg level 2
+- [x] Pair programming with Joerg level 2
 - [ ] Prepare user stories.
 
 ### 21.10.2019
