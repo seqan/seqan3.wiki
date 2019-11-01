@@ -176,9 +176,9 @@ We will make an accessor struct that will be befriended by the respective class
 * Const iterability of our views will still be supported even if the concept is broken itself.
 * Executors will be modelled as config elements that you can pass than alignment/search config element.
 * Alignment result and Search result should always return a tuple of which sequence was aligned against which other / which sequences was found in which database sequence. 
-  input: collection -> n x n
-  input: collection, collection -> n x m
-  input: collection<pair> -> 1x1
+  * input: `collection` -> n x n
+  * input: `collection, collection` -> n x m
+  * input: `collection<pair>` -> 1x1
 
 ### 2019-06-24 (@h-2):
 
