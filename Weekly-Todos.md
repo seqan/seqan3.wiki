@@ -17,10 +17,10 @@ Marcel
 - [ ] Trial and error with the matrix issue.
 
 Joerg
-- [ ] Get first review from Sven
-- [ ] Get Level 3 PR of new configuration object ready
-- [ ] Review PR about tutorials
-- [ ] Brainstorming about my project
+- [x] Get first review from Sven
+- [ ] Get Level 3 PR of new configuration object ready (-> Lydia)
+- [x] Review PR about tutorials
+- [x] Brainstorming about my project
 
 Sven
 - [ ] Get the level 1 pr merged
