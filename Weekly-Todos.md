@@ -1,20 +1,50 @@
-### 28.10.2019
+### 05.11.2019
 Enrico 
-- [ ] Finish paper
+- [ ] Revise paper 
+- [ ] Reflect about the sense of life
+- [ ] Parallilise the IBF app for the FPGA people
 
 Rene
-- [ ] Final clean up PR ready
-- [ ] Read up a little on story gathering 
+- [ ] split user stories wiki page
+- [ ] I want to have the first approval for each of my PRs
+- [ ] Write to the IT that the windows intel licences must be renewed
+- [ ] Fix the KNIME trunk build bug
+- [ ] pair programming with Lydia
 
 Svenja
-- [ ] Get value_list validator PR merged
-- [ ] Get level 2 vectorisation PR of result score_type ready
-- [ ] Get bug fix for alignment IO short cigar string merged
+- [ ] file IO refactoring PR approval h-2
+- [ ] Find Score type bug
+- [ ] 
 
 Marcel
-- [ ] Get together with hannes about the bug
+- [ ] Prepare JC talk
+- [ ] Get visibility bug PRs merged: Ranges.
+
+Lydia
+- [ ] If level 2 gets merged make level 3 PR
+- [ ] Continue ti work on user stories
+- [ ] tutorials until pariwise alignment
+- [ ] pair programming with rene
+
+Joerg is on vacation
+
+### 28.10.2019
+Enrico 
+- [x] Finish paper
+
+Rene
+- [x] Final clean up PR ready
+- [x] Read up a little on story gathering 
+
+Svenja
+- [x] Get value_list validator PR merged
+- [x] Get level 2 vectorisation PR of result score_type ready
+- [x] Get bug fix for alignment IO short cigar string merged
+
+Marcel
+- [x] Get together with hannes about the bug
 - [ ] Get visibility bug PRs merged: IO, Alignment, Alphabet, Ranges.
-- [ ] Trial and error with the matrix issue.
+- [x] Trial and error with the matrix issue.
 
 Joerg
 - [x] Get first review from Sven
