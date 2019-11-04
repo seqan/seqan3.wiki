@@ -25,9 +25,9 @@ Present: 5 members
     * no response in time (which channels to communicate? when to look into a PR?)
   * The team decided to actively protocol how PRs are reviewed during the next iteration to get a clear understanding of what takes how long. When does it happen? Why might this happen? Who was the reviewer? Note the last one is not to blame anyone but to figure out if there are large gaps in domain/technical knowledge that results in long discussions or many changes? How long do you need to wait between rerequesting a review and receiving the new one etc.
 
-**Tasks for next 3 weeks**
- * Discuss the topic and provide tasks for the next iteration
- * With initial stories have another story refinement session to work out more fine grained stories (not tasks!)
- * Every team member should actively protocol why PRs take so long until they can be merged (see above)
+**Tasks for next iteration**
+ 1. Discuss the topic for the next iteration and define tasks for it.
+ 2. With initial stories have another story refinement session to work out more fine grained stories (not tasks!)
+ 3. Every team member should actively protocol why PRs take so long until they can be merged (see point 4 above)
    * seen from the perspective of the reviewer
    * seen from the perspective of the reviewed person
