@@ -10,6 +10,7 @@ Rene
 - [ ] Write to the IT that the windows intel licences must be renewed
 - [ ] Fix the KNIME trunk build bug
 - [ ] pair programming with Lydia
+- [ ] book travel for Heidelberg
 
 Svenja
 - [ ] file IO refactoring PR approval h-2
