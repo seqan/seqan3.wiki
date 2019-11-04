@@ -28,9 +28,9 @@ Sven
 - [ ] Get level 2 PR ready
 
 Lydia
-- [ ] Tutorials bis Ranges, keep track of the time to adjust the timings in a PR. 
+- [x] Tutorials bis Ranges, keep track of the time to adjust the timings in a PR. 
 - [x] Pair programming with Joerg level 2
-- [ ] Prepare user stories.
+- [x] Prepare user stories.
 
 ### 21.10.2019
 Enrico: 
