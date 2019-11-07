@@ -23,7 +23,7 @@ Marcel
 
 Lydia
 - [x] If level 2 gets merged make level 3 PR
-- [ ] Continue to work on user stories
+- [x] Continue to work on user stories
 - [ ] tutorials until 'Pairwise Alignment'
 - [x] pair programming with rene
 
