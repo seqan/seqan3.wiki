@@ -22,10 +22,10 @@ Marcel
 - [ ] Get visibility bug PRs merged: Ranges.
 
 Lydia
-- [ ] If level 2 gets merged make level 3 PR
-- [ ] Continue ti work on user stories
-- [ ] tutorials until pariwise alignment
-- [ ] pair programming with rene
+- [x] If level 2 gets merged make level 3 PR
+- [ ] Continue to work on user stories
+- [ ] tutorials until 'Pairwise Alignment'
+- [x] pair programming with rene
 
 Joerg is on vacation
 
