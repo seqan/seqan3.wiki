@@ -12,6 +12,7 @@ Rene
 - [x] pair programming with Lydia
 - [x] book travel for Heidelberg
 - [x] made to_simd_view stop on largest sequence end and not on chunk boundary.
+- [x] Made PR for all range interface tasks for the alignment algorithm.
 
 This week:
 - [ ] split user stories wiki page
