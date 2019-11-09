@@ -6,11 +6,19 @@ Enrico
 
 Rene
 - [ ] split user stories wiki page
-- [ ] I want to have the first approval for each of my PRs
-- [ ] Write to the IT that the windows intel licences must be renewed
+- [x] I want to have the first approval for each of my PRs
+- [x] Write to the IT that the windows intel licences must be renewed
+- [X] Fix the KNIME trunk build bug -> replaced by aligned allocator bug
+- [x] pair programming with Lydia
+- [x] book travel for Heidelberg
+- [x] made to_simd_view stop on largest sequence end and not on chunk boundary.
+
+This week:
+- [ ] split user stories wiki page
 - [ ] Fix the KNIME trunk build bug
-- [ ] pair programming with Lydia
-- [ ] book travel for Heidelberg
+- [ ] add new policy to alignment algorithm for configuring the scoring scheme (vectorised version)
+- [ ] Implement the vectorised interface for computing the score for equal sized sequences (global alignment) including tests.
+- [ ] Make the train the trainer workshop to become a carpentry instructor
 
 Svenja
 - [ ] file IO refactoring PR approval h-2
