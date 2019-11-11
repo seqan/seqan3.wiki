@@ -1,6 +1,14 @@
+### 2019-10-28 (@eseiler)
+
+* We postponed the alignment interface discussion until @rrahn is available. Gather use cases to discuss. [Card](https://github.com/orgs/seqan/projects/4#card-28610356)
+* We will get rid of `using namespace` in tests. [Card](https://github.com/orgs/seqan/projects/4#card-28607959)
+* New PRs are not allowed `using namespace` anymore, for old PRs follow the style of the files. Old files will be refactored consecutively.
+* We postpone [Card](https://github.com/orgs/seqan/projects/4#card-27343940) until the committee decided about concepts of incomplete types and we thought about better names.
+
+
 ### 2019-10-28 (@smehringer)
 
-* inlcude what you use! Even if headers are included recursively, inlcude what you use explicitely. In the tutorials we will enforce always inlcudes headers for expressiveness, in the library we only enforce that the header tests pass.
+* include what you use! Even if headers are included recursively, include what you use explicitly. In the tutorials we will enforce always includes headers for expressiveness, in the library we only enforce that the header tests pass.
 * test accessor will be befriended below the member of interest. (see pr #1304 for an example)
 * current: one pair for the end position of both sequences (inclusive) and one pair for front (inclusive). We want: one slice struct with four members (`aligned_region.first_begin_position`, ...)
 * std::string -> std::vector<cigar> via `views::to_char<cigar>`, `views::char_to<cigar>` (4 vs 1 votes)
