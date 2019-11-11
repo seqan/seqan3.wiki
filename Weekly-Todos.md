@@ -1,7 +1,44 @@
+### 11.11.2019
+Rene
+- [ ] split user stories wiki page
+- [ ] Fix the KNIME trunk build bug
+- [ ] add new policy to alignment algorithm for configuring the scoring scheme (vectorised version)
+- [ ] Implement the vectorised interface for computing the score for equal sized sequences (global alignment) including tests.
+- [ ] Make the train the trainer workshop to become a "carpentry instructor"
+
+Enrico
+- [ ] Email to Regensburg
+- [ ] Parallilise the IBF app for the FPGA people
+- [ ] Get accustomed to the EPR dictionary
+- [ ] Review the EPR dictionary on the SDSL
+
+Svenja:
+- [ ] Meeting C++
+- [ ] Get file IO PR merged
+- [ ] Get enum PR ready
+
+Marcel:
+- [ ] Prepare JC talk
+- [ ] Meeting C++
+
+Lydia 
+- [ ] Level 3 PR first approval
+- [ ] finish 'Pairwise Alignment' tutorial
+- [ ] Read and understand the Vaquita paper
+- [ ] Text the IT about my orders
+
+Josh
+- [ ] Get the  scoring scheme PR merged
+
+Hannes 
+- [ ] Reisekostenabrechunung
+- [ ] Meeting C++
+- [ ] Some stuff with Sara and lambda
+
 ### 05.11.2019
 Enrico 
-- [ ] Revise paper 
-- [ ] Reflect about the sense of life
+- [x] Revise paper 
+- [x] Reflect about the sense of life
 - [ ] Parallilise the IBF app for the FPGA people
 
 Rene
@@ -14,26 +51,18 @@ Rene
 - [x] made to_simd_view stop on largest sequence end and not on chunk boundary.
 - [x] Made PR for all range interface tasks for the alignment algorithm.
 
-This week:
-- [ ] split user stories wiki page
-- [ ] Fix the KNIME trunk build bug
-- [ ] add new policy to alignment algorithm for configuring the scoring scheme (vectorised version)
-- [ ] Implement the vectorised interface for computing the score for equal sized sequences (global alignment) including tests.
-- [ ] Make the train the trainer workshop to become a carpentry instructor
-
 Svenja
-- [ ] file IO refactoring PR approval h-2
-- [ ] Find Score type bug
-- [ ] 
+- [x] file IO refactoring PR approval h-2
+- [x] Find Score type bug
 
 Marcel
 - [ ] Prepare JC talk
-- [ ] Get visibility bug PRs merged: Ranges.
+- [x] Get visibility bug PRs merged: Ranges.
 
 Lydia
 - [x] If level 2 gets merged make level 3 PR
 - [x] Continue to work on user stories
-- [ ] tutorials until 'Pairwise Alignment'
+- [ ] tutorials until 'Pairwise Alignment' (about half)
 - [x] pair programming with rene
 
 Joerg is on vacation
