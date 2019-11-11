@@ -25,7 +25,7 @@ Lydia
 - [ ] Level 3 PR first approval
 - [ ] finish 'Pairwise Alignment' tutorial
 - [ ] Read and understand the Vaquita paper
-- [ ] Text the IT about my orders
+- [x] Text the IT about my orders
 
 Josh
 - [ ] Get the  scoring scheme PR merged
