@@ -22,7 +22,7 @@ Marcel:
 - [ ] Meeting C++
 
 Lydia 
-- [ ] Level 3 PR first approval
+- [x] Level 3 PR first approval
 - [x] finish 'Pairwise Alignment' tutorial
 - [ ] Read and understand the Vaquita paper
 - [x] Text the IT about my orders
