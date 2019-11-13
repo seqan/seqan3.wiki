@@ -4,7 +4,7 @@ Rene
 - [ ] Fix the KNIME trunk build bug
 - [ ] add new policy to alignment algorithm for configuring the scoring scheme (vectorised version)
 - [ ] Implement the vectorised interface for computing the score for equal sized sequences (global alignment) including tests.
-- [ ] Make the train the trainer workshop to become a "carpentry instructor"
+- [x] Make the train the trainer workshop to become a "carpentry instructor"
 
 Enrico
 - [ ] Email to Regensburg
