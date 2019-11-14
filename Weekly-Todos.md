@@ -8,7 +8,7 @@ Rene
 
 Enrico
 - [x] Email to Regensburg
-- [ ] Parallelise the IBF app for the FPGA people
+- [x] Parallelise the IBF app for the FPGA people
 - [x] Get accustomed to the EPR dictionary
 - [x] Review the EPR dictionary on the SDSL
 - [x] First review of Recomb paper
