@@ -8,9 +8,10 @@ Rene
 
 Enrico
 - [ ] Email to Regensburg
-- [ ] Parallilise the IBF app for the FPGA people
-- [ ] Get accustomed to the EPR dictionary
-- [ ] Review the EPR dictionary on the SDSL
+- [ ] Parallelise the IBF app for the FPGA people
+- [x] Get accustomed to the EPR dictionary
+- [x] Review the EPR dictionary on the SDSL
+- [x] First review of Recomb paper
 
 Svenja:
 - [ ] Meeting C++
