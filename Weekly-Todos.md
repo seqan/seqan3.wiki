@@ -7,7 +7,7 @@ Rene
 - [x] Make the train the trainer workshop to become a "carpentry instructor"
 
 Enrico
-- [ ] Email to Regensburg
+- [x] Email to Regensburg
 - [ ] Parallelise the IBF app for the FPGA people
 - [x] Get accustomed to the EPR dictionary
 - [x] Review the EPR dictionary on the SDSL
