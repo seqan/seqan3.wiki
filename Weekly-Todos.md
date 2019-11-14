@@ -4,7 +4,7 @@ Rene
 - [ ] Fix the KNIME trunk build bug
 - [ ] add new policy to alignment algorithm for configuring the scoring scheme (vectorised version)
 - [ ] Implement the vectorised interface for computing the score for equal sized sequences (global alignment) including tests.
-- [x] Make the train the trainer workshop to become a "carpentry instructor"
+- [x] Make the "train the trainer workshop" to become a "carpentry instructor"
 
 Enrico
 - [x] Email to Regensburg
@@ -32,7 +32,7 @@ Josh
 - [ ] Get the  scoring scheme PR merged
 
 Hannes 
-- [ ] Reisekostenabrechunung
+- [ ] Reisekostenabrechnung
 - [ ] Meeting C++
 - [ ] Some stuff with Sara and lambda
 
@@ -40,7 +40,7 @@ Hannes
 Enrico 
 - [x] Revise paper 
 - [x] Reflect about the sense of life
-- [ ] Parallilise the IBF app for the FPGA people
+- [ ] Parallelise the IBF app for the FPGA people
 
 Rene
 - [ ] split user stories wiki page
