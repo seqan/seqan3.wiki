@@ -4,45 +4,48 @@
 
 ### The big picture
 
-Before generating good stories the vision of the product/project must be clearly stated to every participant. From the vision we can derive features. The features are the goals necessary to accomplish the vision. After gathering all/many features it is the goal (of the Product Owner) to define the MVP (minimal viable product), i.e. select those features whose completion would generate the greatest value for the business.
-Note we also introduced the name epic which can be used interchangeably with feature. 
-From the features we can derive stories. A story provides all the information necessary for the dev team to implement it within one iteration. If a story is selected for an iteration the dev team breaks it into tasks, which are then worked on during the iteration. 
+Before generating good stories, the vision of the product/project must be clearly stated to every participant. From the vision we can derive _features_. The features are the goals necessary to accomplish the vision. After gathering all/many features, it is the goal (of the Product Owner) to define the _MVP_ (Minimal Viable Product), i.e. to select those features whose completion would generate the greatest value for the business.
+Note we also introduced the name _epic_ which can be used interchangeably with feature.
+
+From the features we can derive _stories_. A story provides all the information necessary for the dev team to implement it within one iteration. If a story is selected for an iteration, the dev team breaks it into tasks which are then being worked on during the iteration. 
 
 ### What is our business?
 
-Basically, we have several business models, but the research model is the most prominent one since it actually generates a revenue for us, that is third-party funding. This is something we need to keep in mind as it generates big uncertainty for our projects because it involves research which cannot be estimated well by its pure nature. 
+Basically, we have several business models, but the research model is the most prominent one since it actually generates a revenue for us, i.e. third-party funding. This is something we need to keep in mind as it generates big uncertainty for our projects because it involves research which cannot be well estimated well due to its nature. 
+
 That means that features can be selected in a way that they result in a publication rather than a full functioning product. Why is this important? Because it affects the personas and the structure of the stories as we will see in the following.
 
-### How to describe an feature/epic.
+### How to describe a feature/epic.
 
-It should describe in a few sentence the three key points that are relevant in order to decide if it is part of the MVP or not. These three key points are the **who** the **what** and the **why**.
+A feature should describe in a few sentences the three key points that are relevant in order to decide if it is part of the MVP or not. These three key points are the **who**, the **what**, and the **why**.
 
-* Who: "As a [persona]": Who are we building this for? We’re not just after a job title, we’re after the persona of the person. Max. Our team should have a shared understanding of who Max is. We’ve hopefully interviewed plenty of Max’s. We understand how that person works, how they think and what they feel. We have empathy for Max.
-* What: “Wants to”: Here we’re describing their intent — not the features they use. What is it they’re actually trying to achieve? This statement should be implementation free — if you’re describing any part of the UI and not what the user goal is you're missing the point.
-* Why: “So that”: how does their immediate desire to do something this fit into their bigger picture? What’s the overall benefit they’re trying to achieve? What is the big problem that needs solving?
+* Who: "As a [persona]": Who are we building this for? We're not just after a job title, we're after the persona of the person; let's call them Max. Our team should have a shared understanding of who Max is. We've hopefully interviewed plenty of Max's. We understand how that person works, how they think and what they feel. We have empathy for Max.
+* What: “Wants to”: Here we're describing their intent — not the features they use. What is it they're actually trying to achieve? This statement should be implementation free — if you're describing any part of the UI and not what the user goal is, you're missing the point.
+* Why: “So that”: How does their immediate desire to do something fits into their bigger picture? What's the overall benefit they're trying to achieve? What is the big problem that needs to be solved?
 
-The "As a [role] I want [feature] so that [reason]." pattern can be used to focus on the three key points to extract the important information. I think we should strive for this pattern as often as possible but it also turns out that this is not an easy task. The biggest problem I see for our project structure is to define the persona. It should not be the rather unspecific "user" (see above). But for many projects complete work packages have been worked out already which are basically refined by one or more features. Some of them also include research aspects as stated above. This makes it hard to convey the information in the given format. 
+The "As a [role] I want [feature] so that [reason]." pattern can be used to focus on the three key points to extract the important information. I think we should strive for this pattern as often as possible but it also turns out that this is not an easy task. The biggest problem I see for our project structure is to define the persona. It should not be the rather unspecific "user" (see above). But for many projects complete work packages have already been worked out which are then refined by one or more features. Some of them also include research aspects as stated above. This makes it hard to convey the information in the given format. 
 One approach would be to make the researcher a role and describe the feature from this perspective. 
 
 Another approach would be to use a different template: `[action] the [result] [by|for|of|to] a(n) [object]`
 So it could be something like: `Research|Investigate a better algorithm to get a bin division with a smaller effective text ratio then using naive bin division.` 
 
-This can then still be broken further down into stories and put into the global scope of the other stories and features.
+This still can be broken further down into stories and put into the global scope of the other stories and features.
 
 ### So what is a story then?
 
-A story adds another level of refinement. If you will, you can call a feature/epic a story as well, but on this level there is a fundamental difference. There was more discussion about a feature and its requirements. Note agile management tries to avoid the mentality of "I specify everything at the beginning of the project". It rather tries to defer the specification of the requirements until up to the point they are actually needed. So from the workflow let's assume a specific feature has made it into the next release plan. This means the team will ask all possible questions about the feature that helps them to fully understand the scope of it and to see what the product owner actually wants. This involves also the conditions of satisfactions and the behavior on error conditions. Based on that more fine grained stories are formulated for this feature (but still no implementation details, they come first when splitting them into tasks). Accordingly, the following acronym is advertised as a measure for a good story:
+A story adds another level of refinement. If you will, you can call a feature/epic a story as well, but on this level there is a fundamental difference. In a story there is more discussion about a feature and its requirements. Agile management tries to avoid the mentality of "I specify everything at the beginning of the project". It rather tries to defer the specification of the requirements up to the point where they are actually needed. As for the workflow, let's assume a specific feature has made it into the next release plan. This means the team will ask all possible questions about the feature that helps them to fully understand the scope of it and to see what the product owner actually wants. This also involves the conditions of satisfaction and the behaviour on error conditions. Based on that, more fine grained stories for this feature are verbalised (but still no implementation details, they only become relevant when splitting stories into tasks). Accordingly, the following acronym is advertised as a measure for a good story:
 
-* I - Independent: The story should be self-contained if at all possible to avoid dependencies on other stories. 
+* I - Independent: The story should be self-contained, if at all possible, to avoid dependencies on other stories. 
 * N - Negotiable: User stories can always be changed or rewritten up until the point of coding.
 * V - Valuable: A story represents a goal of an end user (remember that we need to find our roles!) and should deliver functionality that is deemed valuable. 
 * E - Estimable: You should always be able to estimate the size of a user story (something that will come later). 
-* S - Sizable: User stories shouldn’t be too big or too small. 
+* S - Sizeable: User stories shouldn't be too big or too small. 
 * T - Testable: User stories must be testable in order to ensure that development is complete and has been done correctly. 
 
-While it is still valid to apply either template: `As a I want such that` or `action result object` I have seen examples where there was no strict format for this level of requirement description. I believe, that this is easier for us in our project structure at the moment since the general information are already conveyed by the associated feature/epic. That of course does not mean, that there can't be a single self-contained story without an epic. But then the information should be clear on that. As I said, the differences between feature/epic and story are subtle, but nonetheless they describe different states of requirements collections and thus different times in the project planning. 
-So I guess, something like `Compute a multiple sequence alignment for genomic sequences and break them into bins by the biggest overlaps.` (sorry if not accurate) could be a story for the above mentioned feature. 
-On these kind of stories we can note the acceptance criteria which will make up the definition of done. So when all acceptance criteria are fulfilled, this story is done. The story should (if possible and something we should strive for) be of a size so that the team can develop it in one iteration after they defined all tasks to implement and test that story. There are several techniques to split a story into smaller ones. But this will come later. There might also be stories that are pure research tasks. These can still be reflected in the project planning part but might not necessarily be constrained to be done in one iteration. Maybe they provide valuable insight for stories that follow this research iteration, maybe more research must be done. Let's see. :D
+While it is still valid to apply either template: `As a [...] I want [...] such that [...].` or `action result object`, I have seen examples where there was no strict format for this level of requirement description. I believe that this is easier for us in our project structure at the moment since the general information are already conveyed through the associated feature/epic. That of course does not mean that there can't be a single self-contained story without an epic. But then the information should be clear on that. As I said, the differences between feature/epic and story are subtle, but nonetheless they describe different states of requirements and thus different times in the project planning. 
+
+So I guess something like `Compute a multiple sequence alignment for genomic sequences and break them into bins by the biggest overlaps.` (sorry if not accurate) could be a story for the above mentioned feature. 
+On these kind of stories we can note the acceptance criteria which will make up the definition of done. So when all acceptance criteria are fulfilled, this story is done. The story should (if possible and something we should strive for) be of a size such that the team can develop it in one iteration after they defined all tasks to implement and test that story. There are several techniques to split a story into smaller ones. But this will come later. There might also be stories that are pure research tasks. These can still be reflected in the project planning part but might not necessarily be constrained to be done in one iteration. Maybe they provide valuable insight for stories that follow this research iteration, maybe more research must be done. Let's see. :D
 
 # Random thoughts and dumps
 
