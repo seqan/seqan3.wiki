@@ -2,6 +2,11 @@
 * We postponed the alignment interface discussion until @marehr is available. @rrahn briefly elaborated on the problem. Still gather use cases. [Card](https://github.com/orgs/seqan/projects/4#card-28610356)
 * We discussed [Card](https://github.com/orgs/seqan/projects/4#card-28708491) (PR guidelines) during the retrospective.
 * We want to change the error message in the alphabet after the include graph PR. Use `typeid`? [Card](https://github.com/orgs/seqan/projects/4#card-29231189).
+* I/O: Fix `char_type` to `char`. Streams for types besides `char` are not supported anyway. [Card](https://github.com/seqan/seqan3/projects/17#card-23298965)
+* We will make files default constructible in order to model a view. [Card](https://github.com/seqan/seqan3/projects/17#card-29361369)
+* We will discuss the file column interface next time, @smehringer will have a look at the required changes.
+* We further discussed [Card](https://github.com/seqan/seqan3/projects/17#card-28867909).
+* Enums shall be lower case.
 
 ### 2019-11-11 (@eseiler)
 
