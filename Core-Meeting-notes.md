@@ -1,3 +1,6 @@
+### 2019-11-18 (@eseiler)
+* [Card](https://github.com/orgs/seqan/projects/4#card-28610356)
+
 ### 2019-11-11 (@eseiler)
 
 * We postponed the alignment interface discussion until @rrahn is available. Gather use cases to discuss. [Card](https://github.com/orgs/seqan/projects/4#card-28610356)
@@ -5,6 +8,8 @@
 * New PRs are not allowed `using namespace` anymore, for old PRs follow the style of the files. Old files will be refactored consecutively.
 * We postpone [Card](https://github.com/orgs/seqan/projects/4#card-27343940) until the committee decided about concepts of incomplete types and we thought about better names.
 
+### 2019-11-04 (@eseiler)
+No meeting
 
 ### 2019-10-28 (@smehringer)
 
