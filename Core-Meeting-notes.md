@@ -1,5 +1,7 @@
 ### 2019-11-18 (@eseiler)
-* [Card](https://github.com/orgs/seqan/projects/4#card-28610356)
+* We postponed the alignment interface discussion until @marehr is available. @rrahn briefly elaborated on the problem. Still gather use cases. [Card](https://github.com/orgs/seqan/projects/4#card-28610356)
+* We discussed [Card](https://github.com/orgs/seqan/projects/4#card-28708491) (PR guidelines) during the retrospective.
+* We want to change the error message in the alphabet after the include graph PR. Use `typeid`? [Card](https://github.com/orgs/seqan/projects/4#card-29231189).
 
 ### 2019-11-11 (@eseiler)
 
