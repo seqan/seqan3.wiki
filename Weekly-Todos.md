@@ -27,9 +27,9 @@ Enrico
 - [x] [New] Set up TAC Meeting
 
 Svenja:
-- [ ] Meeting C++
-- [ ] Get file IO PR merged
-- [ ] Get enum PR ready
+- [x] Meeting C++
+- [x] Get file IO PR merged
+- [x] Get enum PR ready
 
 Marcel:
 - [ ] Prepare JC talk
