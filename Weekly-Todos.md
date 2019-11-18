@@ -2,7 +2,7 @@
 Lydia 
 - [ ] Second approval for PR 'Apply vectorise and parallel configurations'
 - [ ] Run and test Vaquita
-- [ ] prepare User Stories for the talk on Thursday
+- [ ] prepare talk for Thursday (and User Stories for the talk)
 
 ### 11.11.2019
 Rene
