@@ -4,6 +4,11 @@ Lydia
 - [ ] Run and test Vaquita
 - [ ] prepare talk for Thursday (and User Stories for the talk)
 
+Jörg
+- [ ] Review the Tutorial PR again.
+- [ ] Develop concrete work packages from my User Stories for Motif Descriptor.
+- [ ] Set up the LaRA paper.
+
 ### 11.11.2019
 Rene
 - [ ] split user stories wiki page
@@ -43,6 +48,10 @@ Hannes
 - [ ] Reisekostenabrechnung
 - [ ] Meeting C++
 - [ ] Some stuff with Sara and lambda
+
+Jörg
+- [x] Develop the User Stories for lncRNA and T-Coffee.
+- [x] Prepare the presentation.
 
 ### 05.11.2019
 Enrico 
