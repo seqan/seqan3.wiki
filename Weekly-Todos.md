@@ -1,3 +1,9 @@
+### 18.11.2019
+Lydia 
+- [ ] Second approval for PR 'Apply vectorise and parallel configurations'
+- [ ] Run and test Vaquita
+- [ ] prepare User Stories for the talk on Thursday
+
 ### 11.11.2019
 Rene
 - [ ] split user stories wiki page
@@ -27,7 +33,7 @@ Marcel:
 Lydia 
 - [x] Level 3 PR first approval
 - [x] finish 'Pairwise Alignment' tutorial
-- [ ] Read and understand the Vaquita paper
+- [x] Read and understand the Vaquita paper
 - [x] Text the IT about my orders
 
 Josh
