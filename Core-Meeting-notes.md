@@ -6,8 +6,9 @@
 * We will make files default constructible in order to model a view. [Card](https://github.com/seqan/seqan3/projects/17#card-29361369)
 * We will discuss the file column interface next time, @smehringer will have a look at the required changes.
 * We further discussed [Card](https://github.com/seqan/seqan3/projects/17#card-28867909).
-* Enums shall be lower case.
+* Enums shall be lower case. [Card](https://github.com/seqan/seqan3/projects/17#card-29363027)
 * Alphabets can have another `char_type` than `char`. In I/O, we don't enforce that the `char_type` of the alphabet is the same/convertible to `char`. We will statically assert for implicit convertibility and same size of `char_type` of the alphabets of the ranges and `char`. [Card](https://github.com/seqan/seqan3/projects/17#card-29361289)
+* Instead of `async_output_buffer` we can use `std::basic_osync_stream`.
 
 ### 2019-11-11 (@eseiler)
 
