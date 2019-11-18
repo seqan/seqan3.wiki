@@ -5,7 +5,7 @@ Lydia
 - [ ] prepare talk for Thursday (and User Stories for the talk)
 
 Jörg
-- [ ] Review the Tutorial PR again.
+- [ ] Review the Tutorial PR again (#1320).
 - [ ] Develop concrete work packages from my User Stories for Motif Descriptor.
 - [ ] Set up the LaRA paper.
 
