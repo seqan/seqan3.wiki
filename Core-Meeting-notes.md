@@ -1,4 +1,4 @@
-### 2019-10-28 (@eseiler)
+### 2019-11-11 (@eseiler)
 
 * We postponed the alignment interface discussion until @rrahn is available. Gather use cases to discuss. [Card](https://github.com/orgs/seqan/projects/4#card-28610356)
 * We will get rid of `using namespace` in tests. [Card](https://github.com/orgs/seqan/projects/4#card-28607959)
