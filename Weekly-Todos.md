@@ -1,3 +1,5 @@
+This page is is not maintained anymore but has been moved to a trello board https://trello.com/b/r9hqtYLq/weekly-todos
+
 ### 18.11.2019
 Lydia 
 - [ ] Second approval for PR 'Apply vectorise and parallel configurations'
