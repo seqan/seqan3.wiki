@@ -4,32 +4,32 @@
 
 ### TOP1: Pull requests - what did we observe
 
-* lengthy discussions on GitHub -> maybe pair programming?
-    * naming
-    * design decisions
-    * a lot of different opinions
-* not-full time employer have lack days in which they can't review
-* to many review-cycles where we find new stuff
-    * 1-2 days for waiting
-* certain reviews take long if only one person is available
-* a rebase often causes that the changes are not visible anymore
-* Long periods of time between review and applied changes
+* Lengthy discussions on GitHub -> maybe pair programming?
+    * Naming
+    * Design decisions
+    * A lot of different opinions
+* Non-full-time employees lack days in which they can't review
+* Too many review cycles where we find new stuff
+    * 1-2 days of waiting
+* Certain reviews take long if only one person is available
+* A rebase often causes that the changes are not visible anymore
+* Long periods of time between review and applying changes
 
 #### Suggestions for improving:
 * Limit the round of reviews! No more than 3.
 * Use new commits for review requests and squash them later!
-* First look into the PR and make your notes, than see the developer in one-on-one if it is a big review or if there are a lot of things you feel that they need to be clarified.
+* First look into the PR and make your notes, than see the developer one-on-one if it is a big review or if there are a lot of things you feel that they need to be clarified.
 
 #### Other suggestions:
-* Script how many reviews a person has
+* Script to show how many reviews a person has
 * Reassign if you don't feel if you have the time
-* Communicate who is available for reviewing maybe on Gitter.
+* Communicate who is available for reviewing (maybe on Gitter)
 * Use Gitter more often for group communication
-* Resolve things that were resolved on GitHub.
+* Resolve things that were resolved on GitHub
 
 ### TOP-2: Weekly todos
-* keep them as the group feels they are beneficial
-* track each persons todos in trello https://trello.com/b/r9hqtYLq/weekly-todos
+* Keep them as the group feels they are beneficial
+* Track each persons Todos in [Trello](https://trello.com/b/r9hqtYLq/weekly-todos)
 
 ## 04.11.2019 (@rrahn)
 
