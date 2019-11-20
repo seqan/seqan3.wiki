@@ -2,7 +2,7 @@
 
 ## Organization
 
-* [[Weekly Todos]] -- let's track our weekly progress
+* [Weekly Todos](https://trello.com/b/r9hqtYLq/weekly-todos) -- let's track our weekly progress
 * [[Agile Project Execution]] -- Be an agile samurai ⚔️! 
 * [[Group Organization]] -- Never miss a meeting!
 * [[Retrospectives]] -- How we conquer the world!
