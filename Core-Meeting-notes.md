@@ -1,3 +1,6 @@
+### 2019-11-25 (@eseiler)
+* Due to shortage of staff we canceled the meeting.
+
 ### 2019-11-18 (@eseiler)
 * We postponed the alignment interface discussion until @marehr is available. @rrahn briefly elaborated on the problem. Still gather use cases. [Card](https://github.com/orgs/seqan/projects/4#card-28610356)
 * We discussed [Card](https://github.com/orgs/seqan/projects/4#card-28708491) (PR guidelines) during the retrospective.
