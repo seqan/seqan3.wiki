@@ -1,3 +1,6 @@
+### 2019-12-02 (@marehr)
+* Naming argument_parser: SEQAN_INCLUDE_DIR -> SEQAN3_TEST_LICENSE_DIR
+
 ### 2019-11-25 (@eseiler)
 * Due to shortage of staff we canceled the meeting.
 
