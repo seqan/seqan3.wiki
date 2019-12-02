@@ -3,7 +3,7 @@
 * What to do with get_display_name and typeid? [Card](https://github.com/orgs/seqan/projects/4#card-29907829)
   * get_display_name is (nearly) only used at runtime. We decided to favour the runtime version that uses typeid.
   * is_in_alphabet_type uses it at compile time. char_predicate_base should make message generation at runtime.
-* Open design decisions:
+* Open design decisions: [Card](https://github.com/orgs/seqan/projects/4#card-29958852)
   * arg_parser separate or not: yes we want that
   * core VS utility: 
   * anything else?:
