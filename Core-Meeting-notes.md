@@ -1,5 +1,8 @@
 ### 2019-12-02 (@marehr)
-* Naming argument_parser: SEQAN_INCLUDE_DIR -> SEQAN3_TEST_LICENSE_DIR
+* Naming argument_parser: SEQAN_INCLUDE_DIR -> SEQAN3_TEST_LICENSE_DIR [Card](https://github.com/orgs/seqan/projects/4#card-29907829)
+* What to do with get_display_name and typeid?
+  * get_display_name is (nearly) only used at runtime. We decided to favour the runtime version that uses typeid.
+  * is_in_alphabet_type uses it at compile time. char_predicate_base should make message generation at runtime.
 
 ### 2019-11-25 (@eseiler)
 * Due to shortage of staff we canceled the meeting.
