@@ -6,7 +6,7 @@
 * Open design decisions: [Card](https://github.com/orgs/seqan/projects/4#card-29958852)
   * arg_parser separate or not: yes we want that
   * core VS utility: we create a list and decide the renaming next week.
-  * anything else?:
+  * anything else?: We make a sprint for the search interface and alignment interface changes.
 
 ### 2019-11-25 (@eseiler)
 * Due to shortage of staff we canceled the meeting.
