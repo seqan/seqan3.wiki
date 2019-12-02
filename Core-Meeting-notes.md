@@ -5,7 +5,7 @@
   * is_in_alphabet_type uses it at compile time. char_predicate_base should make message generation at runtime.
 * Open design decisions: [Card](https://github.com/orgs/seqan/projects/4#card-29958852)
   * arg_parser separate or not: yes we want that
-  * core VS utility: 
+  * core VS utility: we create a list and decide the renaming next week.
   * anything else?:
 
 ### 2019-11-25 (@eseiler)
