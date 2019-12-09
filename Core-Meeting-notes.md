@@ -1,3 +1,19 @@
+### 2019-12-09 (@rrahn)
+* Concepts should be based on use case and not type requirements
+  * size is more a feature of random access container
+  * capacity is a feature of the contiguous container
+  * std::array and std::forward_list not modelling container concept because they don't offer push_back and insert (must be available)
+  * We decided to only have a generic back_insertable_with<C, T> concept that checks if C.push_back(T) is valid. 
+  * We introduce concepts that model the std containers: std_vector_like, std_list_like, std_deque_like, to check our own types. They model the interfaces from the standard library.
+  * Types can offer more interfaces in case it makes sense.
+ 
+* Rename views::all to views::type_reduce
+* we split core module into core module and utility module
+  * core is everything strongly coupled with our library and required by > 1 module and is not stand alone
+  * utility contains features not related to biological use cases and which could be potentially living as standalone libraries outside of SeqAn.
+  * here is a gist with an overview over the current state of core and the possible split: https://gist.github.com/rrahn/f6b09ad67bebd14bd9c58f77c53e0450
+
+
 ### 2019-12-02 (@marehr)
 * Naming argument_parser: SEQAN_INCLUDE_DIR -> SEQAN3_TEST_LICENSE_DIR [Card](https://github.com/orgs/seqan/projects/4#card-29907829)
 * What to do with get_display_name and typeid? [Card](https://github.com/orgs/seqan/projects/4#card-29907829)
