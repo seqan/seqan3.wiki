@@ -1,3 +1,8 @@
+### 2019-12-16 (@marehr)
+* name it extract_half instead of extract_halve.
+* provide cpack files: split documentation package from library package.
+* release planning. create checklist
+
 ### 2019-12-09 (@rrahn)
 * Concepts should be based on use case and not type requirements:
   * `size()` is a feature of `random_access_container`.
