@@ -1,3 +1,8 @@
+### 2020-01-13 (@marehr)
+* Avoid usage of `char * const` for string literals, if we want to support them use `string_view` ([Card]())
+  * Use `string_view` for single query
+  * If possible use `string_view` for multiple queries, if not throw away
+
 ### 2020-01-06 (@smehringer)
 * Deprecated uppercase seqan3::field names (IO) should be aliased to their lower case buddies. ([Card](https://github.com/orgs/seqan/projects/4#card-31214727))
 * Tables in the documentation may span longer than 180 characters
