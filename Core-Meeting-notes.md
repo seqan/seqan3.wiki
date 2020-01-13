@@ -3,12 +3,13 @@
   * Use `string_view` for single query
   * If possible use `string_view` for multiple queries, if not throw away
 * `fin{name, fields<field::ID>{}};` use new name `fin{name, select_fields<field::ID>};` ([Card](https://github.com/orgs/seqan/projects/4#card-31348496))
-* We discussed to reduce the hierarchy of certain configurations by making some of the arguments configurations. ([Card](https://github.com/orgs/seqan/projects/4#card-31347419))
+* We continued to discussed to reduce the hierarchy of certain configurations by making some of the arguments configurations. ([Card](https://github.com/orgs/seqan/projects/4#card-31347419))
 
 ### 2020-01-06 (@smehringer)
 * Deprecated uppercase seqan3::field names (IO) should be aliased to their lower case buddies. ([Card](https://github.com/orgs/seqan/projects/4#card-31214727))
 * Tables in the documentation may span longer than 180 characters
 * Memory mapping? Nice to have, plan for sprint.
+* We continued to discussed to reduce the hierarchy of certain configurations by making some of the arguments configurations. ([Card](https://github.com/orgs/seqan/projects/4#card-31347419))
 
 ### 2019-12-16 (@marehr)
 * name it extract_half instead of extract_halve.
