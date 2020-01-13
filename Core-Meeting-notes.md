@@ -7,6 +7,7 @@
 ### 2020-01-06 (@smehringer)
 * Deprecated uppercase seqan3::field names (IO) should be aliased to their lower case buddies. ([Card](https://github.com/orgs/seqan/projects/4#card-31214727))
 * Tables in the documentation may span longer than 180 characters
+* Memory mapping? Nice to have, plan for sprint.
 
 ### 2019-12-16 (@marehr)
 * name it extract_half instead of extract_halve.
