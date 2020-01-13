@@ -1,5 +1,5 @@
 ### 2020-01-13 (@marehr)
-* Avoid usage of `char * const` for string literals, if we want to support them use `string_view` ([Card]())
+* Avoid usage of `char * const` for string literals, if we want to support them use `string_view` ([Card](https://github.com/orgs/seqan/projects/4#card-31394947))
   * Use `string_view` for single query
   * If possible use `string_view` for multiple queries, if not throw away
 
