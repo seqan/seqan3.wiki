@@ -1,5 +1,10 @@
 # The Agile Samurai
 
+## 15.01.2020 - Next stepping stones for becoming an agile team.
+
+You can find here the document used in today's team meeting:
+[Agile Project Initiation](files/agile_project_initiation.pdf "Agile Project Initiation PDF") 
+
 ## User stories
 
 ### The big picture
