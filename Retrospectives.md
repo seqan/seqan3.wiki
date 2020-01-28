@@ -92,7 +92,7 @@ Motivation: User satisfaction
 * micro benchmarks
 * macro benchmarks
 * build dependency to library -> when library builds through, builds applications -> if through deploy nightly snapshot
-* github pages with coporate design
+* github pages with corporate design
 
 **Task:** Search module [@eseiler, @svnbgnk, @MitraDarja]
 * familiarise with SDSL and open tasks: EPR dict, sentinels, bit vector with wasting bits, ...
