@@ -1,5 +1,136 @@
 # Retrospective protocols
 
+## 27.01.2020 (@rrahn)
+
+### 1. Release retrospect
+* celebrate the release :champagne:
+* involve the entire team in the release process
+* keep the changelog up-to-date (make it part of the Definition of Done)
+* release more often
+* automate release process as much as possible
+* theme release, e.g. next release could be about search and search related functionality; has the advantage that breaking changes might be limited to one module, which comes with lots of great improvements; less scary for users.
+
+#### About release notes:
+* good release notes matter; essay form and adding some jokes
+* will bind users who read it more strongly when they feel that the release is really about them
+* advocate the issues of external people that were fixed
+* in the issue ticket write a description such that it can be used inside of a release note. Show some code snippets as if it were documentation. Label these features to mark them for a release note. On release gather these and only make some general editing
+* describe the problem in a non-technical jargon -> good start for becoming a good user story; helps other team members to tackle the issue and implement a solution
+
+### 2. Project Milestones
+
+#### February
+
+* 24.:  BIOSTEC Conference 
+    * new training material for filtering/processing bioinformatic files (BioC++ curriculum)
+    * comparison to BioPython, BioJS, BioPerl, Seq, BioJulia etc.
+
+* 29.: modernizing apps with SeqAn3
+    * Lambda almost done
+    * next application to modernize ?
+    * setup infrastructure for future applications
+    * probably have time until 15.06. (next report)
+
+#### March
+* 22.-28.: Developer retreat
+    * organise talks
+    * plan work to do on retreat
+    * integrate external projects
+
+#### April
+* 3.: KNIME Spring Summit: Variant Calling Pipeline
+    * prepare tutorial with KNIME
+
+### July
+* ISMB BioC++ course: - refined material/new material for BioC++ course
+    * prepare course with participants
+
+### September
+* 1.: support for additional wokflow systems
+    * finish support for KNIME (CTD)
+    * add support for CWL 
+    * maybe separate Argument Parser Project
+* 5-9.: ECCB BioC++ course
+    * new material for distributed search
+    * compare with solution that uses simple splitting of indices
+    * what else should be supported or demonstrated: 
+        * updates to database (insert?, erase?, edit?)
+
+### 3. Roadmap
+
+**Application/Feature overview**
+ 
+| application | search | alignment | range | i/o | argument parser |
+|-------------|--------|-----------|-------|-----|-----------------|
+| lambda | sdsl-bitvector; sdsl sentinels; epr dict; search interface; performance | vectorised (banded) aa alignments | ? | faster seq_io; fast align_io; blast out | CTD support for nested arg_parser |
+| rna_aligner | $lambda; adapted search interface for rna structure profile | vectorised alignment with PSSM; vectorised (banded) meyers'/gotoh; msa | ? | fast seq_io; fast align_io; msa formats | $lambda |
+| archive indexer (DREAM-index) | $lambda; IBF; nested IBF; partitioned IBF; JST search | vectorised (banded) meyers'/gotoh; wavefront alignment | journaled string; journaled string tree | fast seq_io; fast align_io; JST format | $lambda |
+| rna mapper | $lambda | vectorised (banded) meyers'/gotoh; wavefront alignment | ? | fast seq_io/align_io | $lambda |
+| igenvar | ? | breakpoint refinement: vectorised (banded) convex; wavefront | bam utility views? | fast bam in; bam index; tabix; annotation format (vcf/bcf) | $lambda | 
+
+**Setup Application infrastructure**
+Motivation: User satisfaction
+* tools are like a suite
+* applications have same user interface
+  * similar options have same name
+  * similar options are placed under same sections
+  * similar sub parsers have same name
+* same repository structure
+* same project readme: badges, platforms, versions etc.
+* tutorials that explain the usage
+* possibly how-tos to move from an competitive application to this tool 
+* API doc for an application
+
+**Task:** Setup infrastructure [@marehr, @joergi-w]
+* template git repository to copy from
+* main with argument parser setup
+* setup CI with GitHub actions
+* setup nightlies
+* unit test infrastructure
+* test coverage
+* API documentation -> methods in app should be documented as well.
+* micro benchmarks
+* macro benchmarks
+* build dependency to library -> when library builds through, builds applications -> if through deploy nightly snapshot
+* github pages with coporate design
+
+**Task:** Search module [@eseiler, @svnbgnk, @MitraDarja]
+* familiarise with SDSL and open tasks: EPR dict, sentinels, bit vector with wasting bits, ...
+* finalise search interface
+* performance benchmark of search
+
+**Task:** I/O module [@smehringer, @rrahn, @simonsasse]
+* investigate compile time
+* investigate performance
+
+### 4. Modus operandi
+
+* work in sprints
+* regularly meet to plan upcoming sprints
+* feature/task description must be self-explanatory so that everyone in the team can work on them 
+* in sprint each team member pulls work from the list of tasks
+* each team member should not always use the easiest path but sometimes choose a ticket from a less known module or field of expertise
+
+**Definition of Done (DoD)**
+
+A feature is ready when all these points have been checked:
+
+* fully implemented and approved
+* unit tests pass
+* test coverage > 97%
+* micro benchmark
+* api documentation
+* tutorial/teaching material added 
+* macro benchmark with <= 10 % performance difference to SeqAn (if applicable)
+* tests should compile in less than 30 seconds
+* changelog entry
+
+### 5. Miscellaneous
+
+* Openly communicate in team if retrospect is missing or if topic was not dealt with
+* Have regular retrospects
+* Try NextCloud and Exchange as possible team calendar
+
 ## 18.11.2019 (@rrahn)
 
 ### TOP1: Pull requests - what did we observe
