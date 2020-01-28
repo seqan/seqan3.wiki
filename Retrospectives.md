@@ -60,76 +60,76 @@
 
 #### Application/Feature overview
  
-| application | search | alignment | range | i/o | argument parser |
-|-------------|--------|-----------|-------|-----|-----------------|
-| lambda | sdsl-bitvector; sdsl sentinels; epr dict; search interface; performance | vectorised (banded) aa alignments | ? | faster seq_io; fast align_io; blast out | CTD support for nested arg_parser |
-| rna_aligner | $lambda; adapted search interface for rna structure profile | vectorised alignment with PSSM; vectorised (banded) meyers'/gotoh; msa | ? | fast seq_io; fast align_io; msa formats | $lambda |
-| archive indexer (DREAM-index) | $lambda; IBF; nested IBF; partitioned IBF; JST search | vectorised (banded) meyers'/gotoh; wavefront alignment | journaled string; journaled string tree | fast seq_io; fast align_io; JST format | $lambda |
-| rna mapper | $lambda | vectorised (banded) meyers'/gotoh; wavefront alignment | ? | fast seq_io/align_io | $lambda |
-| igenvar | ? | breakpoint refinement: vectorised (banded) convex; wavefront | bam utility views? | fast bam in; bam index; tabix; annotation format (vcf/bcf) | $lambda | 
+| Application | search                                                                          | alignment                                                             | range                                   | io                                                         | argument_parser                   |
+|-------------|---------------------------------------------------------------------------------|-----------------------------------------------------------------------|-----------------------------------------|------------------------------------------------------------|-----------------------------------|
+| LAMBDA      | `sdsl::bit_vector`; implicit sentinels; EPR dict; search interface; performance | vectorised (banded) AA alignments                                     | ?                                       | faster seq_io; fast align_io; BLAST out                    | CTD support for nested arg_parser |
+| RNA Aligner | $LAMBDA; adapted search interface for RNA structure profile                     | vectorised alignment with PSSM; vectorised (banded) myers'/Gotoh; MSA | ?                                       | fast seq_io; fast align_io; MSA formats                    | $LAMBDA                           |
+| DREAM Index | $LAMBDA; IBF; nested IBF; partitioned IBF; JST search                           | vectorised (banded) Myers'/Gotoh; wavefront alignment                 | journaled string; journaled string tree | fast seq_io; fast align_io; JST format                     | $LAMBDA                           |
+| RNA Mapper  | $LAMBDA                                                                         | vectorised (banded) Myers'/Gotoh; wavefront alignment                 | ?                                       | fast seq_io/align_io                                       | $LAMBDA                           |
+| iGenVar     | ?                                                                               | breakpoint refinement: vectorised (banded) convex; wavefront          | BAM utility views?                      | fast BAM in; BAM index; tabix; annotation format (vcf/bcf) | $LAMBDA                           |
 
-**Setup Application infrastructure**
+#### Setup Application infrastructure
 Motivation: User satisfaction
-* tools are like a suite
-* applications have same user interface
-  * similar options have same name
-  * similar options are placed under same sections
-  * similar sub parsers have same name
-* same repository structure
-* same project readme: badges, platforms, versions etc.
-* tutorials that explain the usage
-* possibly how-tos to move from a competitive application to this tool 
-* API doc for an application
+* Tools are like a suite.
+* Applications have same user interface:
+  * Similar options have the same name.
+  * Similar options are placed under the same sections.
+  * Similar sub parsers the have same name.
+* Same repository structure.
+* Same project README: badges, platforms, versions etc.
+* Tutorials that explain the usage.
+* Possibly how-tos to move from a competitive application to this tool.
+* API docs for an application.
 
-**Task:** Setup infrastructure [@marehr, @joergi-w]
-* template git repository to copy from
-* main with argument parser setup
-* setup CI with GitHub actions
-* setup nightlies
-* unit test infrastructure
-* test coverage
+##### **Task:** Setup infrastructure [@marehr, @joergi-w]
+* Template git repository to copy from.
+* `main` with Argument Parser setup.
+* Setup CI with GitHub actions.
+* Setup nightlies.
+* Unit test infrastructure.
+* Test coverage.
 * API documentation -> methods in app should be documented as well.
-* micro benchmarks
-* macro benchmarks
-* build dependency to library -> when library builds through, builds applications -> if through deploy nightly snapshot
-* github pages with corporate design
+* Micro benchmarks.
+* Macro benchmarks.
+* Build dependency to library -> when library builds through, builds applications -> if built deploy nightly snapshot.
+* Github pages with corporate design.
 
-**Task:** Search module [@eseiler, @svnbgnk, @MitraDarja]
-* familiarise with SDSL and open tasks: EPR dict, sentinels, bit vector with wasting bits, ...
-* finalise search interface
-* performance benchmark of search
+##### **Task:** Search module [@eseiler, @svnbgnk, @MitraDarja]
+* Familiarise with SDSL and open tasks: EPR dict, implicit sentinels, `sdsl::bit_vector` with wasting bits, ...
+* Finalise search interface.
+* Performance benchmark of search.
 
-**Task:** I/O module [@smehringer, @rrahn, @simonsasse]
-* investigate compile time
-* investigate performance
+##### **Task:** I/O module [@smehringer, @rrahn, @simonsasse]
+* Investigate compile time.
+* Investigate performance.
 
 ### 4. Modus operandi
 
-* work in sprints
-* regularly meet to plan upcoming sprints
-* feature/task description must be self-explanatory so that everyone in the team can work on them 
-* in sprint each team member pulls work from the list of tasks
-* each team member should not always use the easiest path but sometimes choose a ticket from a less known module or field of expertise
+* Work in sprints.
+* Regularly meet to plan upcoming sprints.
+* Feature/task description must be self-explanatory so that everyone in the team can work on them .
+* During a sprint each team member pulls work from the list of tasks.
+* Each team member should not always tread the easiest path but sometimes choose a ticket from a lesser-known module or field of expertise.
 
-**Definition of Done (DoD)**
+#### Definition of Done (DoD)
 
-A feature is ready when all these points have been checked:
+A feature is ready when all these points have been fulfilled:
 
-* fully implemented and approved
-* unit tests pass
-* test coverage > 97%
-* micro benchmark
-* api documentation
-* tutorial/teaching material added 
-* macro benchmark with <= 10 % performance difference to SeqAn (if applicable)
-* tests should compile in less than 30 seconds
-* changelog entry
+* Fully implemented and approved.
+* Unit tests pass.
+* Test coverage > 97%
+* Micro benchmark.
+* API documentation.
+* Tutorial/teaching material added.
+* Macro benchmark with <= 10 % performance difference to SeqAn2 (if applicable).
+* Tests should compile in less than 30 seconds.
+* Changelog entry.
 
 ### 5. Miscellaneous
 
-* Openly communicate in team if retrospect is missing or if topic was not dealt with
-* Have regular retrospects
-* Try NextCloud and Exchange as possible team calendar
+* Openly communicate in team if retrospect is missing or if topic was not dealt with.
+* Have regular retrospects.
+* Try NextCloud and Exchange as possible team calendar.
 
 ## 18.11.2019 (@rrahn)
 
