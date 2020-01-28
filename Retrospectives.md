@@ -1,64 +1,64 @@
-# Retrospective protocols
+# Retrospective Protocols
 
 ## 27.01.2020 (@rrahn)
 
-### 1. Release retrospect
-* celebrate the release :champagne:
-* involve the entire team in the release process
-* keep the changelog up-to-date (make it part of the Definition of Done)
-* release more often
-* automate release process as much as possible
-* theme release, e.g. next release could be about search and search related functionality; has the advantage that breaking changes might be limited to one module, which comes with lots of great improvements; less scary for users.
+### TOP 1: Release retrospect
+* Celebrate the release. :champagne:
+* Involve the entire team in the release process.
+* Keep the changelog up to date (make it part of the Definition of Done).
+* Release more often.
+* Automate release process as much as possible.
+* Themed release, e.g., next release could be about search related functionality; has the advantage that breaking changes might be limited to one module and comes with lots of great improvements; less scary for users.
 
 #### About release notes:
-* good release notes matter; essay form and adding some jokes
-* will bind users who read it more strongly when they feel that the release is really about them
-* advocate the issues of external people that were fixed
-* in the issue ticket write a description such that it can be used inside of a release note. Show some code snippets as if it were documentation. Label these features to mark them for a release note. On release gather these and only make some general editing
-* describe the problem in a non-technical jargon -> good start for becoming a good user story; helps other team members to tackle the issue and implement a solution
+* Good release notes matter; essay form and adding some jokes.
+* Binds users who read it more strongly when they feel that the release is really about them.
+* Advocates the issues of external people that were fixed.
+* In the issue ticket write a description that can be used inside of a release note. Show some code snippets as if it were documentation. Label these features to mark them for a release note. On release gather these and only make some general editing.
+* Describe the problem in a non-technical jargon -> good start for a user story; helps other team members to tackle the issue and implement a solution.
 
-### 2. Project Milestones
+### TOP 2: Project milestones
 
 #### February
 
-* 24.:  BIOSTEC Conference 
-    * new training material for filtering/processing bioinformatic files (BioC++ curriculum)
-    * comparison to BioPython, BioJS, BioPerl, Seq, BioJulia etc.
+* 24th: BIOSTEC Conference 
+    * New training material for filtering/processing bioinformatic files (BioC++ curriculum).
+    * Comparison to BioPython, BioJS, BioPerl, Seq, BioJulia etc.
 
-* 29.: modernizing apps with SeqAn3
-    * Lambda almost done
-    * next application to modernize ?
-    * setup infrastructure for future applications
-    * probably have time until 15.06. (next report)
+* 29th: Modernising apps with SeqAn3
+    * Lambda almost done.
+    * Next application to modernise?
+    * Setup infrastructure for future applications.
+    * Probably have time until 15.06. (next report)
 
 #### March
-* 22.-28.: Developer retreat
-    * organise talks
-    * plan work to do on retreat
-    * integrate external projects
+* 22th-28th: Developer retreat
+    * Organise talks.
+    * Plan work to do on retreat.
+    * Integrate external projects.
 
 #### April
-* 3.: KNIME Spring Summit: Variant Calling Pipeline
-    * prepare tutorial with KNIME
+* 3rd: KNIME Spring Summit: Variant Calling Pipeline
+    * Prepare tutorial with KNIME.
 
-### July
-* ISMB BioC++ course: - refined material/new material for BioC++ course
-    * prepare course with participants
+#### July
+* ISMB BioC++ course: refined material/new material for BioC++ course
+    * Prepare course for participants.
 
-### September
-* 1.: support for additional wokflow systems
-    * finish support for KNIME (CTD)
-    * add support for CWL 
-    * maybe separate Argument Parser Project
-* 5-9.: ECCB BioC++ course
-    * new material for distributed search
-    * compare with solution that uses simple splitting of indices
-    * what else should be supported or demonstrated: 
-        * updates to database (insert?, erase?, edit?)
+#### September
+* 1st: Support for additional wokflow systems
+    * Finish support for KNIME (CTD).
+    * Add support for CWL.
+    * Maybe separate Argument Parser Project.
+* 5ht-9th: ECCB BioC++ course
+    * New material for distributed search.
+    * Compare with solution that uses simple splitting of indices.
+    * What else should be supported or demonstrated: 
+        * Updates to database (insert?, erase?, edit?)
 
 ### 3. Roadmap
 
-**Application/Feature overview**
+#### Application/Feature overview
  
 | application | search | alignment | range | i/o | argument parser |
 |-------------|--------|-----------|-------|-----|-----------------|
@@ -78,7 +78,7 @@ Motivation: User satisfaction
 * same repository structure
 * same project readme: badges, platforms, versions etc.
 * tutorials that explain the usage
-* possibly how-tos to move from an competitive application to this tool 
+* possibly how-tos to move from a competitive application to this tool 
 * API doc for an application
 
 **Task:** Setup infrastructure [@marehr, @joergi-w]
@@ -133,7 +133,7 @@ A feature is ready when all these points have been checked:
 
 ## 18.11.2019 (@rrahn)
 
-### TOP1: Pull requests - what did we observe
+### TOP 1: Pull requests - what did we observe
 
 * Lengthy discussions on GitHub -> maybe pair programming?
     * Naming
@@ -158,7 +158,7 @@ A feature is ready when all these points have been checked:
 * Use Gitter more often for group communication
 * Resolve things that were resolved on GitHub
 
-### TOP-2: Weekly todos
+### TOP 2: Weekly todos
 * Keep them as the group feels they are beneficial
 * Track each persons Todos in [Trello](https://trello.com/b/r9hqtYLq/weekly-todos)
 
