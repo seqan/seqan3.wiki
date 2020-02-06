@@ -1,15 +1,21 @@
 ### 2020-02-06 (@rrahn)
 
-* Make a group _contributors_ and give it triage permissions
-* Make a _core_ group and give it maintain permissions
-* @rrahn and @smehringer have additional admin permissions
+* GitHub permissions ([Card](https://github.com/orgs/seqan/projects/4#card-32703460))
+  * Make a group _contributors_ and give it triage permissions 
+  * Make a _core_ group and give it maintain permissions
+  * @rrahn and @smehringer have additional admin permissions
 
-* Use docs.seqan.de/seqan as base but with redirect to index.html of top level
-* Rename master and develop to 2-master and 2-develop
-* Leave Changelog structure empty
-* We will keep top-level CMakeLists.txt
-* If we write a concept we need to test the concept with a separate tested interface/shim class.
-* A concept should always get the template parameters it depends on from outside (e.g. output_range) and not define fixed types within the concept to test that it works for specific types.
+* Web page name for seqan docu ([Card](https://github.com/orgs/seqan/projects/4#card-32702617))
+  * Use docs.seqan.de/seqan as base but with redirect to index.html of top level 
+  * Rename master and develop to 2-master and 2-develop
+
+* Leave Changelog structure empty ([Card](https://github.com/orgs/seqan/projects/4#card-32721196))
+* We will keep top-level CMakeLists.txt ([Card](https://github.com/orgs/seqan/projects/4#card-31852681))
+
+* Concept shims ([Card](https://github.com/orgs/seqan/projects/4#card-32018460))
+  * We don't want shims for instantiating concepts
+  * If we write a concept we need to test the concept with a separate tested interface/shim class.
+  * A concept should always get the template parameters it depends on from outside (e.g. output_range) and not define fixed types within the concept to test that it works for specific types.
 
 ### 2020-01-13 (@marehr)
 * Avoid usage of `char * const` for string literals, if we want to support them use `string_view` ([Card](https://github.com/orgs/seqan/projects/4#card-31394947))
