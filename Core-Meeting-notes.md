@@ -8,7 +8,7 @@
   * The IBF is constructed with `seqan3::interleaved_bloom_filter{seqan3::bin_count, seqan3::bin_size, seqan3::hash_number_count}`. We decided for `count` (instead of number or size) for the amount of bins because the std::unordered_multiset calls it `bucket_count`. We still call it `bin` instead of `bucket` because we want to call the abstract solution `binning_directory` and not `bucketing_directory`.
   * A value (e.g. kmer or minimizer) will be inserted into the IBF with `ibf.emplace(value, seqan3::bin_index{0})`, analogously to the std::unordered_multiset. `insert` will not be provided since we don't need it.
   * To retrieve the bitvector which is set to `1` if a bin contains the (kmer-)value or `0` if not, we will use `sdsl::bit_vector result = ibf.bulk_contains(value)`. This was chosen because the std::unordered_multiset uses `contains` to indicate whether a key is contained in any of the buckets(/bins) but we directly output a bulk result with a boolean (bit) for every bin.
-
+  * we will provide the getter: `ibf.bin_count` which returns the number of bins and `ibf.size()` which returns the `bin_size`.
 ### 2020-02-06 (@rrahn)
 
 * GitHub permissions ([Card](https://github.com/orgs/seqan/projects/4#card-32703460))
