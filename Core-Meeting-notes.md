@@ -1,3 +1,28 @@
+### 2020-02-10 (@eseiler)
+* IBF: We will wrap the return value of `bulk_contains` and expose+document the functionality we need!
+* We try to not expose API of dependencies, e.g. return an SDSL type.
+* We cleaned the webhooks. [Card](https://github.com/orgs/seqan/projects/4#card-32770779)
+
+* SDSL
+  * Collections without overhead. [Card](https://github.com/seqan/seqan3/projects/6#card-31997481)
+    * Implicit sentinels (see branch)
+    * External SACAs? (SDSL does not handle collections)
+    * Conversion from dna_vector to sdsl::int_vector<8>
+  * int_vector
+    * Clean up int_vector test. [Card](https://github.com/seqan/seqan3/projects/6#card-31997477)
+    * Benchmark int_vector
+    * Do "non-overlapping" int_vector -> get EPR running
+  * BiFM Index
+    * What about the sampling of the 2nd index? [Card](https://github.com/seqan/seqan3/projects/6#card-31483917)
+  * Fix docs, e.g. [Card](https://github.com/seqan/seqan3/projects/6#card-31194436)
+  * Renaming
+    * `begin()` -> `cursor()` [Card](https://github.com/seqan/seqan3/projects/6#card-31158580)
+  * Optimize `path_label` for collections. [Card](https://github.com/seqan/seqan3/projects/6#card-31111182)
+  * Check if `backward_search` really needs to be templatized. [Card](https://github.com/seqan/seqan3/projects/6#card-31111079)
+  * Local buffers [Card](https://github.com/seqan/seqan3/projects/6#card-31092218) will be partially implemented by [#1445] (https://github.com/seqan/seqan3/pull/1445); we still need to add a buffer to the search.
+
+
+
 ### 2020-02-07 (@smehringer)
 * Guthub permissions:
   * Make a Team group that contains every seqan member that does first reviews with write access (is needed to be able to write to the wiki pages).
