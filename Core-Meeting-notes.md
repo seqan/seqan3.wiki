@@ -20,6 +20,11 @@
   * Optimize `path_label` for collections. [Card](https://github.com/seqan/seqan3/projects/6#card-31111182)
   * Check if `backward_search` really needs to be templatized. [Card](https://github.com/seqan/seqan3/projects/6#card-31111079)
   * Local buffers [Card](https://github.com/seqan/seqan3/projects/6#card-31092218) will be partially implemented by [#1445] (https://github.com/seqan/seqan3/pull/1445); we still need to add a buffer to the search.
+  * Rework configuration documentation. [Card](https://github.com/seqan/seqan3/projects/6#card-31092017)
+  * Make sure there are snippets. [Card](https://github.com/seqan/seqan3/projects/6#card-31091671)
+  * Move `search()`. [Card](https://github.com/seqan/seqan3/projects/6#card-31088461)
+  * Remove concepts. [Card](https://github.com/seqan/seqan3/projects/6#card-31087891)
+  * ALways handle texts as collections. [Card](https://github.com/seqan/seqan3/projects/6#card-31088020)
 
 
 
