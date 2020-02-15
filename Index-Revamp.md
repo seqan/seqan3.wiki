@@ -9,4 +9,5 @@ cpockrandt wrote:
 >
 > The more challenging part is the BWT construction. One would have to build the SA on the string with sentinels and replace the sentinels with its substitutes when building the BWT. Otherwise the SA sorting would go wrong without a custom SA-indexing algorithm as we did in SeqAn2 that handles sentinels implicitly. From my perspective it would be cleaner to leave the SA index construction algorithm as it is (so one can use libdivsufsort or any other algorithm) and change the BWT construction similar to what we do in SeqAn2 (see `_createBwt`).
 
+Knut suggested:
 https://www.sciencedirect.com/science/article/pii/S0304397512001211
