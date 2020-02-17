@@ -3,6 +3,7 @@
 * We double checked the automatic assignment. [Card](https://github.com/orgs/seqan/projects/4#card-33187857)
 * We decided to make `add_enum_bitwise_operators`'s documentation private (`\\!cond DEV`) and document related enums (`\copydoc`?, `\relates`?, TBD). [Card](https://github.com/orgs/seqan/projects/4#card-32890520) [Issue](https://github.com/seqan/seqan3/projects/19#card-33218933)
 * Check performance (maybe an `if (text.size==1)` is better?). Make aware of rev/fwd index. Fix #1542. `to_rev_iterator`(bi_fm) (indices of sequences in reverse order). [Card](https://github.com/orgs/seqan/projects/4#card-33187541) 
+* k-mer index, get first working version. In the end it should be templatised over the hash function object (how? Should probably type erase, because the rng_t is not interesting (only need semialphabet reference type)), and k's should be run time.
 
 
 ### 2020-02-10 (@eseiler)
