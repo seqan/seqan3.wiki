@@ -1,3 +1,10 @@
+### 2020-02-17 (@eseiler)
+* IBF naming solved by qualified call. [Card](https://github.com/orgs/seqan/projects/4#card-33214761)
+* We double checked the automatic assignment. [Card](https://github.com/orgs/seqan/projects/4#card-33187857)
+* We decided to make `add_enum_bitwise_operators`'s documentation private (`\\!cond DEV`) and document related enums (`\copydoc`?, `\relates`?, TBD). [Card](https://github.com/orgs/seqan/projects/4#card-32890520) [Issue](https://github.com/seqan/seqan3/projects/19#card-33218933)
+* Check performance (maybe an `if (text.size==1)` is better?). Make aware of rev/fwd index. Fix #1542. `to_rev_iterator`(bi_fm) (indices of sequences in reverse order). [Card](https://github.com/orgs/seqan/projects/4#card-33187541) 
+
+
 ### 2020-02-10 (@eseiler)
 * IBF: We will wrap the return value of `bulk_contains` and expose+document the functionality we need!
 * We try to not expose API of dependencies, e.g. return an SDSL type.
