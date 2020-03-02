@@ -1,7 +1,8 @@
 ### 2020-03-02 (@rrahn)
 
-* make a `core/math.hpp` header and put `seqan3::pow` there and document and test the functionality [Card](https://github.com/orgs/seqan/projects/4#card-33909323).
-* make it type agnostic and use integer optimised power.
+* [Card](https://github.com/orgs/seqan/projects/4#card-33909323).
+  * make a `core/math.hpp` header and put `seqan3::pow` there and document and test the functionality 
+  * make it type agnostic and use integer optimised power.
 * [Card](https://github.com/orgs/seqan/projects/4#card-33857544)
   * Make cigar field default for the alignment file in/out
   * Make alignment field optional 
