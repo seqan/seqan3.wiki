@@ -13,8 +13,6 @@
   * always use the specific header of some functionality within API snippets (don't use all.hpp here)
   * Write tutorial page about why using all.hpp in tutorials (see card link above)
   * Write tutorial about how library structure looks like (for user and contributor)
-* [Card](https://github.com/orgs/seqan/projects/4#card-28610356):
-  * 
 
 
 ### 2020-02-17 (@eseiler)
