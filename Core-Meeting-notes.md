@@ -1,3 +1,14 @@
+### 2020-03-02 (@rrahn)
+
+* make a `core/math.hpp` header and put `seqan3::pow` there and document and test the functionality [Card](https://github.com/orgs/seqan/projects/4#card-33909323).
+* make it type agnostic and use integer optimised power.
+* [Card](https://github.com/orgs/seqan/projects/4#card-33857544)
+  * Make cigar field default for the alignment file in/out
+  * Make alignment field optional 
+  * Remove the dummy_sequence and dummy sequence alignment from alignment files
+  * Note: conversion of cigar to alignment should only be offered as interface of the alignment file
+
+
 ### 2020-02-17 (@eseiler)
 * IBF naming solved by qualified call. [Card](https://github.com/orgs/seqan/projects/4#card-33214761)
 * We double checked the automatic assignment. [Card](https://github.com/orgs/seqan/projects/4#card-33187857)
