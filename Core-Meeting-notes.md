@@ -1,13 +1,20 @@
 ### 2020-03-02 (@rrahn)
 
-* [Card](https://github.com/orgs/seqan/projects/4#card-33909323).
+* [Card](https://github.com/orgs/seqan/projects/4#card-33909323):
   * make a `core/math.hpp` header and put `seqan3::pow` there and document and test the functionality 
-  * make it type agnostic and use integer optimised power.
-* [Card](https://github.com/orgs/seqan/projects/4#card-33857544)
+  * make it type agnostic and use integer optimized power.
+* [Card](https://github.com/orgs/seqan/projects/4#card-33857544):
   * Make cigar field default for the alignment file in/out
   * Make alignment field optional 
   * Remove the dummy_sequence and dummy sequence alignment from alignment files
   * Note: conversion of cigar to alignment should only be offered as interface of the alignment file
+* [Card](https://github.com/orgs/seqan/projects/4#card-33681452):
+  * always use `module/submodule/all.hpp` in tutorials
+  * always use the specific header of some functionality within API snippets (don't use all.hpp here)
+  * Write tutorial page about why using all.hpp in tutorials (see card link above)
+  * Write tutorial about how library structure looks like (for user and contributor)
+* [Card](https://github.com/orgs/seqan/projects/4#card-28610356):
+  * 
 
 
 ### 2020-02-17 (@eseiler)
