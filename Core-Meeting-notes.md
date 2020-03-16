@@ -1,7 +1,7 @@
 ### 2020-03-02 (@smehringer)
 
 * [Card]()
-  The `/seqan3/core/debug_stream.hpp` shall include everything that is needed, s.t. every seqan3 type is printable. This includes that the `aligned_sequence_concept` must be included  
+  The `/seqan3/core/debug_stream.hpp` shall include everything that is needed, s.t. every seqan3 type is printable. This means that the `aligned_sequence_concept` must be included.
 
 ### 2020-03-02 (@rrahn)
 
