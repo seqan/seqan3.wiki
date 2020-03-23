@@ -1,7 +1,7 @@
 ### 2020-03-23 (@marehr)
 
 * We will do another macro benchmark and then unify the interface to only work on collections. [Card](https://github.com/orgs/seqan/projects/4#card-34692406), [Issue](https://github.com/seqan/seqan3/issues/1596)
-* We annotate serialisable types with `seqan3::cerealisable`. [https://github.com/orgs/seqan/projects/4#card-34694670](https://github.com/orgs/seqan/projects/4#card-34694670)
+* We annotate serialisable types with `seqan3::cerealisable`. [Card](https://github.com/orgs/seqan/projects/4#card-34694670)
 
 ### 2020-03-16 (@smehringer)
 
