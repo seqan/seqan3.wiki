@@ -1,7 +1,6 @@
 ### 2020-03-23 (@marehr)
 
-* [Card](https://github.com/orgs/seqan/projects/4#card-34692406)
-  We will do another macro benchmark and then unify the interface to only work on collections.
+* We will do another macro benchmark and then unify the interface to only work on collections. [Card](https://github.com/orgs/seqan/projects/4#card-34692406), [Issue](https://github.com/seqan/seqan3/issues/1596)
 
 ### 2020-03-16 (@smehringer)
 
