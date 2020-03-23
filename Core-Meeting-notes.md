@@ -3,7 +3,7 @@
 * We will do another macro benchmark and then unify the interface to only work on collections. [Card](https://github.com/orgs/seqan/projects/4#card-34692406), [Issue](https://github.com/seqan/seqan3/issues/1596)
 * We annotate serialisable types with `seqan3::cerealisable`. [Card](https://github.com/orgs/seqan/projects/4#card-34694670)
 * We talked about some alignment pitfalls and internal cleanup: `viewable_range`'s should be propagated from `align_pairwise` down, don't re-instantiate [align_result_selector](https://github.com/seqan/seqan3/blob/fd003e7d7910cb70ce48b2a6f58731e678c92f46/include/seqan3/alignment/pairwise/alignment_algorithm.hpp#L182-L185) in the algorithm (pass it down)
-* We discussed about phred and it's future [Card](https://github.com/orgs/seqan/projects/4#card-34838554)
+* phred42 should not have valid range as phred63 [Card](https://github.com/orgs/seqan/projects/4#card-34838554)
 
 ### 2020-03-16 (@smehringer)
 
