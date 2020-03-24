@@ -9,7 +9,7 @@
   * CIGAR will not be filled for BLAST, but default constructed
 * We introduce a new macro `SEQAN3_STD_RANGES_NAMESPACE` as shown in the PR since to reduce code. [Card](https://github.com/orgs/seqan/projects/4#card-34972148)
 * Move c++20 things into the `std` namespace (e.g. move `seqan3::remove_cvref` to `std::remove_cvref`) [Card](https://github.com/orgs/seqan/projects/4#card-34972387)
-* The independence of the argument parser is now blocked by 3 major things, `seqan3::debug_stream` (e.g. `seqan3::detail::to_string`), `File::file_extensions` (e.g. `seqan3::detail::set_format`) and version checker.
+* The independence of the argument parser is now blocked by 3 major things, `seqan3::debug_stream` (e.g. `seqan3::detail::to_string`), `File::file_extensions` (e.g. `seqan3::detail::set_format`) and version checker. [Card](https://github.com/orgs/seqan/projects/4#card-34972970)
 
 ### 2020-03-16 (@smehringer)
 
