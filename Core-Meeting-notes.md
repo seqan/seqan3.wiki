@@ -5,8 +5,8 @@
 * We talked about some alignment pitfalls and internal cleanup: `viewable_range`'s should be propagated from `align_pairwise` down, don't re-instantiate [align_result_selector](https://github.com/seqan/seqan3/blob/fd003e7d7910cb70ce48b2a6f58731e678c92f46/include/seqan3/alignment/pairwise/alignment_algorithm.hpp#L182-L185) in the algorithm (pass that type down)
 * phred42 should not have the same valid range as phred63 [Card](https://github.com/orgs/seqan/projects/4#card-34838554)
 * We decided to add CIGAR to default alignment record fields, so that reading and immediately writing out the same file works. [Card](https://github.com/orgs/seqan/projects/4#card-34852720)
-  * ALIGNMENT will not bet set if the reference sequences are not set at compile time
-  * CIGAR will not be set for BLAST
+  * ALIGNMENT will not be filled if the reference sequences are not set at compile time, but default constructed
+  * CIGAR will not be filled for BLAST, but default constructed
 
 ### 2020-03-16 (@smehringer)
 
