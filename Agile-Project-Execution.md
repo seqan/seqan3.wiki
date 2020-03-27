@@ -1,5 +1,16 @@
 # The Agile Samurai
 
+## Defintion of Done
+
+* Implementation and design approved
+* Unit tests pass
+* Test coverage = 100%
+* Micro benchmarks implemented
+* API documentation added
+* Tutorial/teaching material added
+* Test suite compiles in less than 30 seconds (on travis)
+* Changelog entry added
+
 ## 15.01.2020 - Next stepping stones for becoming an agile team.
 
 You can find here the document used in today's team meeting:
