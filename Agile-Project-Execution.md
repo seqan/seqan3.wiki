@@ -5,7 +5,7 @@
 * Implementation and design approved
 * Unit tests pass
 * Test coverage = 100%
-* Micro benchmarks implemented
+* Microbenchmarks implemented
 * API documentation added
 * Tutorial/teaching material added
 * Test suite compiles in less than 30 seconds (on travis)
