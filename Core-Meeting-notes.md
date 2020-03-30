@@ -1,3 +1,11 @@
+### 2020-03-30 (@smehringer)
+
+* `noexcept` (provisionally):
+  * Use `noexcept` whereever you can guarantee that the function never throws
+  * Use `noexcept` if you cannot accept that the function throws (e.g. internal member function where you have a clear expectation). 
+  * If you cannot make assumptions because of a generic member (e.g. views) do not make function `noexcept`.
+  * Try real hard to make the move constructor `noexcept`
+
 ### 2020-03-23 (@marehr)
 
 * We will do another macro benchmark and then unify the interface to only work on collections. [Card](https://github.com/orgs/seqan/projects/4#card-34692406), [Issue](https://github.com/seqan/seqan3/issues/1596)
