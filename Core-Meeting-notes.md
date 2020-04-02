@@ -1,3 +1,12 @@
+### 2020-04-02 (@smehringer)
+
+* `seqan3::search_result`: 
+  * **Names** ( for the rest we plan this if we have an actual use case) `query_id()`, `reference_id()`, `reference_begin_position()`, `index_cursor()`.
+  * **Configuration**
+    1. Configuration with_text_positions: `query_id()`, `reference_id()`, `reference_begin_id()`
+    2. Configuration with_cursor: `query_id()`, `index_cursor()`
+
+
 ### 2020-03-30 (@smehringer)
 
 * `noexcept` (provisionally):
