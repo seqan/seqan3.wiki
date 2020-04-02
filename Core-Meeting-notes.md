@@ -1,5 +1,7 @@
 ### 2020-04-02 (@smehringer)
 
+* If we want fancy testing behaviour, we will introduce our own macros. As a start `EXPECT_RANGE_EQ` will be very convenient.
+
 * `seqan3::search_result`: 
   * **Names** ( for the rest we plan this if we have an actual use case) `query_id()`, `reference_id()`, `reference_begin_position()`, `index_cursor()`.
   * **Configuration**
