@@ -1,5 +1,6 @@
 ### 2020-04-02 (@smehringer)
-
+* Second round on `noexcept`. See issue https://github.com/seqan/product_backlog/issues/45 for a resolution
+ 
 * If we want fancy testing behaviour, we will introduce our own macros. As a start `EXPECT_RANGE_EQ` will be very convenient.
 
 * `seqan3::search_result`: 
