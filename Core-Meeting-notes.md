@@ -5,6 +5,7 @@
   * **Configuration**
     1. Configuration with_text_positions: `query_id()`, `reference_id()`, `reference_begin_id()`
     2. Configuration with_cursor: `query_id()`, `index_cursor()`
+  * The `seqan3::search_result` will be built with the Builder/Factory Pattern and the `seqan3::alignment_result` will be changed accordingly
 
 
 ### 2020-03-30 (@smehringer)
