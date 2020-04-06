@@ -13,11 +13,16 @@
 * [Card] (https://github.com/seqan/product_backlog/issues/50)
   * Pass in a flag to indicate how to open a file for write: Overwrite, append, new
   * Show the requirements for open a file in the help page message.
-* [Card] (https://github.com/orgs/seqan/projects/4#card-35807461) safe range to borrowed range
+* [Card] (https://github.com/orgs/seqan/projects/4#card-35807461): safe range to borrowed range
   * This is a good first issue
   * Depends on some PR of the ranges library
 * [Card] (https://github.com/orgs/seqan/projects/4#card-35807450) C++-20 standard conformance
   * Support for C++-20 for clang and gcc-10. Possibly in Q3. Evaluate after planning the current release.
+* [Card] (https://github.com/orgs/seqan/projects/4#card-35705320): deprecate ranges and iterator shortcuts value, reference etc.
+  * move original shortcuts to detail and make facades for the detail stuff which then will be depreacted.
+* [Card] (https://github.com/orgs/seqan/projects/4#card-35764976): span view 
+  * use cv-unqualified version of `enable_view` for classes that are views.
+  * span with static `size > 0` is not default constructible since it must ensure a size of 1 but can't own the memory for it. Only `span<t, 0>` or span `<t, dynamic_extend>` are views, since semi-regularity is required for views which requires default constructibility.
 
 ### 2020-04-02 (@smehringer)
 * Second round on `noexcept`. See issue https://github.com/seqan/product_backlog/issues/45 for a resolution
