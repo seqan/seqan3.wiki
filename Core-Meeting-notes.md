@@ -1,8 +1,8 @@
 ### 2020-04-06 (@rrahn)
 
-* [Card](https://github.com/orgs/seqan/projects/4#card-35705911)
+* [Card](https://github.com/orgs/seqan/projects/4#card-35705911): views associated types
   * Remove assoiated types from views but not from iterators or containers.
-* [Card](https://github.com/orgs/seqan/projects/4#card-35705240)
+* [Card](https://github.com/orgs/seqan/projects/4#card-35705240): Search result factory
   1. vote: We use a policy based algorithm implementation and have a policy that creates the alignment result and is friend of it
   2. vote: Use *explicit members* for the construction of the result object.
   3. vote: needs to have one template type for every stored argument of the result class.
