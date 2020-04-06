@@ -56,7 +56,7 @@ What happens if you throw from a `noexcept` function? Your program terminates, u
 * Terminating prevents any error handling
 * Removing `noexcept` can break the API
 
-TL;DR Tread lightly when using noexcept.
+** TL;DR Use `noexcept` if you are sure, avoid if in doubt. **
 
 #### The noexcept operator
 
