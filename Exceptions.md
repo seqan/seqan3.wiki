@@ -5,12 +5,70 @@ Safety-Guarantee
 1. none or unknown
 2. basic (invariants of the component are preserved, and no resources are leaked)
 3. strong (if an exception is thrown there are no effects)
-2. no-throw (the code will never ever throw)
+4. no-throw (the code will never ever throw)
 
-Every function starts with 1., but should at least guarantee 2.
+### Rules for SeqAn3
 
-## Use of exceptions in SeqAn3
+* Always guarantee at least (2)!
+* If you can, enforce (3)
+* move construction, move assignment and swap should always be no-throw, 
 
-* Always guarantee at least 2.!!!
-* If you can, enforce 3.
-* move construction, move assignment and swap should always be no-throw, for all other functions heed this advice: https://blog.quasardb.net/when-noexcept-2/
+## The `noexcept` specifier (C++11)
+
+Recommended reading: https://blog.quasardb.net/when-noexcept-2/
+
+Adding `noexcept` to you function declaration will tell the compiler: **This function never throws!**
+```cpp
+void my_function() noexcept // "will never throw"
+{
+   // ...
+}
+```
+
+#### Benefits:
+* Ensures the no-throw exception guarantee (see above) 
+
+  -> can be used accordingly (e.g. when using it in another function to ensure a strong exception guarantee)
+* The compiler may optimize your code (e.g. efficient move with [std::move_if_noexcept](https://en.cppreference.com/w/cpp/utility/move_if_noexcept))
+
+#### Pitfalls: 
+What happens if you throw from a `noexcept` function? Your program terminates, usually without unwinding the stack.
+
+* Terminating the program isn't the nicest way to report an error to your user.
+* Terminating prevents any error handling
+* Removing `noexcept` can break the API
+
+TL;DR Tread lightly when using noexcept.
+
+#### The noexcept operator
+
+If you are not sure if something throws, you can use a conditional `noexcept`:
+
+```cpp
+template <typename t>
+int my_function(t & v) noexcept(noexcept(std::declval<t &>().size()))
+{
+    return v.size();
+}
+```
+
+#### Which code is `noexcept`?
+
+* Functions that are declared `noexcept` (duh)
+* Construction of trivial types (e.g. `int`)
+* Explicitly defaulted constructor and assignment operator `foo() = defaulted;` (c++11) are **implicitely noexcept and constexptr if they can** (see [stack overflow](https://stackoverflow.com/questions/36161188/is-a-defaulted-constructor-assignment-noexcept-constexpr-by-default) which references [the standard](http://eel.is/c++draft/dcl.fct.def.default#2))
+
+### Rules for SeqAn3
+
+**When do we use `noexcept`?**
+
+* If we can ensure that everything within the function body can never throw
+* If it is critical that the function does not throw (move semantics, memory allocation)
+  * Try to always make *move construction*, *move assignment* and *swap* `noexcept`!
+  * Use the `noexcept()`-operator if necessary
+* If there is a measurable performance gain (tests!)
+
+Note: Since explicitly defaulted constructors are `noexcept` if they can, do not explicitly declare them `noexcept`, except if you want to enforce this.
+
+Related issue: [#45](https://github.com/seqan/product_backlog/issues/45)
+Related design discussion: [2020-03-30](https://github.com/seqan/seqan3/wiki/Core-Meeting-notes#2020-03-30-smehringer)
