@@ -10,7 +10,7 @@ See section [Exception-Safety](#exception-safety) for details on exception safet
 
 **When do we use `noexcept`:**
 * If we can ensure that everything within the function body can never throw
-* If it is critical that the function does not throw (move semantics, memory allocation)
+* If it is critical that the function does not throw (move semantics)
   * Try to always make *move construction*, *move assignment* and *swap* `noexcept`!
   * Use the `noexcept()`-operator if necessary
 * If there is a measurable performance gain (tests!)
@@ -70,7 +70,7 @@ int my_function(t & v) noexcept(noexcept(std::declval<t &>().size()))
 
 #### Which code is `noexcept`?
 
-* Functions that are declared `noexcept` (duh)
+* Functions that are declared `noexcept`
 * Construction of trivial types (e.g. `int`)
 * Explicitly defaulted constructor and assignment operator `foo() = defaulted;` (c++11) are **implicitely noexcept and constexptr if they can** (see [stack overflow](https://stackoverflow.com/questions/36161188/is-a-defaulted-constructor-assignment-noexcept-constexpr-by-default) which references [the standard](http://eel.is/c++draft/dcl.fct.def.default#2))
 
