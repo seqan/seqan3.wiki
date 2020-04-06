@@ -29,6 +29,7 @@ On Modern C++ and design patterns used in SeqAn:
   * [[General formatting]] -- Spacing, Indention, Alignment and Naming
   * [[Functions]] -- functions, arguments, return types...
   * [[Metafunctions]] -- "functions" always evaluated at compile time
+  * [[Exceptions]] -- exception safety guarantees, `noexcept` specifier 
 
 from old_home:
   * [[Classes and Structs]] -- 
@@ -37,7 +38,6 @@ from old_home:
   * [[Namespaces]]
   * [[Function parameters]]
   * [[Thread Safety]]
-  * [[Exceptions]]
 
 TODO: rework or remove these:
   * [[General Design Decisions]] 
