@@ -7,6 +7,17 @@
   2. vote: Use *explicit members* for the construction of the result object.
   3. vote: needs to have one template type for every stored argument of the result class.
   4. pass in callback to the alignment algorithm.
+* [Card] (https://github.com/orgs/seqan/projects/4#card-35815196) constexpr 
+  * Use it whenever possible
+  * Add tests for constexpr expressions; If only available in future C++ standards document and test accordingly
+* [Card] (https://github.com/seqan/product_backlog/issues/50)
+  * Pass in a flag to indicate how to open a file for write: Overwrite, append, new
+  * Show the requirements for open a file in the help page message.
+* [Card] (https://github.com/orgs/seqan/projects/4#card-35807461) safe range to borrowed range
+  * This is a good first issue
+  * Depends on some PR of the ranges library
+* [Card] (https://github.com/orgs/seqan/projects/4#card-35807450) C++-20 standard conformance
+  * Support for C++-20 for clang and gcc-10. Possibly in Q3. Evaluate after planning the current release.
 
 ### 2020-04-02 (@smehringer)
 * Second round on `noexcept`. See issue https://github.com/seqan/product_backlog/issues/45 for a resolution
