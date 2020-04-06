@@ -31,8 +31,6 @@ Safety-Guarantee
 3. strong (if an exception is thrown there are no effects)
 4. no-throw (the code will never ever throw)
 
-
-
 ## The noexcept specifier
 
 Adding `noexcept` to you function declaration will tell the compiler: **This function never throws!**
@@ -56,7 +54,7 @@ What happens if you throw from a `noexcept` function? Your program terminates, u
 * Terminating prevents any error handling
 * Removing `noexcept` can break the API
 
-** TL;DR Use `noexcept` if you are sure, avoid if in doubt. **
+**Take home message: Use `noexcept` if you are sure, avoid if in doubt.**
 
 #### The noexcept operator
 
