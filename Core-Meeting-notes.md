@@ -3,10 +3,10 @@
 * [Card](https://github.com/orgs/seqan/projects/4#card-35705911)
   * Remove assoiated types from views but not from iterators or containers.
 * [Card](https://github.com/orgs/seqan/projects/4#card-35705240)
-  * 1. vote: We use a policy based algorithm implementation and have a policy that creates the alignment result and is friend of it
-  * 2. vote: Use *explicit members* for the construction of the result object.
-  * 3. vote: needs to have one template type for every stored argument of the result class.
-  * 4. pass in callback to the alignment algorithm.
+  1. vote: We use a policy based algorithm implementation and have a policy that creates the alignment result and is friend of it
+  2. vote: Use *explicit members* for the construction of the result object.
+  3. vote: needs to have one template type for every stored argument of the result class.
+  4. pass in callback to the alignment algorithm.
 
 ### 2020-04-02 (@smehringer)
 * Second round on `noexcept`. See issue https://github.com/seqan/product_backlog/issues/45 for a resolution
