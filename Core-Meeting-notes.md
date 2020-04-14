@@ -1,7 +1,7 @@
 ### 2020-04-14 (@marehr)
 
 * Since the reminders only work in slack we will not do it on an organisational scope. We can do it individually if we want or wait until gitter support is there. ([Card](https://github.com/orgs/seqan/projects/4#card-36005145))
-* ([Card](https://github.com/orgs/seqan/projects/4#card-36002233))
+* See resolution https://github.com/seqan/product_backlog/issues/44#issuecomment-613338666 ([Card](https://github.com/orgs/seqan/projects/4#card-36002233))
 
 ### 2020-04-06 (@rrahn)
 
