@@ -181,10 +181,10 @@
   * Types can offer more interfaces in case it makes sense.
  
 * Rename `views::all` to `views::type_reduce`.
-* We split the **core** module into **core** module and **utility** module:
+* We split the **core** module into **core** module and **utility** module: ([Card](https://github.com/orgs/seqan/projects/4#card-26785084))
   * **core** is everything strongly coupled with our library, required by > 1 module, and is not stand-alone.
   * **utility** contains features not related to biological use cases and could potentially live as stand-alone libraries outside of SeqAn.
-  * [**Here**](https://gist.github.com/rrahn/f6b09ad67bebd14bd9c58f77c53e0450) is a gist with an overview of the current state of **core** and the possible split. ([Card](https://github.com/orgs/seqan/projects/4#card-26785084))
+  * [**Here**](https://gist.github.com/rrahn/f6b09ad67bebd14bd9c58f77c53e0450) is a gist with an overview of the current state of **core** and the possible split. 
 
 
 ### 2019-12-02 (@marehr)
