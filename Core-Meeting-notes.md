@@ -1,3 +1,13 @@
+### 2020-04-20 (@eseiler)
+
+* Decision on **Wednesday**. Think about possible naming and other open points. ([Card](https://github.com/orgs/seqan/projects/4#card-31347419))
+* Work on coverage during next iteration, prototype/SPIKE. ([Card](https://github.com/orgs/seqan/projects/4#card-36405678))
+* Track issues for supporting c++20 (gcc 10), make them available to be worked on.
+* Add as *good first issue* and/or *needs refinement* in backlog. ([Card](https://github.com/orgs/seqan/projects/4#card-36336458))
+* Put `seqan3/std` headers with the std headers in include list. Sort after suffix (without prefix *seqan3/std*). ([Card](https://github.com/orgs/seqan/projects/4#card-36336398))
+* We want to implement the behaviour. Next iteration. ([Card](https://github.com/orgs/seqan/projects/4#card-36412672))
+* We want to implement the behaviour. Sometime later. @smehringer will present possible solutions. ([Card](https://github.com/orgs/seqan/projects/4#card-36635654))
+
 ### 2020-04-14 (@marehr)
 
 * Since the reminders only work in slack we will not do it on an organisational scope. We can do it individually if we want or wait until gitter support is there. ([Card](https://github.com/orgs/seqan/projects/4#card-36005145))
