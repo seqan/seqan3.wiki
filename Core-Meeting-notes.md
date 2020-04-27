@@ -1,3 +1,22 @@
+### 2020-04-27 (@smehringer)
+
+* Config discussion (see https://github.com/seqan/seqan3/issues/1580): 
+  * The members of the selectors will be called: `selection` but it won't be publicicly exposed but you can assign to  the selector directly. 
+  * The name of class types for tags will be suffixed with `_tag` (e.g. `seqan3::align_cfg::vectorise` -> `class       seqan3::align_cfg::vectorise_tag{};`)name required/optional values? Default values of configs?
+  * some public member names, see issue.
+  * selectors: can be default initialized (variant is valueless) and can be set later; The algorithm handles the valueless state by either throwing an exception (required configs) or by setting a meaningful default (optional configs).
+
+* `std::` features that already exists, but have a different meaning in c++20 will get a cpp20 namespace, e.g. `std::cpp20::back_inserter`
+ ([Card](https://github.com/orgs/seqan/projects/4#card-37029069)).
+
+* Rename `seqan3::dimension_v` will be renamed to `seqan3::range_dimension_v` ([Card](https://github.com/orgs/seqan/projects/4#card-36932106)).
+
+We will remove the `seqan3::detail::random_access_iterator` because of the name clash with a cpp20 concept. Data structures that use it should use the `seqan3::detail::random_access_iterator_base` directly ([Card](https://github.com/orgs/seqan/projects/4#card-36293045)).
+
+
+
+  
+
 ### 2020-04-20 (@eseiler)
 
 * Decision on **Wednesday**. Think about possible naming and other open points. ([Card](https://github.com/orgs/seqan/projects/4#card-31347419))
