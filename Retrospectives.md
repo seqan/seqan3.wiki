@@ -1,5 +1,32 @@
 # Retrospective Protocols
 
+## 27.04.2020 (@rrahn)
+
+* First retrospect after everyone went into home office and we introduced the project board.
+* In general the board structure is well received and helps organising the work
+* Some of the issues that were observed:
+
+1. It takes a long time until reviewers respond to PRs 
+  * everyone should try to respond quickly
+  * Please, try to politely inform or re-request reviewers if they are not responding (be aware of the individual  situations of the reviewers during the current COVID-pandemia)
+ 
+2. Iterations to short - it often happens that it takes a week to get to know the problem and the solution behind the issue and then another week to make the final PR which is not finished within the iteration then.
+  * This opens the following question: Are the issues not ready for sprint yet? - If more unclear things are encountered while working on the issue it should be labled with `needs refinement` and then discussed within the team or some of the core members.
+  * Try to split the issues into more smaller parts that can be easier tackled
+  * Actually, we should use the Mondays meetings to discuss the iteration issues and the planned issues. 
+  * Everyone should participate in writing user stories about things they encounter or request.
+  * Here is the gneral lifetime of a story: 
+    * Write a user story explaining the rational -  it should contain all information necessary to see the benefit of the work (you can try the `as a  ... I want ... such that ...` template to focus on the important things)
+    * The story is placed into untracked backlog items and discussed on the next stratgey meeting (remember non-core developers can also join, especially if things are related to their work)
+    * In agreement with the Stakeholder the item is moved into the backlog or the current release cycle. 
+    * If it is planned for upcoming iterations it will be moved to `planned` column and discussed within the team. Here acceptance criteria and tasks should be determined and noted on the story. 
+    * If it is discussed and refined it can be labled `ready for sprint` and then tackled in the next sprint.
+    * And as described above if something unexpected happened or something was not clear it has to be rediscussed.
+
+3. There is no place where we can freely drop stupid questions. (Also there are no stupid quesions but only stupid answers :D)
+  * We setup a new gitter channel called Coffee-Kitchen where we can discuss things more openly or about completely unrelated work stuff.
+  * We can use the thread feature of Gitter to continue discussion of a particular item without spamming the main discussion board. 
+
 ## 27.01.2020 (@rrahn)
 
 ### TOP 1: Release retrospect
