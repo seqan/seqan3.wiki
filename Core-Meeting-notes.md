@@ -1,3 +1,21 @@
+### 2020-05-07 (@rrahn)
+* [Card](https://github.com/orgs/seqan/projects/4#card-37106789): technical binning directory
+  * @eseiler will evaluate next week how the interface should look like: What is the concept behind that? What is the use case behind that? How is the big picture behind that.
+  * Then we can plan the work for the fifht iteration.
+* [Card](https://github.com/orgs/seqan/projects/4#card-37106842): sdsl index construction
+  * design macro-benchmark infrastructure for SeqAn3 - generate a ticket for this.
+  * make makro-benchmark for alignment and search.
+  * evaluate rank- and select-support structure for SeqAn and SeqAn3/SDSL.
+    * Can super-blocks solve the performance problem?
+    * EPR in SeqAn3/SDSL zu SeqAn (2-3x langsamer als SeqAn)
+    * Support Sven in evaluating the seqan2 index structures
+  * We only need new index construction mechanism if we want to support constructions of collections so we put it back until we have more results about the search performance.
+* [Card](https://github.com/orgs/seqan/projects/4#card-37316717): `make check` for the application template
+  * Not all tests should be build but only a small subset to check general conformance and functionality.
+  * We don't need it right now -> put it back into backlog
+  * The application template is quite ready. @marehr has one more issue he want's to tackle and makes a ticket for this
+  * The app template can then be released in the first version and put into the SeqAn GitHub organisation.
+
 ### 2020-04-27 (@smehringer)
 
 * Config discussion (see https://github.com/seqan/seqan3/issues/1580): 
