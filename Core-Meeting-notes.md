@@ -1,7 +1,12 @@
+### 2020-05-11 (@marehr)
+* [Issue](https://github.com/seqan/product_backlog/issues/60):
+  * We agreed on `sequence`, `aligned_sequence`, `writable_aligned_sequence` (as public concepts)
+  * We agreed to implement a private `detail::pairwise_alignment` concept.
+
 ### 2020-05-07 (@rrahn)
 * [Card](https://github.com/orgs/seqan/projects/4#card-37106789): technical binning directory
   * @eseiler will evaluate next week how the interface should look like: What is the concept behind that? What is the use case behind that? How is the big picture behind that.
-  * Then we can plan the work for the fifht iteration.
+  * Then we can plan the work for the fifth iteration.
 * [Card](https://github.com/orgs/seqan/projects/4#card-37106842): sdsl index construction
   * design macro-benchmark infrastructure for SeqAn3 - generate a ticket for this.
   * make makro-benchmark for alignment and search.
