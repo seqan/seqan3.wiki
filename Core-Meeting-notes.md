@@ -1,7 +1,7 @@
 ### 2020-05-11 (@marehr)
 * [Issue](https://github.com/seqan/product_backlog/issues/60):
   * We agreed on `sequence`, `aligned_sequence`, `writable_aligned_sequence` (as public concepts)
-  * We agreed to implement a private `detail::pairwise_alignment` concept.
+  * We agreed to implement a private `detail::pairwise_alignment` (uses the `pair_like` concept) concept.
 
 ### 2020-05-07 (@rrahn)
 * [Card](https://github.com/orgs/seqan/projects/4#card-37106789): technical binning directory
