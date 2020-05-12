@@ -1,5 +1,17 @@
 # Retrospective Protocols
 
+## 12.05.2020 (@rrahn)
+* We discussed the proposal to switch to a single review system:
+    1. one review only 
+    2. only exception: if reviewer is non-core developer and PR does more than renaming/restructuring/anything else? a second review from any core developer is required
+* In the discussion the majority voted for avowed for keeping the 2 review system with the following remarks:
+  * In a PR series that splits a larger connected work into smaller digestible pieces the same first and second reviewer should be assigned so that they are able to follow the big picture
+  * The first reviewer shall assign the second reviewer on approval
+  * Any core-member can delegate to any other core-member in the second review as he/she sees fit.
+  * For small separated things use the suggestion and multi-line suggestion feature as much as possible.
+  * Give push-access to reviewer so they can already push small suggestions (code alignment, `const`, alphabetical ordering etc.) right away
+  * Otherwise all old rules still apply: do not force-push if not absolutely necessary or already approved; if applicable make single commit PRs that can be squash-merged without manual rebase, politely contact persons if they are not responding to review requests, reassign the PR if you are assigned but have no time to review them, etc..
+
 ## 27.04.2020 (@rrahn)
 
 * First retrospect after everyone went into home office and we introduced the project board.
