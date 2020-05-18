@@ -1,15 +1,16 @@
 ### 2020-05-18 (@eseiler)
-* [Card](https://github.com/orgs/seqan/projects/4#card-38419393) We'll look into it.
-* [Card](https://github.com/orgs/seqan/projects/4#card-38419344) 
+* [Card](https://github.com/orgs/seqan/projects/4#card-38419393) PPC Debug benchmark timeout:
+  * We'll look into it.
+* [Card](https://github.com/orgs/seqan/projects/4#card-38419344) SIMD nightly tests:
   * Currently not, depends on proper infrastructure for nightlies.
   * May want to use the SeqAn2 infrastructure.
-* [Card](https://github.com/orgs/seqan/projects/4#card-38278420):
+* [Card](https://github.com/orgs/seqan/projects/4#card-38278420) Build matrix for nightlies:
   * Depends on proper infrastructure for nightlies.
   * Build gcc and doxygen from source and run tests.
   * Best would be to build everything ... (sanitizer, compiler, release/debug, archs (PPC, ARM, LE/BE, X86, ...))
-* [Card](https://github.com/orgs/seqan/projects/4#card-38305579):
+* [Card](https://github.com/orgs/seqan/projects/4#card-38305579) Movable search_result_range:
   * Remove the iterator and adjust the test to first iterate for a few elements and then move.
-* [Card](https://github.com/orgs/seqan/projects/4#card-38305579):
+* [Card](https://github.com/orgs/seqan/projects/4#card-38305579) Technical binning directory:
   * Discussed. See [Issue](https://github.com/seqan/product_backlog/issues/36) and [Google Doc](https://docs.google.com/document/d/1LxDRXm4kLMuFYyRBnml4uZttOUIzu3eCsj78jfODz2g)
 
 ### 2020-05-11 (@marehr)
