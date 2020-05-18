@@ -7,6 +7,10 @@
   * Depends on proper infrastructure for nightlies.
   * Build gcc and doxygen from source and run tests.
   * Best would be to build everything ... (sanitizer, compiler, release/debug, archs (PPC, ARM, LE/BE, X86, ...))
+* [Card](https://github.com/orgs/seqan/projects/4#card-38305579):
+  * Remove the iterator and adjust the test to first iterate for a few elements and then move.
+* [Card](https://github.com/orgs/seqan/projects/4#card-38305579):
+  * Discussed. See [Issue](https://github.com/seqan/product_backlog/issues/36) and [Google Doc](https://docs.google.com/document/d/1LxDRXm4kLMuFYyRBnml4uZttOUIzu3eCsj78jfODz2g)
 
 ### 2020-05-11 (@marehr)
 * [Issue](https://github.com/seqan/product_backlog/issues/60):
