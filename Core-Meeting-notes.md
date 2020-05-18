@@ -1,3 +1,13 @@
+### 2020-05-18 (@eseiler)
+* [Card](https://github.com/orgs/seqan/projects/4#card-38419393) We'll look into it.
+* [Card](https://github.com/orgs/seqan/projects/4#card-38419344) 
+  * Currently not, depends on proper infrastructure for nightlies.
+  * May want to use the SeqAn2 infrastructure.
+* [Card](https://github.com/orgs/seqan/projects/4#card-38278420):
+  * Depends on proper infrastructure for nightlies.
+  * Build gcc and doxygen from source and run tests.
+  * Best would be to build everything ... (sanitizer, compiler, release/debug, archs (PPC, ARM, LE/BE, X86, ...))
+
 ### 2020-05-11 (@marehr)
 * [Issue](https://github.com/seqan/product_backlog/issues/60):
   * We agreed on `sequence`, `aligned_sequence`, `writable_aligned_sequence` (as public concepts)
