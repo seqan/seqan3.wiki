@@ -1,3 +1,8 @@
+### 2020-06-03 (@smehringer)
+* The alignment score type [bug report](https://github.com/seqan/seqan3/issues/1867) is rather a user fail. We will therefore restrict the score type to signed integrals to avoid this in the future. We will add a static assert.
+* The dna4 conversion [bug report](https://github.com/seqan/seqan3/issues/1864) is not a bug but a documentation fail. We do need to update the documentation (ticket)! And we need to think about our dna4 conversion-default which is currently different than the dna5 conversion considering IUPAC characters (@smehringer). Either way we should provide a cookbook example of how to provide a different conversion-table-default (the easier conversion should be part of the cookbook). [Card](https://github.com/orgs/seqan/projects/4#card-39412968)
+* on_hit executor is accepted as proposed in https://github.com/seqan/seqan3/issues/345 with a `bulk_execute`.
+
 ### 2020-05-18 (@eseiler)
 * [Card](https://github.com/orgs/seqan/projects/4#card-38419393) PPC Debug benchmark timeout:
   * We'll look into it.
