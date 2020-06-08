@@ -7,13 +7,13 @@
   * It will stay private.
   * Change return type of functions such as `query_id` to `auto` and remark that calling it without proper config is UB.
   * Change `throw` to `static_assert`.
-  * [Follow-Up Issue](https://github.com/seqan/product_backlog/issues/119)
+  * [TODO Follow-Up Issue TODO](https://github.com/seqan/product_backlog/issues/119)
 * [Card](https://github.com/orgs/seqan/projects/4#card-39682051) Alignment code on pairs:
-  * Res
+  * Open
 * [Card](https://github.com/orgs/seqan/projects/4#card-38944866) Hidden friends in configuration objects:
-  * Res
+  * Open
 * [Card](https://github.com/orgs/seqan/projects/4#card-39682770) Avoid memory reallocation on multiple invocations of `search` through caching:
-  * Res
+  * Open
 
 ### 2020-06-03 (@smehringer)
 * The alignment score type [bug report](https://github.com/seqan/seqan3/issues/1867) is rather a user fail. We will therefore restrict the score type to signed integrals to avoid this in the future. We will add a static assert.
