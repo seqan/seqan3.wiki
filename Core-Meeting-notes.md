@@ -1,8 +1,8 @@
 ### 2020-06-08 (@eseiler)
-* [Card](https://github.com/orgs/seqan/projects/4#card-39498088) `pipeable_config_element` without value:
-  * Res
+* [Issue](https://github.com/seqan/seqan3/pull/1871) `pipeable_config_element` without value:
+  * Add constructors. [Follow-Up Issue](https://github.com/seqan/product_backlog/issues/118)
 * [Card](https://github.com/orgs/seqan/projects/4#card-38949132) Iterator and sentinel naming:
-  * Res
+  * We would like `iterator` and `sentinel`, with some base class `iterator_base`.
 * [Card](https://github.com/orgs/seqan/projects/4#card-39682051) Alignment code on pairs:
   * Res
 * [Card](https://github.com/orgs/seqan/projects/4#card-38944866) Hidden friends in configuration objects:
