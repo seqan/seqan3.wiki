@@ -1,11 +1,11 @@
 ### 2020-06-08 (@eseiler)
 * [Card](https://github.com/orgs/seqan/projects/4#card-39498088) `pipeable_config_element` without value:
   * Res
-* [Card](https://github.com/orgs/seqan/projects/4#card-38949132) iterator and sentinel naming:
+* [Card](https://github.com/orgs/seqan/projects/4#card-38949132) Iterator and sentinel naming:
   * Res
-* [Card](https://github.com/orgs/seqan/projects/4#card-39682051) alignment code on pairs:
+* [Card](https://github.com/orgs/seqan/projects/4#card-39682051) Alignment code on pairs:
   * Res
-* [Card](https://github.com/orgs/seqan/projects/4#card-38944866) hidden friends in configuration objects:
+* [Card](https://github.com/orgs/seqan/projects/4#card-38944866) Hidden friends in configuration objects:
   * Res
 * [Card](https://github.com/orgs/seqan/projects/4#card-39017010) Make `empty_type` public:
   * Res
