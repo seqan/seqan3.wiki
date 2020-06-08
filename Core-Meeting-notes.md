@@ -125,7 +125,7 @@
  
 * If we want fancy testing behaviour, we will introduce our own macros. As a start `EXPECT_RANGE_EQ` will be very convenient.
 
-* `seqan3::search_result`: 
+* `seqan3::search_result` [Card](https://github.com/orgs/seqan/projects/4#card-35151286): 
   * **Names** ( for the rest we plan this if we have an actual use case) `query_id()`, `reference_id()`, `reference_begin_position()`, `index_cursor()`.
   * **Configuration**
     1. Configuration with_text_positions: `query_id()`, `reference_id()`, `reference_begin_id()`
