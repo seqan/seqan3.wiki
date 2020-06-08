@@ -1,3 +1,17 @@
+### 2020-06-08 (@eseiler)
+* [Card](https://github.com/orgs/seqan/projects/4#card-39498088) `pipeable_config_element` without value:
+  * Res
+* [Card](https://github.com/orgs/seqan/projects/4#card-38949132) iterator and sentinel naming:
+  * Res
+* [Card](https://github.com/orgs/seqan/projects/4#card-39682051) alignment code on pairs:
+  * Res
+* [Card](https://github.com/orgs/seqan/projects/4#card-38944866) hidden friends in configuration objects:
+  * Res
+* [Card](https://github.com/orgs/seqan/projects/4#card-39017010) Make `empty_type` public:
+  * Res
+* [Card](https://github.com/orgs/seqan/projects/4#card-39682770) Avoid memory reallocation on multiple invocations of `search` through caching:
+  * Res
+
 ### 2020-06-03 (@smehringer)
 * The alignment score type [bug report](https://github.com/seqan/seqan3/issues/1867) is rather a user fail. We will therefore restrict the score type to signed integrals to avoid this in the future. We will add a static assert.
 * The dna4 conversion [bug report](https://github.com/seqan/seqan3/issues/1864) is not a bug but a documentation fail. We do need to update the documentation (ticket)! And we need to think about our dna4 conversion-default which is currently different than the dna5 conversion considering IUPAC characters (@smehringer). Either way we should provide a cookbook example of how to provide a different conversion-table-default (the easier conversion should be part of the cookbook). [Card](https://github.com/orgs/seqan/projects/4#card-39412968)
