@@ -3,11 +3,12 @@
   * Add constructors. [Follow-Up Issue](https://github.com/seqan/product_backlog/issues/118)
 * [Card](https://github.com/orgs/seqan/projects/4#card-38949132) Iterator and sentinel naming:
   * We would like `iterator` and `sentinel`, with some base class `{iterator,sentinel}_base`.
+* [Card](https://github.com/orgs/seqan/projects/4#card-39017010) Make `empty_type` public:
+  * Change return type of functions such as `query_id` to `auto` and remark that calling it without proper config is UB.
+  * Change `throw` to `static_assert`.
 * [Card](https://github.com/orgs/seqan/projects/4#card-39682051) Alignment code on pairs:
   * Res
 * [Card](https://github.com/orgs/seqan/projects/4#card-38944866) Hidden friends in configuration objects:
-  * Res
-* [Card](https://github.com/orgs/seqan/projects/4#card-39017010) Make `empty_type` public:
   * Res
 * [Card](https://github.com/orgs/seqan/projects/4#card-39682770) Avoid memory reallocation on multiple invocations of `search` through caching:
   * Res
