@@ -1,3 +1,14 @@
+### 2020-06-09 (@eseiler)
+* [Card](https://github.com/orgs/seqan/projects/4#card-38944866) Hidden friends in configuration objects:
+  * `cfg.get_or(alternative)` will be a member function (hidden from user) that checks whether there is a config element in `cfg` that has the same type as an alternative.
+  * `remove`, `exists/has_element` will become hidden friends (hidden from user).
+  * If `exists/has_element` will become public it should become a unary type trait or inline bool constant instead of a static member function.
+* [Card](https://github.com/orgs/seqan/projects/4#card-39682051) Alignment code on pairs:
+  * We want this, the code should be valid.
+  * We will explore possible solutions on how to achieve this.
+* [Card](https://github.com/orgs/seqan/projects/4#card-39682770) Avoid memory reallocation on multiple invocations of `search` through caching:
+  * Open
+
 ### 2020-06-08 (@eseiler)
 * [Issue](https://github.com/seqan/seqan3/pull/1871) `pipeable_config_element` without value:
   * Add constructors. [Follow-Up Issue](https://github.com/seqan/product_backlog/issues/118)
@@ -8,12 +19,6 @@
   * Change return type of functions such as `query_id` to `auto` and remark that calling it without proper config is UB.
   * Change `throw` to `static_assert`.
   * [TODO Follow-Up Issue TODO](https://github.com/seqan/product_backlog/issues/119)
-* [Card](https://github.com/orgs/seqan/projects/4#card-39682051) Alignment code on pairs:
-  * Open
-* [Card](https://github.com/orgs/seqan/projects/4#card-38944866) Hidden friends in configuration objects:
-  * Open
-* [Card](https://github.com/orgs/seqan/projects/4#card-39682770) Avoid memory reallocation on multiple invocations of `search` through caching:
-  * Open
 
 ### 2020-06-03 (@smehringer)
 * The alignment score type [bug report](https://github.com/seqan/seqan3/issues/1867) is rather a user fail. We will therefore restrict the score type to signed integrals to avoid this in the future. We will add a static assert.
