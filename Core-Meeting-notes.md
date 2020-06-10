@@ -1,3 +1,8 @@
+### 2020-06-10 (@eseiler)
+* [Issue](https://github.com/seqan/seqan3/issues/1864) IUPAC to dna4/5 behaviour:
+  * dna4 behaviour is fine as is and we will offer a cookbook entry for using a custom alphabet that converts to `A` by default.
+  * Ask people what they would expect when converting an IUPAC character to dna5 (same behaviour as dna4 or convert to `N`?).
+
 ### 2020-06-09 (@eseiler)
 * [Card](https://github.com/orgs/seqan/projects/4#card-38944866) Hidden friends in configuration objects:
   * `cfg.get_or(alternative)` will be a member function (hidden from user) that checks whether there is a config element in `cfg` that has the same type as an alternative.
