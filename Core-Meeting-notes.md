@@ -2,11 +2,12 @@
 * [Issue](https://github.com/seqan/seqan3/issues/1864) IUPAC to dna4/5 behaviour:
   * dna4 behaviour is fine as is and we will offer a cookbook entry for using a custom alphabet that converts to `A` by default.
   * Ask people what they would expect when converting an IUPAC character to dna5 (same behaviour as dna4 or convert to `N`?).
-* [Card](https://github.com/orgs/seqan/projects/4#card-38944866) Hidden friends in configuration objects:
-  * Function object: https://godbolt.org/z/LyacmH
-    * Function objects in detail namespace, `inline constexpr` instantiation in public; either CPO or function object depending on use case (get() -> CPO, search() -> function object)
-  * Or call everything qualified everywhere
-  * Ask Hannes for his opinion / excerpt from his thesis
+* [Issue](https://github.com/seqan/product_backlog/issues/92) Hidden friends in configuration objects:
+  * Free functions as function object: https://godbolt.org/z/LyacmH
+    * Function objects in detail namespace, `inline constexpr` instantiation in public; either CPO or function object depending on use case (get() -> CPO, search() -> function object).
+    * Operators have the same problem, but an occurrence is very unlikely, thus we won't change them.
+  * Or call everything qualified everywhere.
+  * Ask Hannes for his opinion / excerpt from his thesis.
 
 ### 2020-06-09 (@eseiler)
 * [Card](https://github.com/orgs/seqan/projects/4#card-38944866) Hidden friends in configuration objects:
