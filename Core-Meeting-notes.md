@@ -3,7 +3,8 @@
   * dna4 behaviour is fine as is and we will offer a cookbook entry for using a custom alphabet that converts to `A` by default.
   * Ask people what they would expect when converting an IUPAC character to dna5 (same behaviour as dna4 or convert to `N`?).
 * [Card](https://github.com/orgs/seqan/projects/4#card-38944866) Hidden friends in configuration objects:
-  * Function object: https://godbolt.org/z/LyacmH (Implementation in detail namespace, add `inline constexpr` instantiation to public)
+  * Function object: https://godbolt.org/z/LyacmH
+    * Function objects in detail namespace, `inline constexpr` instantiation in public; either CPO or function object depending on use case (get() -> CPO, search() -> function object)
   * Or call everything qualified everywhere
   * Ask Hannes for his opinion / excerpt from his thesis
 
