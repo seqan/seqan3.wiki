@@ -22,7 +22,7 @@
 * [Issue](https://github.com/seqan/seqan3/pull/1871) `pipeable_config_element` without value:
   * Add constructors. [Follow-Up Issue](https://github.com/seqan/product_backlog/issues/118)
 * [Card](https://github.com/orgs/seqan/projects/4#card-38949132) Iterator and sentinel naming:
-  * We would like `iterator` and `sentinel`, with some base class `{iterator,sentinel}_base`.
+  * We would like `iterator` and `sentinel`, with some base class `basic_{iterator,sentinel}<const / non-const>`.
 * [Card](https://github.com/orgs/seqan/projects/4#card-39017010) Make `empty_type` public:
   * It will stay private.
   * Change return type of functions such as `query_id` to `auto` and remark that calling it without proper config is UB.
