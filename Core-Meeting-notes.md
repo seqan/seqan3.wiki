@@ -1,3 +1,10 @@
+### 2020-06-15 (@smehringer)
+* Considering issue (https://github.com/seqan/seqan3/pull/1892), we will ask some people, if they don't need the `my_bi_fm_index_cursor.to_rev_cursor()` or see an immediate use-case, otherwise throw it from the API. (we will ask Sven and Simon Gene)
+* We want a new data structure `counting_vector` that get efficiently add a `seqan3::binning_bitvector` by increasing each bin counter depending on the mask in `seqan3::binning_bitvector` (see https://github.com/seqan/product_backlog/issues/77). We also need to document that accessing the `seqan3::binning_bitvector` is currently inefficient, and feature requests are welcome if there is an actual use case.
+* The documentation of the concurrent access on the function `seqan3::interleaved_bloom_filter::bulk_contains` must be fixed (https://github.com/seqan/product_backlog/issues/78) 
+
+Make it private in the mean-time and add a new issue.
+
 ### 2020-06-10 (@eseiler)
 * [Issue](https://github.com/seqan/seqan3/issues/1864) IUPAC to dna4/5 behaviour:
   * dna4 behaviour is fine as is and we will offer a cookbook entry for using a custom alphabet that converts to `A` by default.
