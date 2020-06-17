@@ -9,7 +9,8 @@
      * calling detail functions qualified or make them function objects or named lambdas. Exceptions would be cases where we need different overloads of the same function (align_pairwise, search, ...).
      * make public APIs either CPOs or function objects.
      * prepare snippets for demonstrating the problem and the various solutions for discussion with the team.
-
+     * how to add documentation.
+     * how would compiler errors look like (function object, named lambda, qualified free function call)
 
 ### 2020-06-15 (@smehringer)
 * Considering issue (https://github.com/seqan/seqan3/pull/1892), we will ask some people, if they don't need the `my_bi_fm_index_cursor.to_rev_cursor()` or see an immediate use-case, otherwise throw it from the API. (we will ask Sven and Simon Gene)
