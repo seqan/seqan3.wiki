@@ -1,3 +1,16 @@
+### 2020-06-17 (@smehringer)
+* [bulk_contains for IBF](https://github.com/orgs/seqan/projects/4#card-37302498)
+   * static thread_local buffer inside of function has 5-10% performance regression
+   * static thread_local buffer has weird semantics if we use single thread and muliple IBF instances
+   * possible alternative: pass second buffer to the bulk_contains function. (difficult in the usage)
+   * possible alternative: require the bulk_contains feature from the IBF and get a lightweight proxy (a search agent), which offers an efficient implementation of bulk_contains.
+* [Disabling ADL](https://github.com/orgs/seqan/projects/4#card-39851804)
+   * call everything qualified
+     * calling detail functions qualified or make them function objects or named lambdas. Exceptions would be cases where we need different overloads of the same function (align_pairwise, search, ...).
+     * make public APIs either CPOs or function objects.
+     * prepare snippets for demonstrating the problem and the various solutions for discussion with the team.
+
+
 ### 2020-06-15 (@smehringer)
 * Considering issue (https://github.com/seqan/seqan3/pull/1892), we will ask some people, if they don't need the `my_bi_fm_index_cursor.to_rev_cursor()` or see an immediate use-case, otherwise throw it from the API. (we will ask Sven and Simon Gene)
 * We want a new data structure `counting_vector` that get efficiently add a `seqan3::binning_bitvector` by increasing each bin counter depending on the mask in `seqan3::binning_bitvector` (see https://github.com/seqan/product_backlog/issues/77). We also need to document that accessing the `seqan3::binning_bitvector` is currently inefficient, and feature requests are welcome if there is an actual use case.
