@@ -1,4 +1,4 @@
-### 2020-06-17 (@smehringer)
+### 2020-06-17 (@rrahn)
 * [bulk_contains for IBF](https://github.com/orgs/seqan/projects/4#card-37302498)
    * static thread_local buffer inside of function has 5-10% performance regression
    * static thread_local buffer has weird semantics if we use single thread and muliple IBF instances
