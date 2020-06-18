@@ -9,7 +9,9 @@
 * constexpr declaratio of views and view iterator ([card](https://github.com/orgs/seqan/projects/4#card-39948535))
 * C++20 iterator traits obsolete: should be considered as legacy ([card](https://github.com/orgs/seqan/projects/4#card-38950275))
 * C++20 iterator only equal comparison operator: wrap c++17 compatible operators in macro ([card](https://github.com/orgs/seqan/projects/4#card-38950459))
-* Do not implement cbegin/cend ([card](https://github.com/orgs/seqan/projects/4#card-38949900))
+* Do not implement cbegin/cend anymore ([card](https://github.com/orgs/seqan/projects/4#card-38949900))
+* Use non-type template parameter in iterator defintion for iterator and const-iterator, e.g. `basic_iterator<bool>` ([card](https://github.com/orgs/seqan/projects/4#card-38949242))
+* Use `base` member function to get the underlying base view, respectively base iterator if applicable ([card](https://github.com/orgs/seqan/projects/4#card-38949949))
 
 ### 2020-06-17 (@rrahn)
 * [bulk_contains for IBF](https://github.com/orgs/seqan/projects/4#card-37302498)
