@@ -4,11 +4,12 @@
   * Possible alternatives: creator pattern -> compressed is constructed via static method of uncompressed, primary classes -> two class instances for uncompressed and compressed that reuse the same base class ([detailed resolution](https://github.com/seqan/product_backlog/issues/36#issuecomment-645923126))
   * Actual design decision postponed (waiting for concrete use cases), putting it first in detail
 * [Disabling ADL](https://github.com/orgs/seqan/projects/4#card-39851804)
-  * Some additional proposal (see [here](https://github.com/orgs/seqan/projects/4#card-39851804))
-* calling cbegin/cend within const qualified begin/end ([resolution](https://github.com/orgs/seqan/projects/4#card-39948119))
-* constexpr declaratio of views and view iterator ([resolution](https://github.com/orgs/seqan/projects/4#card-39948535))
-* iterator traits is obsolete in c++20 and should be considered as legacy ([resolution](https://github.com/orgs/seqan/projects/4#card-38950275))
-* Define only equal-comparison operator for c++20 (otheres are deduced) and wrap c++17 compatible operators in macro ([resolution](https://github.com/orgs/seqan/projects/4#card-38950459))
+  * Some additional proposal (see [comment](https://github.com/orgs/seqan/projects/4#card-39851804))
+* calling cbegin/cend within const qualified begin/end ([card](https://github.com/orgs/seqan/projects/4#card-39948119))
+* constexpr declaratio of views and view iterator ([card](https://github.com/orgs/seqan/projects/4#card-39948535))
+* C++20 iterator traits obsolete: should be considered as legacy ([card](https://github.com/orgs/seqan/projects/4#card-38950275))
+* C++20 iterator only equal comparison operator: wrap c++17 compatible operators in macro ([card](https://github.com/orgs/seqan/projects/4#card-38950459))
+* Do not implement cbegin/cend ([card](https://github.com/orgs/seqan/projects/4#card-38949900))
 
 ### 2020-06-17 (@rrahn)
 * [bulk_contains for IBF](https://github.com/orgs/seqan/projects/4#card-37302498)
