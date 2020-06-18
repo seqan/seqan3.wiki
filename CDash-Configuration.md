@@ -35,9 +35,11 @@ Not setting these parameters results in a failed request to process the submissi
 
 #### Manually Trigger Submission Processing
 This should only be done when the status check reveals unprocessed submissions and no submissions are currently processed.
-Open in your browser: https://cdash.seqan.de/ajax/processsubmissions.php?projectid=4
+
+Open in your browser: https://cdash.seqan.de/ajax/processsubmissions.php?projectid=4 <br>
 If this failed because some handle couldn't be acquired, call https://cdash.seqan.de/ajax/processsubmissions.php?projectid=4&force=true
+
 Leave tab open until done.
 
 ### Troubleshooting
-If the monitor shows several hundred submission to be processed (`Pending Submissions`), try to clear the contents of the `backup` folder and run the submission processing as described above.
+If the monitor shows several hundred submission to be processed (`Pending Submissions`) and there is no progress, try to clear the contents of the `backup` folder and run the submission processing as described above.
