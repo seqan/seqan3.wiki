@@ -1,3 +1,10 @@
+### 2020-06-18 (@rrahn)
+* [Tecnical binning directory](https://github.com/orgs/seqan/projects/4#card-40056493)
+  * Design issues: uncompressed vs compressed construction, how to handle template parameters and type deduction
+  * Possible alternatives: creator pattern -> compressed is constructed via static method of uncompressed, primary classes -> two class instances for uncompressed and compressed that reuse the same base class.
+  * Actual design decision postponed (waiting for concrete use cases), putting it first in detail (complete resolution see ticket)
+* []()
+  * 
 ### 2020-06-17 (@rrahn)
 * [bulk_contains for IBF](https://github.com/orgs/seqan/projects/4#card-37302498)
    * static thread_local buffer inside of function has 5-10% performance regression
