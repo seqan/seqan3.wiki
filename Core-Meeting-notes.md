@@ -1,7 +1,7 @@
 ### 2020-06-18 (@rrahn)
 * [Tecnical binning directory](https://github.com/orgs/seqan/projects/4#card-40056493)
   * Design issues: uncompressed vs compressed construction, how to handle template parameters and type deduction
-  * Possible alternatives: creator pattern -> compressed is constructed via static method of uncompressed, primary classes -> two class instances for uncompressed and compressed that reuse the same base class ([detail](https://github.com/seqan/product_backlog/issues/36#issuecomment-645923126))
+  * Possible alternatives: creator pattern -> compressed is constructed via static method of uncompressed, primary classes -> two class instances for uncompressed and compressed that reuse the same base class ([detailed resolution](https://github.com/seqan/product_backlog/issues/36#issuecomment-645923126))
   * Actual design decision postponed (waiting for concrete use cases), putting it first in detail
 * []()
   * 
