@@ -15,7 +15,7 @@ Our [CDash](https://cdash.seqan.de/) gives an overview of our nightly builds as 
 ### Asynchronous Submission
 #### General
 If the submissions are handled sequential, each submission is also processed immediately. This has the advantage that no temporary files need to be stored. The main drawback is that other submitting servers have to wait until the processing is done which may lead to timeouts. <br>
-When parallel submissions are enabled, the submitted `XML` files are stored under the `backup` directory and are processed independently of the submission process - submitters don't have to wait until the previous submission is processed.
+When parallel submissions are enabled, the submitted `XML` files are stored under the `backup` directory and are processed independently of the submission process - submitters don't have to wait until the previous submission is processed. <br>
 To do so, CDash has to send a `curl` request to itself in order to trigger submission processing; this will require some configuration on our part.
 
 #### Check Status
@@ -38,8 +38,9 @@ Not setting these parameters results in a failed request to process the submissi
 #### Manually Trigger Submission Processing
 This should only be done when the status check reveals unprocessed submissions and no submissions are currently processed.
 
-Open in your browser: https://cdash.seqan.de/ajax/processsubmissions.php?projectid=4 <br>
-If this failed because some handle couldn't be acquired, call https://cdash.seqan.de/ajax/processsubmissions.php?projectid=4&force=true
+<details><summary>Open in your browser (click to reveal)</summary> https://cdash.seqan.de/ajax/processsubmissions.php?projectid=4 </details>
+
+ <details><summary>If this failed because some handle couldn't be acquired, call (click to reveal)</summary> https://cdash.seqan.de/ajax/processsubmissions.php?projectid=4&force=true </details>
 
 Leave tab open until done.
 
