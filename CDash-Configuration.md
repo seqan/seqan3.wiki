@@ -20,8 +20,8 @@ You can check the status at https://cdash.seqan.de/monitor.php after logging int
 `$CDASH_ASYNCHRONOUS_SUBMISSION = true;` enables parallel submission.<br>
 `$CDASH_ASYNC_WORKERS = 1;`, even though we use MySQL, which should support parallel access, setting this to anything higher than `1` results in stalled processing.
 
-If the submissions are handled sequential, each submission is processed immediately. This has the advantage that nothing needs to be stored. The main drawback is that other submitting servers have to wait until the processing is done which may lead to timeouts.
-When parallel submissions are enabled, the submitted `XML` files are stored under the `backup` directory and are processed independent of the submission process.
+If the submissions are handled sequential, each submission is also processed immediately. This has the advantage that no temporary files need to be stored. The main drawback is that other submitting servers have to wait until the processing is done which may lead to timeouts.
+When parallel submissions are enabled, the submitted `XML` files are stored under the `backup` directory and are processed independently of the submission process.
 To do so, CDash has to send a `curl` request to itself in order to trigger submission processing.
 This requires the config to expose following carefully chosen [parameters](https://public.kitware.com/pipermail/cdash/2014-May/001453.html):
 ```
