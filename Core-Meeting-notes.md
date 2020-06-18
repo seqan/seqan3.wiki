@@ -6,7 +6,7 @@
 * [Disabling ADL](https://github.com/orgs/seqan/projects/4#card-39851804)
   * Some additional proposal (see [comment](https://github.com/orgs/seqan/projects/4#card-39851804))
 * calling cbegin/cend within const qualified begin/end ([card](https://github.com/orgs/seqan/projects/4#card-39948119))
-* constexpr declaratio of views and view iterator ([card](https://github.com/orgs/seqan/projects/4#card-39948535))
+* constexpr declaration of views and view iterator ([card](https://github.com/orgs/seqan/projects/4#card-39948535))
 * C++20 iterator traits obsolete: should be considered as legacy ([card](https://github.com/orgs/seqan/projects/4#card-38950275))
 * C++20 iterator only equal comparison operator: wrap c++17 compatible operators in macro ([card](https://github.com/orgs/seqan/projects/4#card-38950459))
 * Do not implement cbegin/cend anymore ([card](https://github.com/orgs/seqan/projects/4#card-38949900))
