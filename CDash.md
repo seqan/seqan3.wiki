@@ -22,8 +22,8 @@ To do so, CDash has to send a `curl` request to itself in order to trigger submi
 You can check the status at https://cdash.seqan.de/monitor.php after logging into your CDash account.
 
 #### Needed Configuration Parameters
-`$CDASH_ASYNCHRONOUS_SUBMISSION = true;` enables parallel submission.<br>
-`$CDASH_ASYNC_WORKERS = 1;`, even though we use MySQL, which should support parallel access, setting this to anything higher than `1` results in stalled processing.
+`$CDASH_ASYNCHRONOUS_SUBMISSION = true;` - Enables parallel submission.<br>
+`$CDASH_ASYNC_WORKERS = 1;` - Even though we use MySQL, which should support parallel access, setting this to anything higher than `1` results in stalled processing.
 
 We also need these carefully chosen [parameters](https://public.kitware.com/pipermail/cdash/2014-May/001453.html):
 ```
@@ -38,11 +38,11 @@ Not setting these parameters results in a failed request to process the submissi
 #### Manually Trigger Submission Processing
 This should only be done when the status check reveals unprocessed submissions and no submissions are currently processed.
 
-<details><summary>Open in your browser (click to reveal)</summary>
-<a href="https://cdash.seqan.de/ajax/processsubmissions.php?projectid=4" target="_blank">https://cdash.seqan.de/ajax/processsubmissions.php?projectid=4</a></details>
+<details><summary>Open in your browser (click to reveal)</summary> <br>
+<a href="https://cdash.seqan.de/ajax/processsubmissions.php?projectid=4" target="_blank">https://cdash.seqan.de/ajax/processsubmissions.php?projectid=4</a><br> </details>
 
- <details><summary>If this failed because some handle couldn't be acquired, call (click to reveal)</summary> 
-<a href="https://cdash.seqan.de/ajax/processsubmissions.php?projectid=4&force=true " target="_blank">https://cdash.seqan.de/ajax/processsubmissions.php?projectid=4&force=true </a></details>
+ <details><summary>If this failed because some handle couldn't be acquired, call (click to reveal)</summary> <br>
+<a href="https://cdash.seqan.de/ajax/processsubmissions.php?projectid=4&force=true " target="_blank">https://cdash.seqan.de/ajax/processsubmissions.php?projectid=4&force=true </a><br> </details>
 
 Leave tab open until done.
 
