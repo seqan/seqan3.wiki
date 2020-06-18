@@ -3,8 +3,8 @@
   * Design issues: uncompressed vs compressed construction, how to handle template parameters and type deduction
   * Possible alternatives: creator pattern -> compressed is constructed via static method of uncompressed, primary classes -> two class instances for uncompressed and compressed that reuse the same base class ([detailed resolution](https://github.com/seqan/product_backlog/issues/36#issuecomment-645923126))
   * Actual design decision postponed (waiting for concrete use cases), putting it first in detail
-* []()
-  * 
+* [ADL Design](https://github.com/orgs/seqan/projects/4#card-39851804)
+  * Some additional proposale (see [here](https://github.com/orgs/seqan/projects/4#card-39851804))
 ### 2020-06-17 (@rrahn)
 * [bulk_contains for IBF](https://github.com/orgs/seqan/projects/4#card-37302498)
    * static thread_local buffer inside of function has 5-10% performance regression
@@ -18,6 +18,7 @@
      * prepare snippets for demonstrating the problem and the various solutions for discussion with the team.
      * how to add documentation.
      * how would compiler errors look like (function object, named lambda, qualified free function call)
+     * [resolution](https://github.com/orgs/seqan/projects/4#card-39851804)
 
 ### 2020-06-15 (@smehringer)
 * Considering issue (https://github.com/seqan/seqan3/pull/1892), we will ask some people, if they don't need the `my_bi_fm_index_cursor.to_rev_cursor()` or see an immediate use-case, otherwise throw it from the API. (we will ask Sven and Simon Gene)
