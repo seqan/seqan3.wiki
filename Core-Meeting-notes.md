@@ -4,13 +4,17 @@
   * Possible alternatives: creator pattern -> compressed is constructed via static method of uncompressed, primary classes -> two class instances for uncompressed and compressed that reuse the same base class ([detailed resolution](https://github.com/seqan/product_backlog/issues/36#issuecomment-645923126))
   * Actual design decision postponed (waiting for concrete use cases), putting it first in detail
 * [Disabling ADL](https://github.com/orgs/seqan/projects/4#card-39851804)
-  * Some additional proposale (see [here](https://github.com/orgs/seqan/projects/4#card-39851804))
+  * Some additional proposal (see [here](https://github.com/orgs/seqan/projects/4#card-39851804))
+* calling cbegin/cend within const qualified begin/end ([resolution](https://github.com/orgs/seqan/projects/4#card-39948119))
+* constexpr declaratio of views and view iterator ([resolution](https://github.com/orgs/seqan/projects/4#card-39948535))
+
 ### 2020-06-17 (@rrahn)
 * [bulk_contains for IBF](https://github.com/orgs/seqan/projects/4#card-37302498)
    * static thread_local buffer inside of function has 5-10% performance regression
    * static thread_local buffer has weird semantics if we use single thread and muliple IBF instances
    * possible alternative: pass second buffer to the bulk_contains function. (difficult in the usage)
    * possible alternative: require the bulk_contains feature from the IBF and get a lightweight proxy (a search agent), which offers an efficient implementation of bulk_contains.
+
 * [Disabling ADL](https://github.com/orgs/seqan/projects/4#card-39851804)
    * call everything qualified
      * calling detail functions qualified or make them function objects or named lambdas. Exceptions would be cases where we need different overloads of the same function (align_pairwise, search, ...).
