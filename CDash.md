@@ -1,7 +1,7 @@
 ## General
 Our [CDash](https://cdash.seqan.de/) gives an overview of our nightly builds as well as all continuous integration test run by Jenkins.
 
-## Configuration
+## HowTo
 ### File Locations
 
 | What                                       | Location                                                                               |
