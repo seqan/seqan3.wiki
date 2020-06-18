@@ -38,9 +38,11 @@ Not setting these parameters results in a failed request to process the submissi
 #### Manually Trigger Submission Processing
 This should only be done when the status check reveals unprocessed submissions and no submissions are currently processed.
 
-<details><summary>Open in your browser (click to reveal)</summary> https://cdash.seqan.de/ajax/processsubmissions.php?projectid=4 </details>
+<details><summary>Open in your browser (click to reveal)</summary>
+<a href="https://cdash.seqan.de/ajax/processsubmissions.php?projectid=4" target="_blank">https://cdash.seqan.de/ajax/processsubmissions.php?projectid=4</a></details>
 
- <details><summary>If this failed because some handle couldn't be acquired, call (click to reveal)</summary> https://cdash.seqan.de/ajax/processsubmissions.php?projectid=4&force=true </details>
+ <details><summary>If this failed because some handle couldn't be acquired, call (click to reveal)</summary> 
+<a href="https://cdash.seqan.de/ajax/processsubmissions.php?projectid=4&force=true " target="_blank">https://cdash.seqan.de/ajax/processsubmissions.php?projectid=4&force=true </a></details>
 
 Leave tab open until done.
 
