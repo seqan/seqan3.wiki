@@ -22,8 +22,8 @@ To do so, CDash has to send a `curl` request to itself in order to trigger submi
 You can check the status at https://cdash.seqan.de/monitor.php after logging into your CDash account.
 
 #### Needed Configuration Parameters
-`$CDASH_ASYNCHRONOUS_SUBMISSION = true;` - Enables parallel submission.<br>
-`$CDASH_ASYNC_WORKERS = 1;` - Even though we use MySQL, which should support parallel access, setting this to anything higher than `1` results in stalled processing.
+`$CDASH_ASYNCHRONOUS_SUBMISSION = true;` Enables parallel submission.<br>
+`$CDASH_ASYNC_WORKERS = 1;` Even though we use MySQL, which should support parallel access, setting this to anything higher than `1` results in stalled processing.
 
 We also need these carefully chosen [parameters](https://public.kitware.com/pipermail/cdash/2014-May/001453.html):
 ```
