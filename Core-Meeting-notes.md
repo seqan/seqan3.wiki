@@ -8,6 +8,7 @@
 * calling cbegin/cend within const qualified begin/end ([resolution](https://github.com/orgs/seqan/projects/4#card-39948119))
 * constexpr declaratio of views and view iterator ([resolution](https://github.com/orgs/seqan/projects/4#card-39948535))
 * iterator traits is obsolete in c++20 and should be considered as legacy ([resolution](https://github.com/orgs/seqan/projects/4#card-38950275))
+* Define only equal-comparison operator for c++20 (otheres are deduced) and wrap c++17 compatible operators in macro ([resolution](https://github.com/orgs/seqan/projects/4#card-38950459))
 
 ### 2020-06-17 (@rrahn)
 * [bulk_contains for IBF](https://github.com/orgs/seqan/projects/4#card-37302498)
