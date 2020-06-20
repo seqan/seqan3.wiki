@@ -138,7 +138,7 @@ function pdo_query($query, $link_identifier = null, $log_error = true)
     }
 }
 ```
-If you cannot edit the file, you may be able to move it, copy it and edit the copy. **Don't forget to revert the changes after you are done.**
+If you cannot edit the file, you may be able to move it, copy it and edit the copy.<br>**Don't forget to revert the changes after you are done.**<br>
 After changing `pdo_query`, you can execute `Cleanup CDash` as described in the previous section. After a while all sent SQL queries will be printed at the top of the screen.
 </details>
 
