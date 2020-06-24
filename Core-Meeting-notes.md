@@ -1,6 +1,7 @@
 ### 2020-06-24 (@marehr)
 * We had an open discussion about `to_rev_cursor()` ([Former Resolution](https://github.com/seqan/seqan3/pull/1892#issuecomment-644029754)) where we wanted to wait for (external) input. We decided to remove `to_fwd_cursor` and `to_rev_cursor` ([Card](https://github.com/orgs/seqan/projects/4#card-40657391), updated [Resolution](https://github.com/seqan/seqan3/pull/1892#issuecomment-644029754)).
 * `seqan3::align_cfg::parallel` (and search too) should warn (= exception) a user if no `thread_count` was set before alignment computation when the configuration entries are validated (See [Resolution](https://github.com/seqan/seqan3/pull/1917#issuecomment-648771841))
+* Name `interleaved_bloom_filter.agent` -> `membership_agent` [Resolution](https://github.com/seqan/product_backlog/issues/78#issuecomment-648802924).
 
 ### 2020-06-18 (@rrahn)
 * [Tecnical binning directory](https://github.com/orgs/seqan/projects/4#card-40056493)
