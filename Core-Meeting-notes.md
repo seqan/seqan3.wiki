@@ -1,5 +1,5 @@
 ### 2020-06-24 (@marehr)
-* We had an open discussion about `to_rev_cursor()` ([Former Resolution](https://github.com/seqan/seqan3/pull/1892#issuecomment-644029754)) where we wanted to wait for (external) input. We decided to remove `to_fwd_cursor` and `to_rev_cursor`.
+* We had an open discussion about `to_rev_cursor()` ([Former Resolution](https://github.com/seqan/seqan3/pull/1892#issuecomment-644029754)) where we wanted to wait for (external) input. We decided to remove `to_fwd_cursor` and `to_rev_cursor` (updated [Resolution](https://github.com/seqan/seqan3/pull/1892#issuecomment-644029754)).
 
 ### 2020-06-18 (@rrahn)
 * [Tecnical binning directory](https://github.com/orgs/seqan/projects/4#card-40056493)
