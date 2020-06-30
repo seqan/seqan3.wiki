@@ -1,3 +1,11 @@
+### 2020-06-30 (@eseiler)
+* [Card](https://github.com/orgs/seqan/projects/4#card-40807509) free end gaps:
+  * Naming works as intended, https://godbolt.org/z/kMn_z_
+* [Card](https://github.com/seqan/seqan3/issues/1595) LLVM charconv:
+  * Check licence compatibility Apache 2 and BSD 3
+* [Card](https://github.com/orgs/seqan/projects/4#card-40996800) dna4 conversion:
+  * Feedback Sara: dna4 is good, dna5 not sure, consistency is probably better
+
 ### 2020-06-24 (@marehr)
 * We had an open discussion about `to_rev_cursor()` ([Former Resolution](https://github.com/seqan/seqan3/pull/1892#issuecomment-644029754)) where we wanted to wait for (external) input. We decided to remove `to_fwd_cursor` and `to_rev_cursor` ([Card](https://github.com/orgs/seqan/projects/4#card-40657391), updated [Resolution](https://github.com/seqan/seqan3/pull/1892#issuecomment-644029754)).
 * `seqan3::align_cfg::parallel` (and search too) should warn (= exception) a user if no `thread_count` was set before alignment computation when the configuration entries are validated (See [Resolution](https://github.com/seqan/seqan3/pull/1917#issuecomment-648771841))
@@ -16,7 +24,7 @@
 * C++20 iterator traits obsolete: should be considered as legacy ([card](https://github.com/orgs/seqan/projects/4#card-38950275))
 * C++20 iterator only equal comparison operator: wrap c++17 compatible operators in macro ([card](https://github.com/orgs/seqan/projects/4#card-38950459))
 * Do not implement cbegin/cend anymore ([card](https://github.com/orgs/seqan/projects/4#card-38949900))
-* Use non-type template parameter in iterator defintion for iterator and const-iterator, e.g. `basic_iterator<bool>` ([card](https://github.com/orgs/seqan/projects/4#card-38949242))
+* Use non-type template parameter in iterator definition for iterator and const-iterator, e.g. `basic_iterator<bool>` ([card](https://github.com/orgs/seqan/projects/4#card-38949242))
 * Use `base` member function to get the underlying base view, respectively base iterator if applicable ([card](https://github.com/orgs/seqan/projects/4#card-38949949))
 
 ### 2020-06-17 (@rrahn)
@@ -98,7 +106,7 @@ Make it private in the mean-time and add a new issue.
   * We agreed on `sequence`, `aligned_sequence`, `writable_aligned_sequence` (as public concepts)
   * We agreed to implement a private `detail::pairwise_alignment` (uses the `pair_like` concept) concept.
 * [Issue](https://github.com/seqan/product_backlog/issues/63) `debug_stream` was green lit to move to the next stage: prototype a solution for the described issues in a team of @marehr, core-team and non-core-team member; 
-* [Card](https://github.com/orgs/seqan/projects/4#card-37527450) Should every public type be `debug-streamable`? No. Not a blocker for PRs unless it is required. Can be added if needed or requrested on demand
+* [Card](https://github.com/orgs/seqan/projects/4#card-37527450) Should every public type be `debug-streamable`? No. Not a blocker for PRs unless it is required. Can be added if needed or requested on demand
 
 ### 2020-05-07 (@rrahn)
 * [Card](https://github.com/orgs/seqan/projects/4#card-37106789): technical binning directory
@@ -121,7 +129,7 @@ Make it private in the mean-time and add a new issue.
 ### 2020-04-27 (@smehringer)
 
 * Config discussion (see https://github.com/seqan/seqan3/issues/1580): 
-  * The members of the selectors will be called: `selection` but it won't be publicicly exposed but you can assign to  the selector directly. 
+  * The members of the selectors will be called: `selection` but it won't be publicly exposed but you can assign to  the selector directly. 
   * The name of class types for tags will be suffixed with `_tag` (e.g. `seqan3::align_cfg::vectorise` -> `class       seqan3::align_cfg::vectorise_tag{};`)name required/optional values? Default values of configs?
   * some public member names, see issue.
   * selectors: can be default initialized (variant is valueless) and can be set later; The algorithm handles the valueless state by either throwing an exception (required configs) or by setting a meaningful default (optional configs).
