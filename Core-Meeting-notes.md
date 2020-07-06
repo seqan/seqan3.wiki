@@ -1,3 +1,9 @@
+### 2020-07-06 (@smehringer)
+* We will start the MSA Project by trying to implement the interface and having seqan2 in the back doing all the work.
+* We will remove `method_global` from `seqan3::align_cfg::edit` in https://github.com/seqan/seqan3/pull/1938 and rename it to `seqan3::align_cfg::edit_scheme` ([Card](https://github.com/orgs/seqan/projects/4#card-41212508)).
+* For now we will not introduce shortcuts for the free end gaps configuration ([PR](https://github.com/seqan/seqan3/pull/1938), [Card](https://github.com/orgs/seqan/projects/4#card-41212193))
+
+
 ### 2020-06-30 (@eseiler)
 * [Card](https://github.com/orgs/seqan/projects/4#card-40807509) free end gaps:
   * Naming works as intended, https://godbolt.org/z/kMn_z_
