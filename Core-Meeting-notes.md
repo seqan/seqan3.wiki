@@ -1,3 +1,16 @@
+### 2020-07-13 (@rrahn)
+* [view persist](https://github.com/orgs/seqan/projects/4#card-41487782)
+  * Design issue: This is not a standard conform view anymore since it does not guarantee constant time destruction.
+  * Put it first into detail and declare public API deprecated.
+  * Make a changelog entry that this is deprecated and will be removed.
+  * Make deep const-ness in begin and end.
+  * On the long-term remove it completely. No one should use it anymore.
+* [file validator compression extension](https://github.com/orgs/seqan/projects/4#card-41756396)
+  * Generate a list of file extensions from the file formats that include the compression formats.
+  * Add a utility function that combines the compression formats with the file format extensions.
+  * Pass in the list of extensions to the file validator.
+  * For bam format we can explicitly omit the combination with other compression formats. 
+
 ### 2020-07-06 (@smehringer)
 * We will start the MSA Project by trying to implement the interface and having seqan2 in the back doing all the work.
 * We will remove `method_global` from `seqan3::align_cfg::edit` in https://github.com/seqan/seqan3/pull/1938 and rename it to `seqan3::align_cfg::edit_scheme` ([Card](https://github.com/orgs/seqan/projects/4#card-41212508)).
