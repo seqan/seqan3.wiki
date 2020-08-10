@@ -1,3 +1,15 @@
+### 2020-08-10 (@eseiler)
+* [static code analysis](https://github.com/seqan/product_backlog/issues/187)
+  * Try it out.
+  * Don't invest much time.
+* [search outparam](https://github.com/seqan/seqan3/pull/1991)
+  * evaluate proposals
+  * after release
+* [sequence generator](https://github.com/seqan/product_backlog/issues/12)
+  * @rrahn and @marehr will decide
+* [release](https://github.com/seqan/seqan3/issues/2001)
+  * 
+
 ### 2020-07-13 (@rrahn)
 * [view persist](https://github.com/orgs/seqan/projects/4#card-41487782)
   * Design issue: This is not a standard conform view anymore since it does not guarantee constant time destruction.
