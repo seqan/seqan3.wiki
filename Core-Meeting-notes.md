@@ -8,7 +8,7 @@
 * [sequence generator](https://github.com/seqan/product_backlog/issues/12)
   * @rrahn and @marehr will decide
 * [release](https://github.com/seqan/seqan3/issues/2001)
-  * 
+  * do a release branch
 
 ### 2020-07-13 (@rrahn)
 * [view persist](https://github.com/orgs/seqan/projects/4#card-41487782)
