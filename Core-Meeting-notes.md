@@ -12,11 +12,11 @@
 
 ### 2020-07-13 (@rrahn)
 * [view persist](https://github.com/orgs/seqan/projects/4#card-41487782)
-  * Design issue: This is not a standard conform view anymore since it does not guarantee constant time destruction.
+  * Design issue: This is not a standard conform view any more since it does not guarantee constant time destruction.
   * Put it first into detail and declare public API deprecated.
   * Make a changelog entry that this is deprecated and will be removed.
   * Make deep const-ness in begin and end.
-  * On the long-term remove it completely. No one should use it anymore.
+  * On the long-term remove it completely. No one should use it any more.
 * [file validator compression extension](https://github.com/orgs/seqan/projects/4#card-41756396)
   * Generate a list of file extensions from the file formats that include the compression formats.
   * Add a utility function that combines the compression formats with the file format extensions.
@@ -44,7 +44,7 @@
 * Rename `seqan3::views::trim` to `::trim_quality`. [Card](https://github.com/orgs/seqan/projects/4#card-39089650)
 
 ### 2020-06-18 (@rrahn)
-* [Tecnical binning directory](https://github.com/orgs/seqan/projects/4#card-40056493)
+* [Technical binning directory](https://github.com/orgs/seqan/projects/4#card-40056493)
   * Design issues: uncompressed vs compressed construction, how to handle template parameters and type deduction
   * Possible alternatives: creator pattern -> compressed is constructed via static method of uncompressed, primary classes -> two class instances for uncompressed and compressed that reuse the same base class ([detailed resolution](https://github.com/seqan/product_backlog/issues/36#issuecomment-645923126))
   * Actual design decision postponed (waiting for concrete use cases), putting it first in detail
@@ -54,14 +54,14 @@
 * constexpr declaration of views and view iterator ([card](https://github.com/orgs/seqan/projects/4#card-39948535))
 * C++20 iterator traits obsolete: should be considered as legacy ([card](https://github.com/orgs/seqan/projects/4#card-38950275))
 * C++20 iterator only equal comparison operator: wrap c++17 compatible operators in macro ([card](https://github.com/orgs/seqan/projects/4#card-38950459))
-* Do not implement cbegin/cend anymore ([card](https://github.com/orgs/seqan/projects/4#card-38949900))
+* Do not implement cbegin/cend any more ([card](https://github.com/orgs/seqan/projects/4#card-38949900))
 * Use non-type template parameter in iterator definition for iterator and const-iterator, e.g. `basic_iterator<bool>` ([card](https://github.com/orgs/seqan/projects/4#card-38949242))
 * Use `base` member function to get the underlying base view, respectively base iterator if applicable ([card](https://github.com/orgs/seqan/projects/4#card-38949949))
 
 ### 2020-06-17 (@rrahn)
 * [bulk_contains for IBF](https://github.com/orgs/seqan/projects/4#card-37302498)
    * static thread_local buffer inside of function has 5-10% performance regression
-   * static thread_local buffer has weird semantics if we use single thread and muliple IBF instances
+   * static thread_local buffer has weird semantics if we use single thread and multiple IBF instances
    * possible alternative: pass second buffer to the bulk_contains function. (difficult in the usage)
    * possible alternative: require the bulk_contains feature from the IBF and get a lightweight proxy (a search agent), which offers an efficient implementation of bulk_contains.
 
