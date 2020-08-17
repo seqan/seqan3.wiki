@@ -1,3 +1,9 @@
+### 2020-08-17 (@marehr)
+* We need a new version of an XML of cppreference.com for our Doxygen. ([Card](https://github.com/orgs/seqan/projects/4#card-43747056))
+* We decided to use GithubCI and @eseiler does a PR against `release-3.0.2` branch. ([Card](https://github.com/orgs/seqan/projects/4#card-43713237))
+* Rename the `scoring_scheme` concept to `scoring_scheme_for`. ([Card](https://github.com/orgs/seqan/projects/4#card-43651182))
+* We want to integrate the Waterman-Eggert algorithm, but we haven't settled on a design, yet. ([Card](https://github.com/orgs/seqan/projects/4#card-43381189))
+
 ### 2020-08-10 (@eseiler)
 * [static code analysis](https://github.com/seqan/product_backlog/issues/187)
   * Try it out.
