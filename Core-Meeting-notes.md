@@ -1,3 +1,18 @@
+### 2020-08-24 (@eseiler)
+* [State of MSA](https://github.com/seqan/seqan3/pull/1990)
+  * Svenja presented the current state of the MSA implementation.
+  * Return type should be generic ("function returns auto and has begin/end") - return `alignment_result_type`.
+  * We did not come to a conclusion on whether we should rewrite the functions in SeqAn3 with SeqAn3 or SeqAn2 data structures.
+  * E.g. neighbour joining: SeqAn3-ise the SeqAn2 code or already adapt interface, data structures, etc...
+  * Main discussion point: Do interface changes / data structures already in the beginning or in the end?
+* [Waterman-Eggert](https://github.com/orgs/seqan/projects/4#card-43381189)
+  * Can the algorithm go into the kernel?
+  * But it might just be a special traceback, in this case it should be possible.
+  * We will ask @rrahn.
+* [FM index cursor](https://github.com/seqan/seqan3/issues/2061)
+  * Add getter.
+  * Do not add ordering.
+
 ### 2020-08-17 (@marehr)
 * We need a new version of an XML of cppreference.com for our Doxygen. ([Card](https://github.com/orgs/seqan/projects/4#card-43747056))
 * We decided to use GithubCI and @eseiler does a PR against `release-3.0.2` branch. ([Card](https://github.com/orgs/seqan/projects/4#card-43713237))
