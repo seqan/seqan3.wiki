@@ -6,8 +6,8 @@
   * Do it as an enum (is_set_by_user, is_set_by_cmd, default). Check if implicit conversion to from `int` to `bool` works for `enum class`.
   * `parser.option_is_set` or ->`parser.is_option_set`<-?
 * [Testing deprecated code](https://github.com/orgs/seqan/projects/4#card-44335094)
-  * Unit test: pragma push, ignore, pop - both hpp and cpp
-  * Header should complain
+  * Unit test: pragma push, ignore, pop - both hpp and cpp.
+  * Header test should complain.
 * [Hierarchical caching](https://github.com/orgs/seqan/projects/4#card-44592798)
   * Yes, please.
 
