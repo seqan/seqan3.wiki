@@ -14,6 +14,10 @@
   * Either we return a node or the three things individually.
   * We will do individual getters since the cursor is actually an abstraction of the node.
   * Public getters. Maybe call `depth` `pattern_length`.
+* [Nightlies for workarounds](https://github.com/orgs/seqan/projects/4#card-44411110)
+  * Before release: Keep workarounds for last two minor versions.
+  * But only officially support last minor version.
+  * Rather test library for major distributions.
 
 ### 2020-08-24 (@eseiler)
 * [State of MSA](https://github.com/seqan/seqan3/pull/1990)
