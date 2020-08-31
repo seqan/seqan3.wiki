@@ -10,6 +10,10 @@
   * Header test should complain.
 * [Hierarchical caching](https://github.com/orgs/seqan/projects/4#card-44592798)
   * Yes, please.
+* [Node access](https://github.com/seqan/seqan3/issues/2061)
+  * Either we return a node or the three things individually.
+  * We will do individual getters since the cursor is actually an abstraction of the node.
+  * Public getters. Maybe call `depth` `pattern_length`.
 
 ### 2020-08-24 (@eseiler)
 * [State of MSA](https://github.com/seqan/seqan3/pull/1990)
