@@ -1,3 +1,14 @@
+### 2020-08-31 (@eseiler)
+* [Names for file open options](https://github.com/seqan/seqan3/pull/2009)
+  * We agreed on a naming. (See PR)
+  * Maybe we can remove the template from the validator -> options can be part of the validator.
+* [Check if option was set](https://github.com/seqan/seqan3/pull/1859)
+  * Do it as an enum (is_set_by_user, is_set_by_cmd, default). Check if implicit conversion to from `int` to `bool` works for `enum class`.
+  * `parser.option_is_set` or ->`parser.is_option_set`<-?
+* [Testing deprecated code](https://github.com/orgs/seqan/projects/4#card-44335094)
+
+
+
 ### 2020-08-24 (@eseiler)
 * [State of MSA](https://github.com/seqan/seqan3/pull/1990)
   * Svenja presented the current state of the MSA implementation.
