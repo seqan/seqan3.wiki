@@ -1,3 +1,12 @@
+### 2020-09-09 (@smehringer)
+* [member types of our configs](https://github.com/seqan/product_backlog/issues/202)
+  The ctors have strong types for expressiveness but the member variables of the config (if not a std::variant) can have the normal types since the naming of the member variable already avoid ambiguities.
+* [output_validator](https://github.com/seqan/seqan3/pull/2009)
+  The output validator should remain default constructible. The default for the `seqan3::file_output_open_mode` therefore was set to `create_new` (warn if file already exists).
+* [Node access of the fm_index cursor](https://github.com/seqan/seqan3/pull/2076)
+  The cursor will get a member function `suffix_array_interval()` which returns a struct `seqan3::suffix_array_interval`. The members are still a half open interval `begin_position` and `end_position`. @eseiler will tests if this is possible and will always lead to valid intervals.
+
+
 ### 2020-08-31 (@eseiler)
 * [Names for file open options](https://github.com/seqan/seqan3/pull/2009)
   * We agreed on a naming. (See PR)
