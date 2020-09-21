@@ -1,3 +1,16 @@
+### 2020-09-21 (@rrahn)
+* [CDash 3.0.0](https://github.com/orgs/seqan/projects/4#card-45572793)
+  * We will upgrade the CDASH to te newest version
+  * Check with the IT how to proceed
+* [Compiler Workarounds](https://github.com/orgs/seqan/projects/4#card-44603056)
+  * We will keep the compiler workarounds and do not limit them to a specific compiler version
+  * Before the release, the workarounds are checked again with the new compiler versions and if they are ok we can remove them for the newer compiler versions
+  * Reason: users can use SeqAn with newer compilers even if it does not fix the workaround.
+* [C++ bits header](https://github.com/orgs/seqan/projects/4#card-44822942)
+  * The STL has added bit support for C++20
+  * We adapt our functions to the ones of the standard
+  * Some regressions need to be fixed upstream with gcc
+
 ### 2020-09-09 (@smehringer)
 * [member types of our configs](https://github.com/seqan/product_backlog/issues/202)
   The ctors have strong types for expressiveness but the member variables of the config (if not a std::variant) can have the normal types since the naming of the member variable already avoid ambiguities.
