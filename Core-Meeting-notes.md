@@ -6,7 +6,7 @@
   * We will keep the compiler workarounds and do not limit them to a specific compiler version
   * Before the release, the workarounds are checked again with the new compiler versions and if they are ok we can remove them for the newer compiler versions
   * Reason: users can use SeqAn with newer compilers even if it does not fix the workaround.
-* [C++ bits header](https://github.com/orgs/seqan/projects/4#card-44822942)
+* [C++-20 bits header](https://github.com/orgs/seqan/projects/4#card-44822942)
   * The STL has added bit support for C++20
   * We adapt our functions to the ones of the standard
   * Some regressions need to be fixed upstream with gcc
