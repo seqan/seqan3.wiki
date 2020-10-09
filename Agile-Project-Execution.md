@@ -43,7 +43,7 @@ The "As a [role] I want [feature] so that [reason]." pattern can be used to focu
 One approach would be to make the researcher a role and describe the feature from this perspective. 
 
 Another approach would be to use a different template: `[action] the [result] [by|for|of|to] a(n) [object]`
-So it could be something like: `Research|Investigate a better algorithm to get a bin division with a smaller effective text ratio then using naive bin division.` 
+So it could be something like: `Research|Investigate a better algorithm to get a bin division with a smaller effective text ratio than using naive bin division.` 
 
 This still can be broken further down into stories and put into the global scope of the other stories and features.
 
@@ -58,10 +58,26 @@ A story adds another level of refinement. If you will, you can call a feature/ep
 * S - Sizeable: User stories shouldn't be too big or too small. 
 * T - Testable: User stories must be testable in order to ensure that development is complete and has been done correctly. 
 
-While it is still valid to apply either template: `As a [...] I want [...] such that [...].` or `action result object`, I have seen examples where there was no strict format for this level of requirement description. I believe that this is easier for us in our project structure at the moment since the general information are already conveyed through the associated feature/epic. That of course does not mean that there can't be a single self-contained story without an epic. But then the information should be clear on that. As I said, the differences between feature/epic and story are subtle, but nonetheless they describe different states of requirements and thus different times in the project planning. 
+While it is still valid to apply either template: `As a [...] I want [...] such that [...].` or `action result object`, I have seen examples where there was no strict format for this level of requirement description. I believe that this is easier for us in our project structure at the moment since the general information are already conveyed through the associated feature/epic. That of course does not mean that there cannot be a single self-contained story without an epic. But then the information should be clear on that. As I said, the differences between feature/epic and story are subtle, but nonetheless they describe different states of requirements and thus different times in the project planning. 
 
 So I guess something like `Compute a multiple sequence alignment for genomic sequences and break them into bins by the biggest overlaps.` (sorry if not accurate) could be a story for the above mentioned feature. 
 On these kind of stories we can note the acceptance criteria which will make up the definition of done. So when all acceptance criteria are fulfilled, this story is done. The story should (if possible and something we should strive for) be of a size such that the team can develop it in one iteration after they defined all tasks to implement and test that story. There are several techniques to split a story into smaller ones. But this will come later. There might also be stories that are pure research tasks. These can still be reflected in the project planning part but might not necessarily be constrained to be done in one iteration. Maybe they provide valuable insight for stories that follow this research iteration, maybe more research must be done. Let's see. :D
+
+### The life cycle of a feature/epic
+
+The following description can be applied to every feature for any project.
+
+1. Start with a feature description using `As a [role] I want [feature] so that [reason]` or using `[action] the [result] [by|for|of|to] a(n) [object]` (see above for which information should be conveyed).
+2. Request your feature for the next release. The feature will then be listed in the triage pipeline of the management board.
+3. In the `release triage` pipeline the core team will analyse the feature (maybe together with the respective person). One of the following actions will then happen:
+  * The feature is missing important information to understand the result or the value. => label it with `needs refinement`
+  * The feature is too big for one iteration. => split the feature into smaller stories (see above: INVEST) and convert feature into an epic.
+  * The feature is understood and fits into one iteration. => Add acceptance criteria and estimate
+4. After estimation and adding acceptance criteria the core team together with the creator of the story and the big boss will decide if it goes into the next development cycle. => move it into the `release pipeline` (summarises planning for 3 months)
+5. Stories inside of the `release pipeline` will be prioritised by the core, the creator, and the big boss.
+6. Prioritised and estimated stories are then put into `dev triage` pipeline.
+7. In the `dev triage` pipeline the dev team decides what to put into the next iteration and specifies the tasks necessary to implement the request. => assigns it to the milestone representing the next iteration.
+8. The developer 
 
 # Random thoughts and dumps
 
