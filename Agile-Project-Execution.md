@@ -77,7 +77,12 @@ The following description can be applied to every feature for any project.
 5. Stories inside of the `release pipeline` will be prioritised by the core, the creator, and the big boss.
 6. Prioritised and estimated stories are then put into `dev triage` pipeline.
 7. In the `dev triage` pipeline the dev team decides what to put into the next iteration and specifies the tasks necessary to implement the request. => assigns it to the milestone representing the next iteration.
-8. The developer 
+8. A developer assigns himself to one of the stories together with one tester. The tester will make sure that the acceptance criteria are met and also try out the code by the developer. This developer/tester pair can together discuss implementation details. If the story relates to a SeqAn module one of the module maintainer should be the tester (at least one core member should be part of this team). If the story relates to an application this restriction is not necessary (everyone can be the tester and no core member is required).
+9. If the developer is ready the story is placed into the `Review/QA` pipeline and the assigned tester will be notified. The tester checks out the code, runs the examples and makes sure that all acceptance criteria are met. In the best case this will lead to cookbook examples and better documentation.
+10. If the tester is happy the story is moved to the `Done` pipeline.
+11. At the end of an iteration the team evaluates the past iteration and briefly shows the completed stories that are in the done column. 
+  * The team can now decide if to release or adding a blog post or just twitter about some new cool feature.
+12. The stories in the `Done` pipeline are closed and the next iteration can start. 
 
 # Random thoughts and dumps
 
