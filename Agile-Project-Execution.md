@@ -94,7 +94,7 @@ The project workflow setup shall reflect this life cycle.
 
 Note this structure should make it easier for everyone to manage the projects. Furthermore, it allows that at least one other person is really using the API or the feature that was implemented. For example if the acceptance criteria defines a performance threshold, the tester will write a benchmark for the respective code to check against the acceptance criteria. By that the tester will learn hands-on how the API is used, check the documentation, and thus finds more issues than just looking at the online review.
 
-Of course this might not be applicable to all stories, e.g. something that is just internal refactoring or a spike. In this cases, there might not be a testable acceptance criteria but an outcome, like a prototype, which is used to derive the actual details to implement the feature.
+Of course this might not be applicable to all stories, e.g. something that is just internal refactoring or a spike. In these cases, there might not be a testable acceptance criteria but an outcome, like a prototype, which is used to derive the actual details to implement the feature.
 
 ---
 
