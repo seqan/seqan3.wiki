@@ -63,26 +63,38 @@ While it is still valid to apply either template: `As a [...] I want [...] such 
 So I guess something like `Compute a multiple sequence alignment for genomic sequences and break them into bins by the biggest overlaps.` (sorry if not accurate) could be a story for the above mentioned feature. 
 On these kind of stories we can note the acceptance criteria which will make up the definition of done. So when all acceptance criteria are fulfilled, this story is done. The story should (if possible and something we should strive for) be of a size such that the team can develop it in one iteration after they defined all tasks to implement and test that story. There are several techniques to split a story into smaller ones. But this will come later. There might also be stories that are pure research tasks. These can still be reflected in the project planning part but might not necessarily be constrained to be done in one iteration. Maybe they provide valuable insight for stories that follow this research iteration, maybe more research must be done. Let's see. :D
 
-### The life cycle of a feature/epic
+### The life cycle of a feature
 
 The following description can be applied to every feature for any project.
 
 1. Start with a feature description using `As a [role] I want [feature] so that [reason]` or using `[action] the [result] [by|for|of|to] a(n) [object]` (see above for which information should be conveyed).
-2. Request your feature for the next release. The feature will then be listed in the triage pipeline of the management board.
-3. In the `release triage` pipeline the core team will analyse the feature (maybe together with the respective person). One of the following actions will then happen:
-  * The feature is missing important information to understand the result or the value. => label it with `needs refinement`
-  * The feature is too big for one iteration. => split the feature into smaller stories (see above: INVEST) and convert feature into an epic.
-  * The feature is understood and fits into one iteration. => Add acceptance criteria and estimate
-4. After estimation and adding acceptance criteria the core team together with the creator of the story and the big boss will decide if it goes into the next development cycle. => move it into the `release pipeline` (summarises planning for 3 months)
-5. Stories inside of the `release pipeline` will be prioritised by the core, the creator, and the big boss.
-6. Prioritised and estimated stories are then put into `dev triage` pipeline.
-7. In the `dev triage` pipeline the dev team decides what to put into the next iteration and specifies the tasks necessary to implement the request. => assigns it to the milestone representing the next iteration.
-8. A developer assigns himself to one of the stories together with one tester. The tester will make sure that the acceptance criteria are met and also try out the code by the developer. This developer/tester pair can together discuss implementation details. If the story relates to a SeqAn module one of the module maintainer should be the tester (at least one core member should be part of this team). If the story relates to an application this restriction is not necessary (everyone can be the tester and no core member is required).
-9. If the developer is ready the story is placed into the `Review/QA` pipeline and the assigned tester will be notified. The tester checks out the code, runs the examples and makes sure that all acceptance criteria are met. In the best case this will lead to cookbook examples and better documentation.
+2. Request your feature for the next release by moving it into the project specific `Request` pipeline. The feature will then be listed in the `Release Triage` pipeline of the management board automatically.
+3. In the `Release Triage` pipeline the core team will analyse the feature (possibly together with the creator of the feature). One of the following actions will then happen:
+   * The feature is missing important information to understand the result or the value. => label it with `needs refinement`
+   * The feature is too big for one iteration. => split the feature into smaller stories (see above: INVEST) and convert feature into an epic.
+   * The feature is understood and fits into one iteration. => Add acceptance criteria and estimate
+4. After estimation and adding acceptance criteria the core team together with the creator of the story and the big boss will decide if it goes into the next development cycle. => move it into the `Release` pipeline (collects work for 3 months)
+5. Stories inside of the `Release` pipeline will be prioritised by the core, the creator, and the big boss.
+6. Prioritised and estimated stories are then put into `Dev Triage` pipeline.
+7. In the `Dev Triage` pipeline the dev team decides what to put into the next iteration and specifies the tasks necessary to implement the request. => assigns it to the milestone representing the next iteration.
+8. A developer assigns himself to one of the stories together with one tester. The tester will make sure that the acceptance criteria are met and also try out the code by the developer. This synergistic developer/tester pair can together discuss implementation details. If the story relates to a SeqAn module one of the module maintainer should be the tester, and at least one core member should be part of this team (either as developer or as tester). If the story relates to an application this restriction is not necessary, which means everyone can be the tester and no core member is required.
+9. If the developer is ready the story is placed into the `Review/QA` pipeline and the assigned tester will be notified. The tester checks out the code, runs the examples and makes sure that all acceptance criteria are met. This might lead right away to new cookbook examples, tutorials, blog entries etc.
 10. If the tester is happy the story is moved to the `Done` pipeline.
 11. At the end of an iteration the team evaluates the past iteration and briefly shows the completed stories that are in the done column. 
-  * The team can now decide if to release or adding a blog post or just twitter about some new cool feature.
-12. The stories in the `Done` pipeline are closed and the next iteration can start. 
+    * The team can now decide whether to make a release or adding a blog post or just twitter about some new cool feature.
+12. The stories in the `Done` pipeline are closed and the next iteration can start (repeat steps from point 8).
+
+The above mentioned steps are related to the following boards:
+
+**Project board: 1 - 2 **
+**Management board: 3 - 5**
+**Development board: 6 - 12**
+
+The project workflow is setup to reflect this life cycle.
+
+Note this structure should make it easier for everyone to manage the projects. Furthermore, it allows that at least one other person is really using the API or the feature that was implemented. For example if the acceptance criteria defines a performance threshold, the tester will write a benchmark for the respective code. By that the tester will learn hands-on how the API is used, check the documentation and thus finds more issues than just looking at the online review.
+
+---
 
 # Random thoughts and dumps
 
