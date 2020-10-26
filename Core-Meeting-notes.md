@@ -1,3 +1,10 @@
+### 2020-10-26 (@rrahn)
+* SeqAn 3.1 Roadmap planning
+  * we discussed the roadmap for SeqAn 3.1
+  * we generated a list of items which might have an influence on the public API and therefore need to be completed before the release.
+  * the biggest items were stable versions of external dependencies as well as a potential I/O refactorisation
+  * @rrahn will provide an alternative design of the I/O including discussion of some design patterns on Wednesday 2020-10-28.
+  * the focus of the work towards 3.1 will be on fixing the public interfaces and not necessarily the implementations behind it, which can be added later through new releases.
 ### 2020-09-21 (@rrahn)
 * [CDash 3.0.0](https://github.com/orgs/seqan/projects/4#card-45572793)
   * We will upgrade the CDASH to te newest version
