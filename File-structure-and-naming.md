@@ -26,7 +26,7 @@
   3. **Single-inclusion:** `#pragma once` ([more information](https://en.wikipedia.org/wiki/Pragma_once)); we don't use header guards.
   4. **Names and order of includes:** (an empty line between each block, sorted alphabetically within)
      1. C system library (rarely!)
-     2. C++ Standard Library
+     2. C++ Standard Library, e.g. `#include <vector>` and `#include <seqan3/std/ranges>` (`seqan3/std` header are handled as if the prefix `seqan3/std` would be removed)
      3. SDSL
      4. Ranges-V3
      5. SeqAn3
