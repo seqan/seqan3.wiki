@@ -28,7 +28,7 @@
      1. C system library (rarely!)
      2. C++ Standard Library, e.g. 
         * `#include <vector>` and
-        * `#include <seqan3/std/ranges>`, this header is in the future the same as `#include <ranges>`, so it will be ordered as if the prefix `seqan3/std` is removed.
+        * `#include <seqan3/std/ranges>`, this header is in the future the same as `#include <ranges>`, so it will be ordered as if the prefix `seqan3/std` is not there.
      3. SDSL
      4. Ranges-V3
      5. SeqAn3
