@@ -4,6 +4,7 @@
   * A second Core Meeting Wednesday at 10:00
 * We discussed multiple ways to make `seqan3::get` a CPO, [see resolution](https://github.com/seqan/product_backlog/issues/195#issuecomment-727897166)
 * [Remove `is_in_alphabet`](https://github.com/seqan/product_backlog/issues/244#issuecomment-727907210)
+* [Replace `<typename>_specialisation<type instance>` concept by `seqan3::detail::template_specialisation_of<<type instance>, <typename> >`](https://github.com/seqan/product_backlog/issues/244#issuecomment-727907210)
 
 ### 2020-11-10 (@marehr)
 * [We decided to split utility / core](https://github.com/seqan/product_backlog/issues/160#issuecomment-724592456)
