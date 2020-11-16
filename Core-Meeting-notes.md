@@ -1,5 +1,7 @@
 ### 2020-11-16 (@marehr)
-* We want to change schedule: Team Meeting Monday at 10:00 / Core Meeting right after that; A second Core Meeting Wednesday at 10:00
+* We want to change schedule:
+  * Team Meeting Monday at 10:00 / Core Meeting right after that;
+  * A second Core Meeting Wednesday at 10:00
 * We discussed multiple ways to make `seqan3::get` a CPO, [see resolution](https://github.com/seqan/product_backlog/issues/195#issuecomment-727897166)
 
 ### 2020-11-10 (@marehr)
