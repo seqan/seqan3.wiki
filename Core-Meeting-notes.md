@@ -6,7 +6,8 @@
 
 ### 2020-11-10 (@marehr)
 * [We decided to split utility / core](https://github.com/seqan/product_backlog/issues/160#issuecomment-724592456)
-* Worked a lot on IO design [google-doc](https://docs.google.com/document/d/1EuGAtT0X5tDbBNFdHeuRfU2RRVOne8CSOJt3lI0U5UY/edit#)
+* Worked a lot on IO design [google-doc](https://docs.google.com/document/d/1EuGAtT0X5tDbBNFdHeuRfU2RRVOne8CSOJt3lI0U5UY/edit#)\
+* [Remove `is_in_alphabet`](https://github.com/seqan/product_backlog/issues/244#issuecomment-727907210)
 
 ### 2020-10-26 (@rrahn)
 * SeqAn 3.1 Roadmap planning
