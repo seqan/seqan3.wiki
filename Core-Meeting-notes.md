@@ -1,3 +1,11 @@
+### 2020-11-16 (@marehr)
+* We want to change schedule: Team Meeting Monday at 10:00 / Core Meeting right after that; A second Core Meeting Wednesday at 10:00
+* We discussed multiple ways to make `seqan3::get` a CPO, [see resolution](https://github.com/seqan/product_backlog/issues/195#issuecomment-727897166)
+
+### 2020-11-10 (@marehr)
+* [We decided to split utility / core](https://github.com/seqan/product_backlog/issues/160#issuecomment-724592456)
+* Worked a lot on IO design [google-doc](https://docs.google.com/document/d/1EuGAtT0X5tDbBNFdHeuRfU2RRVOne8CSOJt3lI0U5UY/edit#)
+
 ### 2020-10-26 (@rrahn)
 * SeqAn 3.1 Roadmap planning
   * we discussed the roadmap for SeqAn 3.1
