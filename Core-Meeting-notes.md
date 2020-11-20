@@ -1,3 +1,6 @@
+### 2020-11-18 (@marehr)
+* We talked about some `_specialisation` concept names that are NOT pure `seqan3::detail::template_specialisation_of` instances and are odd-balls. [Issue](https://github.com/seqan/product_backlog/issues/259)
+
 ### 2020-11-16 (@marehr)
 * We want to change schedule:
   * Team Meeting Monday at 10:00 / Core Meeting right after that;
