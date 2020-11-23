@@ -1,6 +1,7 @@
 ### 2020-11-18 (@smehringer)
 * We will remove detail/all.hpp headers and public all.hpp should not include detail headers. We remove them without any deprecation notice. ([related issue](https://github.com/seqan/product_backlog/issues/160))
 * If an existing all header includes partially from deprecated headers we add a compiler warning of the seqan version increases (see [related issue](https://github.com/seqan/product_backlog/issues/160))
+* We will keep the generic `seqan3::operator|` etc for enums but remove the public documentation for it. Instead we will try to create an interface documentation that enums can link to ([related issue](https://github.com/seqan/product_backlog/issues/260)).
 
 ### 2020-11-18 (@marehr)
 * We talked about some `_specialisation` concept names that are NOT pure `seqan3::detail::template_specialisation_of` instances and are odd-balls. [Issue](https://github.com/seqan/product_backlog/issues/259)
