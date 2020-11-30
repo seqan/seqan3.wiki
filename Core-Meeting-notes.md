@@ -1,3 +1,10 @@
+### 2020-11-30 (@smehringer)
+* phred alphabet (see [issue](https://github.com/seqan/product_backlog/issues/249))
+  * We will keep the current naming of the quality alphabet (phred42/63/94) 
+  * We need to describe the implemented phred scores (Sanger/Solexa formats) more clearly in the documentation
+  * We want a phred94 alphabet that can represent the full range of Sanger encoded phred scores.
+  * The phred94 alphabet should be the default when reading quality scores
+
 ### 2020-11-18 (@smehringer)
 * We will remove detail/all.hpp headers and public all.hpp should not include detail headers. We remove them without any deprecation notice. ([related issue](https://github.com/seqan/product_backlog/issues/160))
 * If an existing all header includes partially from deprecated headers we add a compiler warning of the seqan version increases (see [related issue](https://github.com/seqan/product_backlog/issues/160))
