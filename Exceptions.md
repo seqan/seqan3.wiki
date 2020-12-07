@@ -72,7 +72,7 @@ int my_function(t & v) noexcept(noexcept(std::declval<t &>().size()))
 
 * Functions that are declared `noexcept`
 * Construction of trivial types (e.g. `int`)
-* Explicitly defaulted constructor and assignment operator `foo() = defaulted;` (c++11) are **implicitely noexcept and constexptr if they can** (see [stack overflow](https://stackoverflow.com/questions/36161188/is-a-defaulted-constructor-assignment-noexcept-constexpr-by-default) which references [the standard](http://eel.is/c++draft/dcl.fct.def.default#2))
+* Explicitly defaulted constructor and assignment operator `foo() = defaulted;` (c++11) are **implicitely noexcept and constexpr if they can** (see [stack overflow](https://stackoverflow.com/questions/36161188/is-a-defaulted-constructor-assignment-noexcept-constexpr-by-default) which references [the standard](http://eel.is/c++draft/dcl.fct.def.default#2))
 
 #### Recommended reading
 
