@@ -2,6 +2,8 @@
 
 ## Building the tests
 
+Check seqan3 documentation: http://docs.seqan.de/seqan/3.0.1/setup_tests.html
+
 TODO cmake call
 
 TODO how GoogleTest it is automatically checked
