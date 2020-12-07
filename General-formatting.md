@@ -1,7 +1,7 @@
 # Indention, general formatting
 
   * always indent by **four spaces**, no tabs allowed
-     * indention larger than four may be used to achieve alignment (sse below)
+     * indention larger than four may be used to achieve alignment (see below)
   * indent every scope, except namespaces
   * always place opening brace on newline
   * no trailing whitespaces. EVER.
