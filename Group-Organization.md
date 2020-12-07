@@ -21,7 +21,7 @@ Moreover, since the SeqAn library is not our only project, we divide the team in
 
 ## Meetings
 
-### Weekly SeqAn Team Meetings on Monday at 1pm
+### Weekly SeqAn Team Meetings on Monday at 10am-11pm
 
 These meetings will take place with all team members of the SeqAn developer team (groups 1 & 2). 
 
@@ -33,7 +33,7 @@ Each member is then obliged to pitch talk their last week by answering the follo
 
 Everyone please prepare those questions beforehand so the meeting will run smoothly. If you cannot attend please give notice and send the short answers to all fo the three questions to the current "scrum master" so he/she can present on your behalf. 
 
-### Weekly SeqAn DEV Meetings on Tuesday at 1pm
+### Weekly SeqAn DEV Meetings on Monday at 11pm
 
 Only the core developers (group 1) will take part in these meetings. Points of discussion will be outstanding decisions on design, structure or feature space, as well as project management of the content of the sprints and future developments of the library. If parts were worked out in smaller groups, the meeting will be also the place to present the changes/decisions such that every core-developer has an overview of every module in the library.
 
@@ -44,5 +44,5 @@ The results of this meeting will be noted down and made available to others.
 * [[DEV Meeting 3|DEV-Meeting-3]] - code-coverage in PRs, concept renaming, compiler macros
 * [[Core Meeting notes]] -continuous notes 
 
-### Monthly All Meeting on the first Monday of every month at 3 pm
+### Monthly All Meeting on the first Monday of every month at 3 pm (not active)
 :beer: Every month, at the end of a sprint, we are holding a sprint report meeting. It will evaluate the achievements and the progress of the preceding sprint and give an overview about the new features. We warmly invite every external developer that is interested in the current status of SeqAn3!
