@@ -1,3 +1,6 @@
+### 2020-12-14 (@marehr)
+* Call it `seqan3::option_spec::standard` for the default case. [pr](https://github.com/seqan/seqan3/pull/2285)
+
 ### 2020-12-07 (@marehr)
 * We specified the tasks for CentOS 7 [Resolution](https://github.com/seqan/seqan3/issues/2244#issuecomment-739883821)
 * ConcurrentQueue: We talked about the proposed ["Patch"](https://github.com/seqan/seqan3/issues/2282#issuecomment-733260931) and came to the conclusion that we have to look at the problem with more people.
