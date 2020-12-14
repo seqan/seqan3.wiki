@@ -1,5 +1,5 @@
 ### 2020-12-14 (@marehr)
-* Call it `seqan3::option_spec::standard` for the default case. [pr](https://github.com/seqan/seqan3/pull/2285)
+* Call it `seqan3::option_spec::standard` for the default case. [pr](https://github.com/seqan/seqan3/pull/2285#issuecomment-744386822)
 
 ### 2020-12-07 (@marehr)
 * We specified the tasks for CentOS 7 [Resolution](https://github.com/seqan/seqan3/issues/2244#issuecomment-739883821)
