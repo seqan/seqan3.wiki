@@ -1,6 +1,7 @@
 ### 2020-12-14 (@marehr)
 * Call it `seqan3::option_spec::standard` for the default case. [PR](https://github.com/seqan/seqan3/pull/2285#issuecomment-744386822)
 * Make `pipable_config_element` detail API and rename it to `configuration_element_base`. [Issue](https://github.com/seqan/product_backlog/issues/160#issuecomment-744393977)
+* Checking the inter-dependencies of our modules (see [issue](https://github.com/seqan/product_backlog/issues/264)) showed that we have a few unwanted dependency's but nothing too important. Since we have a lot of other stuff to do we will post-pone any further work on this. For unused includes we will wait until we have clang support which can check this automatically.
 
 ### 2020-12-07 (@marehr)
 * We specified the tasks for CentOS 7 [Resolution](https://github.com/seqan/seqan3/issues/2244#issuecomment-739883821)
