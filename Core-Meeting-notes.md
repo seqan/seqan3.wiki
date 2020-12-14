@@ -1,6 +1,6 @@
 ### 2020-12-14 (@marehr)
 * Call it `seqan3::option_spec::standard` for the default case. [PR](https://github.com/seqan/seqan3/pull/2285#issuecomment-744386822)
-* Make `pipable_config` detail API and rename it to `configuration_element_base`. [Issue](https://github.com/seqan/product_backlog/issues/160#issuecomment-744393977)
+* Make `pipable_config_element` detail API and rename it to `configuration_element_base`. [Issue](https://github.com/seqan/product_backlog/issues/160#issuecomment-744393977)
 
 ### 2020-12-07 (@marehr)
 * We specified the tasks for CentOS 7 [Resolution](https://github.com/seqan/seqan3/issues/2244#issuecomment-739883821)
