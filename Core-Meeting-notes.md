@@ -1,3 +1,7 @@
+### 2021-01-11 (@marehr)
+* API Stability: What should be stable and what not.
+  * https://github.com/seqan/product_backlog/issues/274#issuecomment-757837288
+
 ### 2020-12-14 (@marehr)
 * Call it `seqan3::option_spec::standard` for the default case. [PR](https://github.com/seqan/seqan3/pull/2285#issuecomment-744386822)
 * Make `pipable_config_element` detail API and rename it to `configuration_element_base`. [Issue](https://github.com/seqan/product_backlog/issues/160#issuecomment-744393977)
