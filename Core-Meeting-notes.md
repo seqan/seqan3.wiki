@@ -1,3 +1,6 @@
+### 2021-01-25 (@marehr)
+* seqan3::test::tmp_filename interface and behaviour; see [Resolution](https://github.com/seqan/product_backlog/issues/281#issuecomment-766807049)
+
 ### 2021-01-18 (???)
 * API Stability: Whats is High Priority and what is Low Priority ([Issue](https://github.com/seqan/product_backlog/issues/269#issuecomment-762196107))
 
