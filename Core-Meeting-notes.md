@@ -1,3 +1,6 @@
+### 2021-01-18 (???)
+* API Stability: Whats is High Priority and what is Low Priority ([Issue](https://github.com/seqan/product_backlog/issues/269#issuecomment-762196107))
+
 ### 2021-01-11 (@marehr)
 * API Stability: What should be stable and what not.
   * https://github.com/seqan/product_backlog/issues/274#issuecomment-757837288
