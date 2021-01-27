@@ -1,6 +1,6 @@
 ### 2021-01-27 (@marehr)
 * charconv header, see [resolution](https://github.com/seqan/seqan3/issues/2352#issuecomment-768159676)
-* argument parser, [issue](https://github.com/seqan/seqan3/issues/2353) is a bug
+* argument parser, [issue](https://github.com/seqan/seqan3/issues/2353) is considered a bug
 * external project, see [resolution](https://github.com/seqan/seqan3/issues/1203#issuecomment-768165699)
 
 ### 2021-01-25 (@marehr)
