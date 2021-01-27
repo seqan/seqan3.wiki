@@ -1,7 +1,7 @@
 ### 2021-01-27 (@marehr)
 * charconv header, see [resolution](https://github.com/seqan/seqan3/issues/2352#issuecomment-768159676)
 * argument parser, [issue](https://github.com/seqan/seqan3/issues/2353) is a bug
-* external project, [issue](https://github.com/seqan/seqan3/issues/1203#issuecomment-768165699)
+* external project, see [resolution](https://github.com/seqan/seqan3/issues/1203#issuecomment-768165699)
 
 ### 2021-01-25 (@marehr)
 * seqan3::test::tmp_filename interface and behaviour; see [Resolution](https://github.com/seqan/product_backlog/issues/281#issuecomment-766807049)
