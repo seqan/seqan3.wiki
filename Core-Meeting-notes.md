@@ -1,3 +1,7 @@
+### 2021-02-01 (@marehr)
+
+* [Issue](https://github.com/seqan/seqan3/issues/2353#issuecomment-770741679) is considered a bug.
+
 ### 2021-01-27 (@marehr)
 * charconv header, see [Resolution](https://github.com/seqan/seqan3/issues/2352#issuecomment-768159676)
 * argument parser, [Issue](https://github.com/seqan/seqan3/issues/2353) is considered a bug
