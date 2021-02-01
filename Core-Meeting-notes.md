@@ -2,6 +2,7 @@
 
 * [Issue](https://github.com/seqan/seqan3/issues/2353#issuecomment-770741679) is considered a bug.
 * Documentation issues due to moving namespaces (e.g. concept is still in core, but should be in utility), see [Resolution](https://github.com/seqan/seqan3/pull/2351#issuecomment-770756378).
+* We talked about the task description of `bi_fm_index_specialisation` and found an error; we updated the task, see [Resolution](https://github.com/seqan/product_backlog/issues/259#issuecomment-770774637).
 
 ### 2021-01-27 (@marehr)
 * charconv header, see [Resolution](https://github.com/seqan/seqan3/issues/2352#issuecomment-768159676)
