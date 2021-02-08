@@ -1,3 +1,6 @@
+### 2021-02-08 (@marehr)
+* Re-introduce seqan3::literals, [Issue](https://github.com/seqan/product_backlog/issues/287)
+
 ### 2021-02-01 (@marehr)
 
 * [Issue](https://github.com/seqan/seqan3/issues/2353#issuecomment-770741679) is considered a bug.
