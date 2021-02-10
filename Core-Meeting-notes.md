@@ -1,3 +1,6 @@
+### 2021-02-10 (@marehr)
+* We talked about interleaved_bloom_filter, technical_binning_directory, see [Resolution](https://github.com/seqan/seqan3/pull/1911#issuecomment-776641004)
+
 ### 2021-02-08 (@marehr)
 * Re-introduce seqan3::literals, [Issue](https://github.com/seqan/product_backlog/issues/287)
 
