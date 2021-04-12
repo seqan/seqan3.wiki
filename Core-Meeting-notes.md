@@ -1,3 +1,6 @@
+### 2021-04-12 (@marehr)
+* We talked about file positioning and seeking to records, see [Resolution](https://github.com/seqan/seqan3/pull/2501#issuecomment-817729598)
+
 ### 2021-02-10 (@marehr)
 * We talked about interleaved_bloom_filter, technical_binning_directory, see [Resolution](https://github.com/seqan/seqan3/pull/1911#issuecomment-776641004)
 
