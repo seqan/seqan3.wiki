@@ -1,5 +1,6 @@
 ### 2021-04-12 (@marehr)
 * We talked about file positioning and seeking to records, see [Resolution](https://github.com/seqan/seqan3/pull/2501#issuecomment-817729598)
+* We talked about the problem with `seqan3::alphabet_size` and the restriction that `uint32_t/uint64_t` (on 32bit / 64bit) aren't alphabets, see [Discussion](https://github.com/seqan/product_backlog/issues/200#issuecomment-817758406)
 
 ### 2021-02-10 (@marehr)
 * We talked about interleaved_bloom_filter, technical_binning_directory, see [Resolution](https://github.com/seqan/seqan3/pull/1911#issuecomment-776641004)
