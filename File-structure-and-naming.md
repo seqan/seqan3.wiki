@@ -30,7 +30,7 @@
         * `#include <vector>` and
         * `#include <seqan3/std/ranges>`, this header is in the future the same as `#include <ranges>`, so it will be ordered as if the prefix `seqan3/std` is not there.
      3. SDSL
-     4. Ranges-V3
+     4. Ranges-V3 (**Always `#include <seqan3/std/ranges>` before including any Ranges-V3 header**)
      5. SeqAn3
      6. Cereal
      7. Lemon
