@@ -63,6 +63,9 @@ TODO: rework or remove these:
 ### Deployment:
   * ?
 
+### Miscellaneous
+  * [[SSH]] -- ssh in connection with the fu-berlin servers
+
 ## HowTos
 
   * [[Write a View|HowTo: Write a View]]
