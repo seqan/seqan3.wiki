@@ -4,7 +4,7 @@
 SSH is only fun if you don't have to type in passwords everywhere all the time. If you havn't done already you should
 create a ssh key:
 ```
-$ ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
+$ ssh-keygen -t rsa -b 4096 -C "mypersonalrsakey"
 ```
 This will create a `~/.ssh/id_rsa` and a `~/.ssh/id_rsa.pub` file. Never give the `~/.ssh/id_rsa` file away. It is your private key and should
 never leave your computer.
