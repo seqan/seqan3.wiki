@@ -28,7 +28,8 @@ To install your public ssh keys on __redwood__ and __login__ simply run:
 ```
 $ ssh-copy-id redwood
 ```
-You should be prompted with your user password.
+You should be prompted if you trust the servers fingerprint. Afterwards
+you also get prompted with your user password
 
 ## SSH into a server
 Now you can access the redwood server by running
