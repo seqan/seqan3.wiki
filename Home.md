@@ -20,7 +20,7 @@ On Modern C++ and design patterns used in SeqAn:
 * [[Dynamic and Static Polymorphism]]
 * [[Ranges]] -- a small guide to C++ Ranges
 * [[Strong Types]] -- a small guide to use strong types for expressive coding
-* [CRTP](https://www.fluentcpp.com/2017/05/12/curiously-recurring-template-pattern/) -- the Curiously Recurring Template Pattern
+* [CRTP 🔗](https://www.fluentcpp.com/2017/05/12/curiously-recurring-template-pattern/) -- the Curiously Recurring Template Pattern
 
 ## Library Coding Guide
 
@@ -50,7 +50,7 @@ TODO: rework or remove these:
   * The [[Git Repository Structure]] -- what to find where
   * The [[Git workflow]] -- how to create commits and pull requests
   * The [[Contributor License Agreement]] -- you need to sign this
-  * [Good Code Reviews](https://arne-mertz.de/2017/12/code-reviews-why/) -- worth reading
+  * [Good Code Reviews🔗](https://arne-mertz.de/2017/12/code-reviews-why/) -- worth reading
   * The [[Software Management]]
 
 ### Documentation
