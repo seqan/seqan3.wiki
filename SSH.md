@@ -12,8 +12,8 @@ The `~/.ssh/id_rsa.pub` is your public key. You can and have to give it to all s
 
 ## SSH Config File
 At the FU-Berlin it is not possible to reach the [ComputeServers](http://www.mi.fu-berlin.de/w/IT/ComputeServer) directly.
-Instead, you have to log in to one of the "login" servers and from there you have to jump to the server you are interested in.
-This can be simplified by setting up a `~/.ssh/config` file. In this case, it is a setup for the redwood server:
+Instead, you have to log in to one of the log in servers and from there you have to jump to the server you are interested in.
+This can be simplified by setting up a `~/.ssh/config` file. In this case, it is a setup for the __redwood__ server:
 ```
 Host redwood
     User yourUserNameAtFUBerlin
@@ -24,7 +24,7 @@ This file says that the name "redwood" is now pointing to "redwood.imp.fu-berlin
 You can add as many of these "Host" entries to the file as you like.
 
 ## Installing SSH-Key
-To install your public ssh keys on redwood and login server simply run:
+To install your public ssh keys on __redwood__ and __login__ simply run:
 ```
 $ ssh-copy-id redwood
 ```
