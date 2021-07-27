@@ -18,7 +18,7 @@ This can be simplified by setting up a `~/.ssh/config` file. In this case, it is
 Host redwood
     User yourUserNameAtFUBerlin
     HostName redwood.imp.fu-berlin.de
-    ProxyJump login.imp.fu-berlin.de
+    ProxyJump yourUserNameAtFUBerlin@login.imp.fu-berlin.de
 ```
 This file says that the name "redwood" is now pointing to "redwood.imp.fu-berlin.de" and to reach this server it has to jump over "login.imp.fu-berlin.de". Also use a certain User name when logging into the server.
 You can add as many of these "Host" entries to the file as you like.
