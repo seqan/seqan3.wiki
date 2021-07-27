@@ -1,5 +1,3 @@
-[[OLD_HOME]]
-
 ## Organization
 
 * [Weekly Todos](https://trello.com/b/r9hqtYLq/weekly-todos) -- let's track our weekly progress
