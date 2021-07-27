@@ -7,7 +7,6 @@
 * [[Group Organization]] -- Never miss a meeting!
 * [[Retrospectives]] -- How we conquer the world!
 * [[Core Meeting notes]] -- Summary of strategy meetings for design decisions.
-
 * [[Initial requirements]] (Seqan3 dependencies, compilers, platforms)
 
 ## General Reading
