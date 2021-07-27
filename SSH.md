@@ -10,7 +10,7 @@ This will create a `~/.ssh/id_rsa` and a `~/.ssh/id_rsa.pub` file. Never give th
 never leave your computer.
 The `~/.ssh/id_rsa.pub` is your public key. You can and have to give it to all system that you want to be able to login to.
 
-## SSH Config File (Optional, Highly recommended)
+## SSH Config File
 At the FU-Berlin it is not possible to reach the [ComputeServers](http://www.mi.fu-berlin.de/w/IT/ComputeServer) directly.
 Instead, you have to log in to one of the "login" servers and from there you have to jump to the server you are interested in.
 This can be simplified by setting up a `~/.ssh/config` file. In this case, it is a setup for the redwood server:
