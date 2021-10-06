@@ -11,7 +11,7 @@
 
 # General Reading
 
-## C++ - On Modern C++ and design patterns used in SeqAn:
+## C++ - On Modern C++ and design patterns
 
 * [SeqAn3 architecture](https://refubium.fu-berlin.de/handle/fub188/30952) -- Dissertation von Hannes Hauswedell
 * [[Modern Cpp]] -- A list of recommended readings of modern C++
