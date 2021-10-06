@@ -29,50 +29,32 @@ On Modern C++ and design patterns used in SeqAn:
   * ~[[Exceptions]] -- exception safety guarantees, `noexcept` specifier~ -> moved to Coding Guideline
 
 from old_home:
-  * [[Classes and Structs]] -- 
-  * [[General Design Changes]]
-  * [[Style-Guide]]
-  * [[Namespaces]]
-  * [[Function parameters]]
-  * [[Thread Safety]]
+  * ~[[Classes and Structs]] ~ linked in Coding Guideline
+  * ~[[General Design Changes]]~ -> should be removed/incomplete
+  * ~[[Style-Guide]]~ -> outdated
+  * ~[[Namespaces]]~ -> outdated
+  * ~[[Function parameters]]~ -> outdated/included into Coding Guideline
+  * ~[[Thread Safety]]~ ported into Coding Guideline
 
 TODO: rework or remove these:
-  * [[General Design Decisions]] 
-  * [[Design Patterns]]
+  * ~[[General Design Decisions]]~ -> exchanged with diss of Hannes
+  * ~[[Design Patterns]]~ -> can be removed
 
 ## Infrastructure
 
 ### Hosting / version control / contributing:
 
-  * The [[Git Repository Structure]] -- what to find where
-  * The [[Git workflow]] -- how to create commits and pull requests
-  * The [[Contributor License Agreement]] -- you need to sign this
-  * [Good Code Reviews🔗](https://arne-mertz.de/2017/12/code-reviews-why/) -- worth reading
-  * The [[Software Management]]
+  * ~The [[Git Repository Structure]] -- what to find where~ :question:
+  * ~The [[Software Management]]~ -> can be removed
 
 ### Documentation
-  * [[Setup|Setting up Documentation]]
-  * [[Guidelines for Writing|Writing Documentation]]
-  * [[Document Concepts|Document Concepts]]
-
-### Testing
-  * [[Unit tests|Tests]] -- Maintaining correctness
-  * [[Benchmarks]] -- Maintaining performance
-  * [[Continuous Integration]]
-
-### Deployment:
-  * ?
-
-### Miscellaneous
-  * [[SSH]] -- ssh in connection with the fu-berlin servers
+  * ~[[Setup|Setting up Documentation]]~ -> outdated
+  * ~[[Document Concepts|Document Concepts]]~ -> moved into Documentation Guideline
 
 ## HowTos
 
-  * [[Write a View|HowTo: Write a View]]
+  * ~[[Write a View|HowTo: Write a View]]~ -> could be movead to the tutorial
 
-## Migrating from SeqAn2
-
-TODO
 
 ## Modules
 
