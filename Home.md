@@ -4,7 +4,7 @@
  * Get to know SeqAn3 with our [tutorial](http://docs.seqan.de/seqan/3-master-user/usergroup1.html)
 
 # Guidelines
- * [[Coding guideline]] Coding Guideline
+ * [[Coding guideline]]
  * [[Documentation Guideline|Writing Documentation]]
  * [Git Guideline](http://docs.seqan.de/seqan/3-master-user/about_contributing.html)
  * [[Important life hacks and usefull tools|usefull tools]]
