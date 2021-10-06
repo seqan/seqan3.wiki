@@ -1,5 +1,5 @@
 
-[[Archive 2021-10]] Old Wiki
+[[Archive 2021-10]]: Old Wiki
 
 
 ## Organization
