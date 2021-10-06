@@ -6,7 +6,7 @@
 # Guidelines
  * [[Coding guideline]] Coding Guideline
  * [[Documentation Guideline|Writing Documentation]]
- * [[Git Guideline]] Git Guideline
+ * [Git Guideline](http://docs.seqan.de/seqan/3-master-user/about_contributing.html)
  * [[Important life hacks and usefull tools|usefull tools]]
 
 # General Reading
