@@ -1,18 +1,26 @@
 
+
+
+
+
+
+
+
 [[Archive 2021-10]]: Old Wiki
 
 
-## Organization
 
-* [Weekly Todos](https://trello.com/b/r9hqtYLq/weekly-todos) -- let's track our weekly progress
-* [[Agile Project Execution]] -- Be an agile samurai ⚔️! 
-* [[Group Organization]] -- Never miss a meeting!
-* [[Retrospectives]] -- How we conquer the world!
-* [[Core Meeting notes]] -- Summary of strategy meetings for design decisions.
-* [[Initial requirements]] (Seqan3 dependencies, compilers, platforms)
+Einleitung in modern CPP subseite mit den General Reading sachen
+
+
+
+## Guidelines
+ * [[Coding guideline]] Coding Guideline
+ * Commit Guideline
 
 ## General Reading
 
+### C++
 On Modern C++ and design patterns used in SeqAn:
 
 * [[Modern Cpp]] -- A list of recommended readings of modern C++
@@ -20,17 +28,30 @@ On Modern C++ and design patterns used in SeqAn:
 * [[Concepts TS]] -- a small guide to C++ Concepts
 * [[Dynamic and Static Polymorphism]]
 * [[Ranges]] -- a small guide to C++ Ranges
-* [[Strong Types]] -- a small guide to use strong types for expressive coding
 * [CRTP 🔗](https://www.fluentcpp.com/2017/05/12/curiously-recurring-template-pattern/) -- the Curiously Recurring Template Pattern
 
-## Library Coding Guide
+### Others
 
-  * [[Library structure]] -- filesystem, module and namespace hierarchies
-  * [[File structure and naming]] -- where to find/put what inside a file
-  * [[General formatting]] -- Spacing, Indention, Alignment and Naming
-  * [[Functions]] -- functions, arguments, return types...
-  * [[Metafunctions]] -- "functions" always evaluated at compile time
-  * [[Exceptions]] -- exception safety guarantees, `noexcept` specifier 
+* [[Agile Project Execution]] -- Be an agile samurai ⚔️! 
+
+
+
+
+
+## Other links
+
+* [Weekly Todos](https://trello.com/b/r9hqtYLq/weekly-todos) -- Our Trello Board :question:
+
+* [[Core Meeting notes]] -- Summary of strategy meetings for design decisions.
+* [[Retrospectives]] -- How we conquer the world!
+
+* [[Group Organization]] -- Never miss a meeting! :question:
+
+
+
+
+
+
 
 from old_home:
   * [[Classes and Structs]] -- 
@@ -62,7 +83,7 @@ TODO: rework or remove these:
 ### Testing
   * [[Unit tests|Tests]] -- Maintaining correctness
   * [[Benchmarks]] -- Maintaining performance
-  * [[Continuous Integration]]
+  * ~[[Continuous Integration]]~ -> sollte enrico neu schreiben?
 
 ### Deployment:
   * ?
