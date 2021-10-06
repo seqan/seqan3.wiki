@@ -22,9 +22,6 @@ Documents on high-level design decisions in certain modules:
   * [[Alignment|Module:-IO-Alignments]] (SAM/BAM/CRAM, Blast)
   * [[Structure|Module:-IO-RNA-Structure]] (vienna)
   * [[annotation|Module:-IO-Annotation]] (GTF, GFF...)
-* I/O
-   * [[Tokenization]] -- Specification of Tokenization
-   * [[Stream]] -- Streams in SeqAn3
 
 Drafts for new modules:
 * [[Align module]]
@@ -32,3 +29,10 @@ Drafts for new modules:
 ## External Submodules
 
 * [[SDSL|SDSL-Analysis]]
+
+
+## Specifications
+
+  * I/O
+     * [[Tokenization]] -- Specification of Tokenization
+     * [[Stream]] -- Streams in SeqAn3
