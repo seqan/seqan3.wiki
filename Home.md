@@ -1,17 +1,13 @@
+# Getting started
+ * [Short SeqAn Setup](http://docs.seqan.de/seqan/3-master-user/setup.html)
+ * [[Build and testing our library|Tests]] same as [Library Tests](http://docs.seqan.de/seqan/3-master-user/setup_tests.html)
+ * Get to know SeqAn3 with our [tutorial](http://docs.seqan.de/seqan/3-master-user/usergroup1.html)
 
-
-
-## Getting started
-* Get to know SeqAn3 with our [tutorial](http://docs.seqan.de/seqan/3-master-user/usergroup1.html)
-* [[Build and testing our library|Tests]]
-
-## Important life hacks
-* [[SSH]] -- ssh in connection with the fu-berlin servers
-
-## Guidelines
+# Guidelines
  * [[Coding guideline]] Coding Guideline
  * [[Documentation Guideline|Writing Documentation]]
  * [[Git Guideline]] Git Guideline
+ * [[Important life hacks and usefull tools|usefull tools]]
 
 ## General Reading
 
