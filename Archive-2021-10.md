@@ -16,17 +16,17 @@ On Modern C++ and design patterns used in SeqAn:
 * [[Concepts TS]] -- a small guide to C++ Concepts
 * [[Dynamic and Static Polymorphism]]
 * [[Ranges]] -- a small guide to C++ Ranges
-* [[Strong Types]] -- a small guide to use strong types for expressive coding
+* ~[[Strong Types]] -- a small guide to use strong types for expressive coding~ -> no link
 * [CRTP 🔗](https://www.fluentcpp.com/2017/05/12/curiously-recurring-template-pattern/) -- the Curiously Recurring Template Pattern
 
 ## Library Coding Guide
 
-  * [[Library structure]] -- filesystem, module and namespace hierarchies
-  * [[File structure and naming]] -- where to find/put what inside a file
-  * [[General formatting]] -- Spacing, Indention, Alignment and Naming
-  * [[Functions]] -- functions, arguments, return types...
-  * [[Metafunctions]] -- "functions" always evaluated at compile time
-  * [[Exceptions]] -- exception safety guarantees, `noexcept` specifier 
+  * ~[[Library structure]] -- filesystem, module and namespace hierarchies~ -> moved to Coding Guideline
+  * ~[[File structure and naming]] -- where to find/put what inside a file~ -> moved to Coding Guideline
+  * ~[[General formatting]] -- Spacing, Indention, Alignment and Naming~ -> moved to Coding Guideline
+  * ~[[Functions]] -- functions, arguments, return types...~ -> moved to Coding Guideline
+  * ~[[Metafunctions]] -- "functions" always evaluated at compile time~ -> moved to Coding Guideline
+  * ~[[Exceptions]] -- exception safety guarantees, `noexcept` specifier~ -> moved to Coding Guideline
 
 from old_home:
   * [[Classes and Structs]] -- 
