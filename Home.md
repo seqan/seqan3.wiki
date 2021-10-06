@@ -1,18 +1,12 @@
 
 
 
+## Getting started
+* Get to know SeqAn3 with our [tutorial](http://docs.seqan.de/seqan/3-master-user/usergroup1.html)
+* [[Build and testing our library|Tests]]
 
-
-
-
-
-[[Archive 2021-10]]: Old Wiki
-
-
-
-Einleitung in modern CPP subseite mit den General Reading sachen
-
-
+## Important life hacks
+* [[SSH]] -- ssh in connection with the fu-berlin servers
 
 ## Guidelines
  * [[Coding guideline]] Coding Guideline
@@ -36,7 +30,12 @@ On Modern C++ and design patterns used in SeqAn:
 
 * [[Agile Project Execution]] -- Be an agile samurai ⚔️! 
 * [Good Code Reviews🔗](https://arne-mertz.de/2017/12/code-reviews-why/) -- worth reading
+* [[SeqAn3 design decisions]]
 
+
+
+
+[[Archive 2021-10]]: Old Wiki
 
 
 
@@ -51,6 +50,7 @@ On Modern C++ and design patterns used in SeqAn:
 
 * Ideas on [[Git Repository Structure]] :question:
 
+* ~[[Continuous Integration]]~ -> sollte enrico neu schreiben
 
 
 
@@ -58,33 +58,6 @@ On Modern C++ and design patterns used in SeqAn:
 
 
 
-
-
-
-## Infrastructure
-
-
-### Documentation
-  * [[Document Concepts|Document Concepts]]
-
-### Testing
-  * [[Unit tests|Tests]] -- Maintaining correctness
-  * [[Benchmarks]] -- Maintaining performance
-  * ~[[Continuous Integration]]~ -> sollte enrico neu schreiben?
-
-### Deployment:
-  * ?
-
-### Miscellaneous
-  * [[SSH]] -- ssh in connection with the fu-berlin servers
-
-## HowTos
-
-  * [[Write a View|HowTo: Write a View]]
-
-## Migrating from SeqAn2
-
-TODO
 
 ## Modules
 
