@@ -9,10 +9,9 @@
  * [[Git Guideline]] Git Guideline
  * [[Important life hacks and usefull tools|usefull tools]]
 
-## General Reading
+# General Reading
 
-### C++
-On Modern C++ and design patterns used in SeqAn:
+## C++ - On Modern C++ and design patterns used in SeqAn:
 
 * [SeqAn3 architecture](https://refubium.fu-berlin.de/handle/fub188/30952) -- Dissertation von Hannes Hauswedell
 * [[Modern Cpp]] -- A list of recommended readings of modern C++
@@ -22,7 +21,7 @@ On Modern C++ and design patterns used in SeqAn:
 * [[Ranges]] -- a small guide to C++ Ranges
 * [CRTP 🔗](https://www.fluentcpp.com/2017/05/12/curiously-recurring-template-pattern/) -- the Curiously Recurring Template Pattern
 
-### Others
+## Others
 
 * [[SeqAn3 design decisions]]
 * [[Agile Project Execution]] -- Be an agile samurai ⚔️! 
@@ -36,7 +35,7 @@ On Modern C++ and design patterns used in SeqAn:
 
 
 
-## Other links
+# Other links
 
 * [Weekly Todos](https://trello.com/b/r9hqtYLq/weekly-todos) -- Our Trello Board :question:
 
