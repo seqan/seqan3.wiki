@@ -16,13 +16,15 @@ Einleitung in modern CPP subseite mit den General Reading sachen
 
 ## Guidelines
  * [[Coding guideline]] Coding Guideline
- * Commit Guideline
+ * [[Documentation Guideline|Writing Documentation]]
+ * [[Git Guideline]] Git Guideline
 
 ## General Reading
 
 ### C++
 On Modern C++ and design patterns used in SeqAn:
 
+* [SeqAn3 architecture](https://refubium.fu-berlin.de/handle/fub188/30952) -- Dissertation von Hannes Hauswedell
 * [[Modern Cpp]] -- A list of recommended readings of modern C++
 * [[CppSessions]] -- Slides to former cpp sessions about modern C++
 * [[Concepts TS]] -- a small guide to C++ Concepts
@@ -33,7 +35,7 @@ On Modern C++ and design patterns used in SeqAn:
 ### Others
 
 * [[Agile Project Execution]] -- Be an agile samurai ⚔️! 
-
+* [Good Code Reviews🔗](https://arne-mertz.de/2017/12/code-reviews-why/) -- worth reading
 
 
 
@@ -47,37 +49,22 @@ On Modern C++ and design patterns used in SeqAn:
 
 * [[Group Organization]] -- Never miss a meeting! :question:
 
+* Ideas on [[Git Repository Structure]] :question:
 
 
 
 
 
 
-from old_home:
-  * [[Classes and Structs]] -- 
-  * [[General Design Changes]]
-  * [[Style-Guide]]
-  * [[Namespaces]]
-  * [[Function parameters]]
-  * [[Thread Safety]]
 
-TODO: rework or remove these:
-  * [[General Design Decisions]] 
-  * [[Design Patterns]]
+
+
+
 
 ## Infrastructure
 
-### Hosting / version control / contributing:
-
-  * The [[Git Repository Structure]] -- what to find where
-  * The [[Git workflow]] -- how to create commits and pull requests
-  * The [[Contributor License Agreement]] -- you need to sign this
-  * [Good Code Reviews🔗](https://arne-mertz.de/2017/12/code-reviews-why/) -- worth reading
-  * The [[Software Management]]
 
 ### Documentation
-  * [[Setup|Setting up Documentation]]
-  * [[Guidelines for Writing|Writing Documentation]]
   * [[Document Concepts|Document Concepts]]
 
 ### Testing
