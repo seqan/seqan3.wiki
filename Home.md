@@ -11,40 +11,26 @@
 
 # General Reading
 
-## C++ - On Modern C++ and design patterns
-
-* [SeqAn3 architecture](https://refubium.fu-berlin.de/handle/fub188/30952) -- Dissertation von Hannes Hauswedell
-* [[Modern Cpp]] -- A list of recommended readings of modern C++
-* [[CppSessions]] -- Slides to former cpp sessions about modern C++
-* [[Concepts TS]] -- a small guide to C++ Concepts
-* [[Dynamic and Static Polymorphism]]
-* [[Ranges]] -- a small guide to C++ Ranges
-* [CRTP 🔗](https://www.fluentcpp.com/2017/05/12/curiously-recurring-template-pattern/) -- the Curiously Recurring Template Pattern
+## Modern C++ and design patterns
+ * [SeqAn3 architecture](https://refubium.fu-berlin.de/handle/fub188/30952) -- Dissertation von Hannes Hauswedell
+ * [[Modern Cpp]] -- A list of recommended readings of modern C++
+ * [[CppSessions]] -- Slides to former cpp sessions about modern C++
+ * [[Concepts TS]] -- a small guide to C++ Concepts
+ * [[Dynamic and Static Polymorphism]]
+ * [[Ranges]] -- a small guide to C++ Ranges
+ * [CRTP 🔗](https://www.fluentcpp.com/2017/05/12/curiously-recurring-template-pattern/) -- the Curiously Recurring Template Pattern
 
 ## Others
-
-* [[SeqAn3 design decisions]]
-* [[Agile Project Execution]] -- Be an agile samurai ⚔️! 
-* [Good Code Reviews🔗](https://arne-mertz.de/2017/12/code-reviews-why/) -- worth reading
-
-
-
-
-
-[[Archive 2021-10]]: Old Wiki
-
+ * [[SeqAn3 design decisions]]
+ * [[Agile Project Execution]] -- Be an agile samurai ⚔️! 
+ * [Good Code Reviews🔗](https://arne-mertz.de/2017/12/code-reviews-why/) -- worth reading
 
 
 # Other links
-
-* [Weekly Todos](https://trello.com/b/r9hqtYLq/weekly-todos) -- Our Trello Board :question:
-
-* [[Core Meeting notes]] -- Summary of strategy meetings for design decisions.
-* [[Retrospectives]] -- How we conquer the world!
-
-* [[Group Organization]] -- Never miss a meeting! :question:
-
-* Ideas on [[Git Repository Structure]] :question:
-
-* ~[[Continuous Integration]]~ -> sollte enrico neu schreiben
-
+ * [Weekly Todos](https://trello.com/b/r9hqtYLq/weekly-todos) -- Our Trello Board :question:
+ * [[Core Meeting notes]] -- Summary of strategy meetings for design decisions.
+ * [[Retrospectives]] -- How we conquer the world!
+ * [[Group Organization]] -- Never miss a meeting! :question:
+ * Ideas on [[Git Repository Structure]] :question:
+ * ~[[Continuous Integration]]~ -> sollte enrico neu schreiben
+ * [[Archive 2021-10]]: Old Wiki
