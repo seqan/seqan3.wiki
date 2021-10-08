@@ -12,7 +12,7 @@ https://explainshell.com/explain?cmd=du+-sm+*+%7C+sort+-rh
 
 # Git
 
-If you prefer to use a Git GUI, we recommend sourcetree.
+If you prefer to use a Git GUI, we recommend [sourcetree](https://www.sourcetreeapp.com/).
 You can also use a commit message template that looks like this:
 ```
 ~/Repos/seqan3$ less .git/commit_msg_template.txt
