@@ -1,5 +1,7 @@
  * [[SSH]] -- connecting with ssh to the fu-berlin servers
- * Useful tools: screen/tmux, GraphViz
+ * screen/tmux
+ * fzf
+ * GraphViz
 
 # Useful bash commands
 - Access problems: `chmod a+rwx FILE` (all users -> read, write & execute permissions)
