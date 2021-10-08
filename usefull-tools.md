@@ -1,4 +1,4 @@
- * [[SSH]] -- ssh in connection with the fu-berlin servers
+ * [[SSH]] -- connecting with ssh to the fu-berlin servers
  * Useful tools: screen/tmux, GraphViz
 
 # Useful bash commands
