@@ -1,8 +1,8 @@
  * [[SSH]] -- connecting with ssh to the fu-berlin servers
- * [screen](https://www.gnu.org/software/screen/screen.html) -- running programms even when loosing your ssh connection
- * [tmux](https://github.com/tmux/tmux/wiki) -- same as screen but newer and cooler
- * [fzf](https://github.com/junegunn/fzf) -- quick file/folder selection, improve ctrl-r in shell and much more
- * [miniconda](https://docs.conda.io/en/latest/miniconda.html) -- install software in user space
+ * [screen 🔗](https://www.gnu.org/software/screen/screen.html) -- running programms even when loosing your ssh connection
+ * [tmux 🔗](https://github.com/tmux/tmux/wiki) -- same as screen but newer and cooler
+ * [fzf 🔗](https://github.com/junegunn/fzf) -- quick file/folder selection, improve ctrl-r in shell and much more
+ * [miniconda 🔗](https://docs.conda.io/en/latest/miniconda.html) -- install software in user space
  * GraphViz
 
 # Useful bash commands
@@ -14,7 +14,7 @@ https://explainshell.com/explain?cmd=du+-sm+*+%7C+sort+-rh
 
 # Git
 
-If you prefer to use a Git GUI, we recommend [sourcetree](https://www.sourcetreeapp.com/).
+If you prefer to use a Git GUI, we recommend [sourcetree 🔗](https://www.sourcetreeapp.com/).
 You can also use a commit message template that looks like this:
 ```
 ~/Repos/seqan3$ less .git/commit_msg_template.txt
