@@ -4,7 +4,7 @@ Are you new to the SeqAn team? Take a look at the following pages to catch up on
 
  * [Short SeqAn Setup 🔗](http://docs.seqan.de/seqan/3-master-user/setup.html)
  * [[Build and testing our library|Tests]] (see also [Library Tests](http://docs.seqan.de/seqan/3-master-user/setup_tests.html))
- * Get to know SeqAn3 with our [tutorial 🔗](http://docs.seqan.de/seqan/3-master-user/usergroup1.html)
+ * Get to know SeqAn with our [tutorial 🔗](http://docs.seqan.de/seqan/3-master-user/usergroup1.html)
 
 # Guidelines
  * [[Coding guideline]]
