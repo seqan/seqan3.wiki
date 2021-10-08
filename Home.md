@@ -1,18 +1,18 @@
 # Getting started
- * [Short SeqAn Setup](http://docs.seqan.de/seqan/3-master-user/setup.html)
+ * [Short SeqAn Setup 🔗](http://docs.seqan.de/seqan/3-master-user/setup.html)
  * [[Build and testing our library|Tests]] (see also [Library Tests](http://docs.seqan.de/seqan/3-master-user/setup_tests.html))
- * Get to know SeqAn3 with our [tutorial](http://docs.seqan.de/seqan/3-master-user/usergroup1.html)
+ * Get to know SeqAn3 with our [tutorial 🔗](http://docs.seqan.de/seqan/3-master-user/usergroup1.html)
 
 # Guidelines
  * [[Coding guideline]]
  * [[Documentation Guideline|Writing Documentation]]
- * [Git Guideline](http://docs.seqan.de/seqan/3-master-user/about_contributing.html)
+ * [Git Guideline 🔗](http://docs.seqan.de/seqan/3-master-user/about_contributing.html)
  * [[Important life hacks and usefull tools|usefull tools]]
 
 # General Reading
 
 ## Modern C++ and design patterns
- * [SeqAn3 architecture](https://refubium.fu-berlin.de/handle/fub188/30952) -- Dissertation von Hannes Hauswedell
+ * [SeqAn3 architecture 🔗](https://refubium.fu-berlin.de/handle/fub188/30952) -- Dissertation von Hannes Hauswedell
  * [[Modern Cpp]] -- A list of recommended readings of modern C++
  * [[CppSessions]] -- Slides to former cpp sessions about modern C++
  * [[Concepts TS]] -- a small guide to C++ Concepts
@@ -23,11 +23,11 @@
 ## Others
  * [[SeqAn3 design decisions]]
  * [[Agile Project Execution]] -- Be an agile samurai ⚔️! 
- * [Good Code Reviews🔗](https://arne-mertz.de/2017/12/code-reviews-why/) -- worth reading
+ * [Good Code Reviews 🔗](https://arne-mertz.de/2017/12/code-reviews-why/) -- worth reading
 
 
 # Other links
- * [Weekly Todos](https://trello.com/b/r9hqtYLq/weekly-todos) -- Our Trello Board :question:
+ * [Weekly Todos 🔗](https://trello.com/b/r9hqtYLq/weekly-todos) -- Our Trello Board :question:
  * [[Core Meeting notes]] -- Summary of strategy meetings for design decisions.
  * [[Retrospectives]] -- How we conquer the world!
  * [[Group Organization]] -- Never miss a meeting! :question:
