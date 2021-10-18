@@ -34,7 +34,7 @@ It is also possible to build and run a group of tests by going into the folder o
 ```
 
 ## Snippet and performance tests
-Next to this there are snippets and performance (performace has only a release DCMAKE_BUILD_TYPE):
+Next to this there are snippets and performance (performance has only a release [CMAKE_BUILD_TYPE](https://cmake.org/cmake/help/latest/variable/CMAKE_BUILD_TYPE.html):
 ```bash
 ~/build/seqan3/snippet_debug$ cmake ~/Repos/seqan3/test/snippet/ -DCMAKE_BUILD_TYPE=Debug
 ~/build/seqan3/snippet_release$ cmake ~/Repos/seqan3/test/snippet/ -DCMAKE_BUILD_TYPE=Release
