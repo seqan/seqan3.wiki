@@ -16,7 +16,9 @@ or the Release mode:
 ```
 and then build one test:
 
+```bash
 ~/build/seqan3/unit_debug$ make template_inspection_test
+```
 or all tests (if possible parallel):
 ```bash
 ~/build/seqan3/unit_debug$ make -j 3
