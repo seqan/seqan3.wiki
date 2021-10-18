@@ -1,3 +1,41 @@
+# Table of contents
+- [Library structure](https://github.com/seqan/seqan3/wiki/Coding-guideline#library-structure)
+  - [Filesystem and module hierarchy](https://github.com/seqan/seqan3/wiki/Coding-guideline#Filesystem-and-module-hierarchy)
+  - [Namespaces](https://github.com/seqan/seqan3/wiki/Coding-guideline#Namespaces)
+- [File structure and naming](https://github.com/seqan/seqan3/wiki/Coding-guideline#file-structure-and-naming)
+  - [General](https://github.com/seqan/seqan3/wiki/Coding-guideline#general)
+  - [Contents](https://github.com/seqan/seqan3/wiki/Coding-guideline#contents)
+  - [Example](https://github.com/seqan/seqan3/wiki/Coding-guideline#example-2)
+  - [Exceptions](https://github.com/seqan/seqan3/wiki/Coding-guideline#exceptions)
+- [Spacing, Indention, Alignment and Naming](https://github.com/seqan/seqan3/wiki/Coding-guideline#spacing-indention-alignment-and-naming)
+  - [Indention, general formatting](https://github.com/seqan/seqan3/wiki/Coding-guideline#indention-general-formatting)
+  - [Operators and parentheses](https://github.com/seqan/seqan3/wiki/Coding-guideline#operators-and-parentheses)
+  - [Braces](https://github.com/seqan/seqan3/wiki/Coding-guideline#braces)
+  - [Variable](https://github.com/seqan/seqan3/wiki/Coding-guideline#variable)
+  - [Functions](https://github.com/seqan/seqan3/wiki/Coding-guideline#functions)
+  - [Classes and structs](https://github.com/seqan/seqan3/wiki/Coding-guideline#classes-and-structs)
+  - [Templates](https://github.com/seqan/seqan3/wiki/Coding-guideline#templates)
+- [Functions](https://github.com/seqan/seqan3/wiki/Coding-guideline#functions-1)
+  - [Function arguments and return types](https://github.com/seqan/seqan3/wiki/Coding-guideline#function-arguments-and-return-types)
+  - [Function argument number and order](https://github.com/seqan/seqan3/wiki/Coding-guideline#function-argument-number-and-order)
+  - [Function templates](https://github.com/seqan/seqan3/wiki/Coding-guideline#function-templates)
+  - [Member functions](https://github.com/seqan/seqan3/wiki/Coding-guideline#member-functions)
+  - [Free functions](https://github.com/seqan/seqan3/wiki/Coding-guideline#free-functions)
+- [Metafunctions - "functions" always evaluated at compile time](https://github.com/seqan/seqan3/wiki/Coding-guideline#metafunctions---functions-always-evaluated-at-compile-time)
+  - [Value metafunctions](https://github.com/seqan/seqan3/wiki/Coding-guideline#value-metafunctions)
+  - [Type metafunctions](https://github.com/seqan/seqan3/wiki/Coding-guideline#type-metafunctions)
+- [Exceptions](https://github.com/seqan/seqan3/wiki/Coding-guideline#exceptions-1)
+  - [Rules for SeqAn3 on Exception-Safety](https://github.com/seqan/seqan3/wiki/Coding-guideline#rules-for-seqan3-on-exception-safety)
+  - [Rules for SeqAn3 for the noexcept specifier](https://github.com/seqan/seqan3/wiki/Coding-guideline#rules-for-seqan3-for-the-noexcept-specifier)
+  - [Exception-Safety](https://github.com/seqan/seqan3/wiki/Coding-guideline#exception-safetys)
+  - [The noexcept specifier](https://github.com/seqan/seqan3/wiki/Coding-guideline#the-noexcept-specifier)
+- [Thread Safety](https://github.com/seqan/seqan3/wiki/Coding-guideline#thread-safety)
+
+
+
+---
+---
+
 # Library structure
 
 There are three structures or hierarchies in the library:
@@ -242,7 +280,7 @@ General:
 Global variables:
   * should be `inline` **and** `constexpr`
 
-## Examples I
+### Examples I
 
 ```c++
 // brace-initialize, don't use =
@@ -346,7 +384,7 @@ Linebreaks:
 Alignment:
   * if you have linebreaks, align lines after opening `<`
 
-## Examples
+### Examples
 
 ### Functions and function templates
 ```c++
