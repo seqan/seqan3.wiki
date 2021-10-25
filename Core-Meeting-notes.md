@@ -1,3 +1,12 @@
+### 2021-10-24 (@smehringer)
+* Marcel is not part of the core team anymore but writes his thesis. He is also taken out of 2nd review but can be selected for certain PRs that needs his expert level :fire_extinguisher:.
+* Simon checks the benchmark regressions
+* Enrico will release the SDSL as-is
+* discussed https://github.com/seqan/seqan3/pull/2770
+* discussed https://github.com/seqan/seqan3/pull/2769
+* discussed https://github.com/seqan/seqan3/pull/2752
+
+
 ### 2021-04-12 (@marehr)
 * We talked about file positioning and seeking to records, see [Resolution](https://github.com/seqan/seqan3/pull/2501#issuecomment-817729598)
 * We talked about the problem with `seqan3::alphabet_size` and the restriction that `uint32_t/uint64_t` (on 32bit / 64bit) aren't alphabets, see [Discussion](https://github.com/seqan/product_backlog/issues/200#issuecomment-817758406)
