@@ -79,7 +79,7 @@ seqan3/all.hpp                      // global meta-header that provides all of t
   * `namespace seqan3`: everything, except the following exceptions
   * `namespace seqan3::detail`: all free/global functions, metafunctions, static variables and class definitions that are considered implementation detail and **not part of the API** (and not a private/protected member of a class)
   * `namespace seqan3::view`: seqan-defined views (usually in `seqan3/range/view`)
-  * `namespace std`: overloads of `std::` functions like  `std::begin` (rarely)
+  * `namespace std`: overloads of `std::` functions like  `std::begin` (rarely) (We write `a std::...` as we read it as `[stood]::...`.)
   * nothing should be in the global namespace
   * never have `using namespace ...` in a header file, except inside the test framework
 
