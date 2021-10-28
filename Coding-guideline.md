@@ -45,22 +45,22 @@ There are three structures or hierarchies in the library:
 
 ## Filesystem and module hierarchy
 
-* The library is structured into modules and sub-modules, represented by directories.
-* **Modules** are sub-directories of the top-level include directory.
-* **Sub-modules** are all sub-directories of module directories with the exception of sub-folders called `detail` (see below).
-* Modules and sub-modules may contain a **`detail` folder** that does not constitute a sub-module, it belongs to the (sub-)module it is in and contains implementation detail (all headers inside are not part of the API / may change at any time).
+* The library is structured into modules and submodules, represented by directories.
+* **Modules** are subdirectories of the top-level include directory.
+* **Submodules** are all subdirectories of module directories except subfolders called `detail` (see below).
+* Modules and submodules may contain a **`detail` folder** that does not constitute a submodule, it belongs to the (sub-)module it is in and contains implementation detail (all headers inside are not part of the API / may change at any time).
 * There are no sub-sub-modules, a third level folder is only allowed, if it is a `detail` folder.
 * All (sub-)modules must provide a **"meta-header"**, called `all.hpp`.
-  * The meta-header includes all headers of the module (except those with `_detail` in their name) and all of its sub-modules' meta-headers (but not explicitly any content from a `detail` sub-directory).
-  * Unless otherwise required the order of includes shall be alphabetical with sub-modules before files [this is also the filesystem's order]
+  * The meta-header includes all headers of the module (except those with `_detail` in their name) and all of its submodules' meta-headers (but not explicitly any content from a `detail` subdirectory).
+  * Unless otherwise required the order of includes shall be alphabetical with submodules before files [this is also the filesystem's order]
   * There is a top-level "meta-header" that includes all modules.
-  * The meta-header defines a doxygen module of it's name for the documentation.
+  * The meta-header defines a Doxygen module of it's name for the documentation.
   * Library headers should never include `all.hpp` from other (sub-)modules, always include exactly the header required.
-* All **documented** entities that are not members (files, free functions, classes...) shall set the documentation property `\ingroup MODULENAME` to their respective (sub-)module, i.e. the name of the folder they are in, except where this is called `detail` (in that case it is it's parent).
+* All **documented** entities that are not members (files, free functions, classes...) shall set the documentation property `\ingroup MODULENAME` to their respective (sub-)module, i.e. the name of the folder they are in, except where this is called `detail` (in that case it is its parent).
 * We should include as few as possible in the headers.
   * This applies to both `std::` and `seqan3::`.
-  * In snippets, we can be more verbose, i.e. including <vector>, even though it is already included by some seqan3 header.
-  * In projects: `hpp` should only include what is needed in the header. `cpp` should include what is additionally needed. But it would also make sense to use as few as possible in the cpp.
+  * In snippets, we can be more verbose, i.e. including `<vector>`, even though it is already included by some seqan3 header.
+  * In projects: `hpp` should only include what is needed in the header. `cpp` should include what is additionally needed. But it would also make sense to use as few as possible in the `cpp`.
   * The reasoning for `hpp` is that you want to include as few as possible since multiple translation units might include the header, but the "implementation" is provided via some `cpp` which then might be linked.
 
 ### Example
@@ -130,11 +130,11 @@ void my_public_function()
     * all-lower snake_case
     * only lower case standard characters `[a-z]` and underscore!
     * generalised singular (`concept.hpp` instead of `concepts.hpp`)
-    * if all the content of a file is inside the `namespace seqan3::detail`, the filename shall end `_detail.hpp` or the file be placed in a `detail` sub-directory
-  * **utf8:** All files are expected to be UTF-8 encoded. Special characters are allowed in documentation and string literals, but not in regular code (function names etc) and file names.
+    * if all the content of a file is inside the `namespace seqan3::detail`, the filename shall end `_detail.hpp` or the file be placed in a `detail` subdirectory
+  * **utf8:** All files are expected to be UTF-8 encoded. Special characters are allowed in documentation and string literals, but not in regular code (function names etc.) and file names.
   * **self-contained:** every header shall include every other header that it needs.
   * `seqan3/core/platform.hpp`: every header that doesn't include another SeqAn3 header shall include `seqan3/core/platform.hpp`.
-  * **visibility:** every header that is not in a `detail` subfolder or contains `_detail` in it's name is considered part of the API and may be directly included by users of the library.
+  * **visibility:** every header that is not in a `detail` subfolder or contains `_detail` in its name is considered part of the API and may be directly included by users of the library.
 
 ## Contents
 
@@ -143,7 +143,7 @@ void my_public_function()
      2. Update the year if necessary.
      3. Don't add an Author line, instead add it to doc (see below).
   2. **File-Documentation:**
-     1. `\file` This says doxygen that the documentation block belongs to this file
+     1. `\file` This says Doxygen that the documentation block belongs to this file
      2. `\brief` + one-line description starting with upper case and ending in `.`
      3. `\author your name <your AT mail.com>`
      4. ~~`\ingroup MODULENAME`~~ (files don't get this!)
@@ -200,7 +200,7 @@ void my_public_function()
 ### Headers only in Debug
 In some cases you need headers only in DEBUG mode, e.g. when `static_assert`ing a concept. In these cases you may include the header inside the DEBUG block, but only if this actually improves readability of the file.
 
-*10 different DEBUG block which each include different headers **do not** improve readability, in this case please move everything to an extra `_detail.hpp`.*
+*10 different DEBUG blocks which each include different headers **do not** improve readability, in this case please move everything to an extra `_detail.hpp`.*
 
 
 # Spacing, Indention, Alignment and Naming
@@ -211,7 +211,7 @@ In some cases you need headers only in DEBUG mode, e.g. when `static_assert`ing 
      * indention larger than four may be used to achieve alignment (see below)
   * indent every scope, except namespaces
   * always place opening brace on newline
-  * no trailing whitespaces. EVER.
+  * no trailing whitespace. EVER.
   * maximum line length is 120.
 
 ## Operators and parentheses
@@ -223,7 +223,7 @@ Some basic rules:
   * comparison `==`, `!=`, `<`, `>`, `<=`, `>=` always a space before, always a newline or space after
   * bitshift/stream `<<`, `>>` – always a space before, always a newline or space after
   * subscript `[`, `]` never a space before either, never a space after `[`
-  * references `&`, `&&` – always a space before, always a space after (unless variable omitted in function decleration)
+  * references `&`, `&&` – always a space before, always a space after (unless variable omitted in function declaration)
 
 Parenthesis `(` and `)`:
   * do not use for casts, use c++ style casts instead (usually `static_cast<>()`)
@@ -250,7 +250,7 @@ my_enum e = my_enum::FOO |
             my_enum::BAR |
             my_enum::BAX;
 ```
-* An exception to this rule is the pipe-symbol in the context of range and views where it is put on the beginning of the line, either aligned with a pipe-symbol on the previous line, or with the assignmen-operator:
+* An exception to this rule is the pipe-symbol in the context of range and views where it is put on the beginning of the line, either aligned with a pipe-symbol on the previous line, or with the assignment operator:
 ```cpp
 auto v = foo | view::bar
              | view::bax;
@@ -274,7 +274,7 @@ General:
 ## Variable
 
 General:
-  * for all types that are not builtin arithmetic types, use brace initialization if at all possible (not `()` or `=`
+  * for all types that are not built-in arithmetic types, use brace initialization if at all possible (not `()` or `=`
   * initialise all variables upon declaration, unless you really know what you are doing (if in doubt, initialise with empty `{}`)
 
 `const`-ness:
@@ -343,17 +343,17 @@ Spacing (independent of declaration, definition or invocation):
   * no space before, no space after `(`
   * always a newline/`;` after `)` except when using trailing return type
 
-Linebreaks:
+Line breaks:
   * you may always put different argument on individual lines for improved readability, especially in function definitions
-  * if you put one argument on an extra line, put each on it's own line
+  * if you put one argument on an extra line, put each on its own line
   * if you do, also do this for template arguments if you have a function template
-  * if all arguments are on individual lines, but you still exceed line length 120, move `constexpr` or `inline` and the return value to it's own line
+  * if all arguments are on individual lines, but you still exceed line length 120, move `constexpr` or `inline` and the return value to its own line
 
 Alignment:
-  * if you have linebreaks, align lines after opening `(`
+  * if you have line breaks, align lines after opening `(`
 
 
-  * place `inline` or`constexpr` **before** the return type of the function (note that in contrast to variable definitions the `constexpr` keyword does not make the influence the return type of the function so it doesn't go to the right of the type)
+  * place `inline` or `constexpr` **before** the return type of the function (note that in contrast to variable definitions the `constexpr` keyword does not make the influence the return type of the function, so it doesn't go to the right of the type)
 
 Empty lines in function body:
   * No double-newlines, ever.
@@ -361,7 +361,7 @@ Empty lines in function body:
   * Always empty newline after `}` that closes a scope.
   * Newline after for-loop body that doesn't have `{}` is highly recommended
   * No strict rules otherwise; try to improve readability.
-  * e.g. if a function only has three statements, it may be ok to not have any empty lines. If it is longer, group statements.
+  * e.g. if a function only has three statements, it may be OK to not have any empty lines. If it is longer, group statements.
 
 ## Classes and structs
 
@@ -382,12 +382,12 @@ Spacing:
   * template usage or specialization has no space before opening
   * no space between multiple closing `>`
 
-Linebreaks:
+Line breaks:
   * you may always put template parameters on individual lines for improved readability
-  * you are required to to this for function templates where the function parameters are also on individual lines
+  * you are required to this for function templates where the function parameters are also on individual lines
 
 Alignment:
-  * if you have linebreaks, align lines after opening `<`
+  * if you have line breaks, align lines after opening `<`
 
 ### Examples
 
@@ -424,7 +424,7 @@ We distinguish between
 Basics:
   * in-parameters are parameters that are only read from in the function
     1. shall be `type variable` (copy) if you want a copy inside function
-    2. shall be `type const variable` for small builtins, i.e. mainly arithmetic types
+    2. shall be `type const variable` for small built-ins, i.e. mainly arithmetic types
     3. shall be `type const & variable` for specific class types
     4. shall be `type && variable` for parameters with type deduction (templated parameters)
     5. shall be `type const & /**/` for type-only parameters / tags
@@ -433,7 +433,7 @@ Basics:
   * out-parameters are parameters that are only written to
     * shall be return values (if multiple return values, put them in `std::tuple<>`)
     * in case you need to specialize over the type of the out-parameter, treat it as in-out
-  * ordering shall be 1. in-out, 2. in, 3. in (tags and pure type paramters)
+  * ordering shall be 1. in-out, 2. in, 3. in (tags and pure type parameters)
 
 ```c++
 void foobar(type3 & in_out, type4 const & in, tag_type const & /**/)
@@ -447,7 +447,7 @@ Reasons:
     4. Since the type before the `&&` is subject to type deduction, the type is not an [rvalue reference](http://en.cppreference.com/w/cpp/language/reference#Rvalue_references), but a [forwarding reference](http://en.cppreference.com/w/cpp/language/reference#Forwarding_references). This implies that it can resolve to `&`, `&&` and also `const &` so it is more generic than only `const &`. This is especially important for objects that are not `const`-iterable like certain ranges.
     5. If you are not going to use an argument's value, omit the variable to enable compiler optimization.
   * out-parameters
-    1. Since C++17 there is guaranteed copy elision on return values so we don't need to worry about it and just return. There are also so called structured bindings to easily access the return values.
+    1. Since C++17 there is guaranteed copy elision on return values, so we don't need to worry about it and just return. There are also so-called structured bindings to easily access the return values.
 
 ## Function argument number and order
 
@@ -674,7 +674,7 @@ int my_function(t & v) noexcept(noexcept(std::declval<t &>().size()))
 
 * Functions that are declared `noexcept`
 * Construction of trivial types (e.g. `int`)
-* Explicitly defaulted constructor and assignment operator `foo() = defaulted;` (c++11) are **implicitely noexcept and constexpr if they can** (see [stack overflow](https://stackoverflow.com/questions/36161188/is-a-defaulted-constructor-assignment-noexcept-constexpr-by-default) which references [the standard](http://eel.is/c++draft/dcl.fct.def.default#2))
+* Explicitly defaulted constructor and assignment operator `foo() = defaulted;` (c++11) are **implicitly noexcept and constexpr if they can** (see [stack overflow](https://stackoverflow.com/questions/36161188/is-a-defaulted-constructor-assignment-noexcept-constexpr-by-default) which references [the standard](http://eel.is/c++draft/dcl.fct.def.default#2))
 
 #### Recommended reading
 
