@@ -57,6 +57,11 @@ There are three structures or hierarchies in the library:
   * The meta-header defines a doxygen module of it's name for the documentation.
   * Library headers should never include `all.hpp` from other (sub-)modules, always include exactly the header required.
 * All **documented** entities that are not members (files, free functions, classes...) shall set the documentation property `\ingroup MODULENAME` to their respective (sub-)module, i.e. the name of the folder they are in, except where this is called `detail` (in that case it is it's parent).
+* We should include as few as possible in the headers.
+  * This applies to both `std::` and `seqan3::`.
+  * In snippets, we can be more verbose, i.e. including <vector>, even though it is already included by some seqan3 header.
+  * In projects: `hpp` should only include what is needed in the header. `cpp` should include what is additionally needed. But it would also make sense to use as few as possible in the cpp.
+  * The reasoning for `hpp` is that you want to include as few as possible since multiple translation units might include the header, but the "implementation" is provided via some `cpp` which then might be linked.
 
 ### Example
 
