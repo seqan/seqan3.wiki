@@ -6,6 +6,8 @@
 * discussing SeqAn 2.5 Release - We want to release. https://github.com/seqan/seqan/issues/2469
 * we are sad that we have to talk about windows: https://github.com/seqan/seqan/issues/2468
 * discussed how to integrate all seqan developers
+* we discussed how to approach the next big goals
+* disussing how to deal with modules that are libraries, that are not header only (Big discussion for sometime else)
 
 ### 2021-10-24 (@smehringer)
 * Marcel is not part of the core team anymore but writes his thesis. He is also taken out of 2nd review but can be selected for certain PRs that needs his expert level :fire_extinguisher:.
