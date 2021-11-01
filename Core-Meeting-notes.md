@@ -1,3 +1,12 @@
+### 2021-11-01 (@SGSSGene)
+* discussed benchmark, noted only std::forward_list related are issues are slow, and will not be solved for 3.1.0
+* discussed https://github.com/seqan/seqan3/pull/2868 - Resolution: Using 2. solution (as in the PR), but using `static_assert` instead of a `require`. and restricting only on `char`.
+* discussed https://github.com/seqan/seqan3/pull/2869 - And all related I/O will not be part of 3.1.0
+* discussed https://github.com/seqan/seqan3/pull/2841 - Simon will check and report today
+* discussing SeqAn 2.5 Release - We want to release. https://github.com/seqan/seqan/issues/2469
+* we are sad that we have to talk about windows: https://github.com/seqan/seqan/issues/2468
+* discussed how to integrate all seqan developers
+
 ### 2021-10-24 (@smehringer)
 * Marcel is not part of the core team anymore but writes his thesis. He is also taken out of 2nd review but can be selected for certain PRs that needs his expert level :fire_extinguisher:.
 * Simon checks the benchmark regressions
