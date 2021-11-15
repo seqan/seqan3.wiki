@@ -1,4 +1,4 @@
-### 2021-11-15 (@SGSSGene)
+### 2021-11-15 (@smehringer)
 * We will work on dropping gcc 7 and 8.
 * We will rip out the argument parser to it's own repo but include it back to seqan3 as a submodule.
 
