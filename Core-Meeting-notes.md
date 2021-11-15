@@ -1,3 +1,7 @@
+### 2021-11-15 (@SGSSGene)
+* We will work on dropping gcc 7 and 8.
+* We will rip out the argument parser to it's own repo but include it back to seqan3 as a submodule.
+
 ### 2021-11-01 (@SGSSGene)
 * discussed benchmark, noted only std::forward_list related are issues are slow, and will not be solved for 3.1.0
 * discussed https://github.com/seqan/seqan3/pull/2868 - Resolution: Using 2. solution (as in the PR), but using `static_assert` instead of a `require`. and restricting only on `char`.
