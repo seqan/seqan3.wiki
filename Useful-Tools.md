@@ -7,7 +7,7 @@
 
 # Useful bash commands
 - Access problems: `chmod a+rwx FILE` (all users -> read, write & execute permissions)
-- How much space do I use? `du -sh * | sort -rh`
+- How much space do I use? `du -sh * | sort -rh`; or use `ncdu`
 
 Useful page to interpret bash commands:
 https://explainshell.com/explain?cmd=du+-sm+*+%7C+sort+-rh
