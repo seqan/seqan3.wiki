@@ -12,7 +12,7 @@ Are you new to the SeqAn team? Take a look at the following pages to catch up on
  * [[Documentation Guideline|Writing Documentation]]
  * [Git Guideline 🔗](http://docs.seqan.de/seqan/3-master-user/about_contributing.html)
  * [[Github Review Process]]
- * [[Important life hacks and usefull tools|usefull tools]]
+ * [[Important life hacks and usefull tools|Useful Tools]]
 
 # General Reading
 
