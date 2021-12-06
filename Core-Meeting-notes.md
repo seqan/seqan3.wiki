@@ -1,4 +1,8 @@
 ### 2021-11-15 (@smehringer)
+* The variable `bgzf_thread_count` will not be static anymore (see https://github.com/seqan/seqan3/pull/2752)
+* We will probably use the b.i.o. library from hannes for vcf and bcf and maybe also the other formats at some point. New contributions should go to the bio library.
+
+### 2021-11-15 (@smehringer)
 * We will work on dropping gcc 7 and 8.
 * We will rip out the argument parser to it's own repo but include it back to seqan3 as a submodule.
 
