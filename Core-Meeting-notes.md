@@ -1,3 +1,7 @@
+### 2021-12-13 (@smehringer)
+* We will drop c++17 https://github.com/seqan/seqan3/pull/2915
+* The sharg parser will get its own std module
+
 ### 2021-11-15 (@smehringer)
 * The variable `bgzf_thread_count` will not be static anymore (see https://github.com/seqan/seqan3/pull/2752)
 * We will probably use the b.i.o. library from hannes for vcf and bcf and maybe also the other formats at some point. New contributions should go to the bio library.
