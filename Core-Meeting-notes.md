@@ -1,3 +1,8 @@
+### 2022-02-07 (@smehringer)
+* We will not provide a `seqan3/all.hpp` header (reasoning here: https://github.com/seqan/seqan3/issues/2936)
+* We will instead provide a script for header replacements (see issue https://github.com/seqan/product_backlog/issues/414)
+* we want to support gcc-12 and will then drop gcc-9
+
 ### 2021-12-13 (@smehringer)
 * We will drop c++17 https://github.com/seqan/seqan3/pull/2915
 * The sharg parser will get its own std module
