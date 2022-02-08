@@ -98,6 +98,8 @@ nano app/cdash/public/api/v1/index.php # see diff
 
 ```bash
 nano bootstrap/app.php
+```
+
 ```php
 <?php
 
