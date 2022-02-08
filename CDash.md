@@ -97,7 +97,7 @@ nano app/cdash/public/api/v1/index.php # see diff
  ```
 
 ```bash
-nano bootstrap/app.php
+nano bootstrap/app.php # Add header 
 ```
 
 ```php
@@ -105,4 +105,14 @@ nano bootstrap/app.php
 
 header('Access-Control-Allow-Origin: https://cdash.openms.de');
 header('Access-Control-Allow-Headers: *');
+```
+
+```bash
+nano /srv/data/cdash/.htaccess # Add redirect rule
+```
+
+```
+    # Redirect to HTTPS
+    RewriteCond %{HTTPS} off
+    RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 ```
