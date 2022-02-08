@@ -95,3 +95,12 @@ nano app/cdash/public/api/v1/index.php # see diff
  $Project = new Project();
  $Project->Id = $projectid;
  ```
+
+```bash
+nano bootstrap/app.php
+```php
+<?php
+
+header('Access-Control-Allow-Origin: https://cdash.openms.de');
+header('Access-Control-Allow-Headers: *');
+```
