@@ -3,6 +3,7 @@
  * [fzf 🔗](https://github.com/junegunn/fzf) -- quick file/folder selection, improve ctrl-r in shell and much more
  * [miniconda 🔗](https://docs.conda.io/en/latest/miniconda.html) -- install software in user space
  * [ncdu 🔗](https://dev.yorhel.nl/ncdu/man2) -- interactive disk usage; e.g. `ncdu -xr ~`
+ * [[gdb]] -- gdb to debug your code (sometimes faster than printf)
  * GraphViz
 
 # Useful bash commands
