@@ -1,3 +1,6 @@
+### 2022-03-09 (@smehringer)
+* Decisions on API for `seqan3::concatenated_sequences`. See https://github.com/seqan/seqan3/pull/2947
+
 ### 2022-02-07 (@smehringer)
 * We will not provide a `seqan3/all.hpp` header (reasoning here: https://github.com/seqan/seqan3/issues/2936)
 * We will instead provide a script for header replacements (see issue https://github.com/seqan/product_backlog/issues/414)
