@@ -12,6 +12,7 @@
 # Useful bash commands
 - Access problems: `chmod a+rwx FILE` (all users -> read, write & execute permissions)
 - How much space do I use? `du -sh * | sort -rh`; or use `ncdu`
+- How much memory is my program using? `/usr/bin/time -v <your program>` and check the "Maximum resident set size"
 
 Useful page to interpret bash commands:
 https://explainshell.com/explain?cmd=du+-sm+*+%7C+sort+-rh
