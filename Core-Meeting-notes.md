@@ -1,3 +1,10 @@
+### 2022-03-15 (@smehringer)
+* We would like the cmake stuff that is currently maintained in seqan3, the app template and external modules like the sharg parser to be maintained ONLY in the app template. Afterwards all apps and libraries can pull the changes. @eseiler will test this with the app-template and the sharg-parser and discuss the reasoning and track progress here: https://github.com/seqan/product_backlog/issues/395
+* After deciding on `seqan3::concatenated_sequences` last week, we did not consider [this](https://github.com/seqan/seqan3/pull/2947#issuecomment-1062867567) so we will not change the template parameter of `seqan3::concatenated_sequences` until other use-cases arise.
+* We will keep the `seqan3::concatenated_sequences::value_type` member because we need it for the random access iterator. 
+
+
+
 ### 2022-03-09 (@smehringer)
 * Decisions on API for `seqan3::concatenated_sequences`. See https://github.com/seqan/seqan3/pull/2947
 
