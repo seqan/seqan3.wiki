@@ -1,3 +1,9 @@
+### 2022-03-28 (@smehringer)
+* Although `seqan3::floating_point` is slightly different than `std::floating_point` >= GCC10, it wasn't API stable so we will deprecate  the seqan3 concept
+* We will keep `seqan3::arithmetic`, `seqan3::implicitly_convertible_to`, `seqan3::explicitly_convertible_to`, `seqan3::builtin_character`, `seqan3::trivially_destructible`, `seqan3::trivially_copyable`, `seqan3::trivial`, `seqan3::standard_layout`, `seqan3::weakly_assignable_from` as their counter part does not exist in the stl (their usage should be checked)
+* All of the above will live in `/utility/concept.hpp` no mention of exposition only.
+* `weakly_equality_comparable_with`, `weakly_ordered_with` and their traits will be probably moved directly to the alphabet module were they are needed. If not we will discuss the new location.
+
 ### 2022-03-15 (@smehringer)
 * We would like the cmake stuff that is currently maintained in seqan3, the app template and external modules like the sharg parser to be maintained ONLY in the app template. Afterwards all apps and libraries can pull the changes. @eseiler will test this with the app-template and the sharg-parser and discuss the reasoning and track progress here: https://github.com/seqan/product_backlog/issues/395
 * After deciding on `seqan3::concatenated_sequences` last week, we did not consider [this](https://github.com/seqan/seqan3/pull/2947#issuecomment-1062867567) so we will not change the template parameter of `seqan3::concatenated_sequences` until other use-cases arise.
