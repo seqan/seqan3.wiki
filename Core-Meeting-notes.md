@@ -1,3 +1,7 @@
+### 2022-04-25 (@smehringer)
+* Since we already have GCC-12 support but need the upstream bugfix in range-v3 we will concentrate on becoming independent. See https://github.com/seqan/product_backlog/issues/124
+* We will improve the dna4 complement functionality and provide a piece of documentation for dna4_simdifyable (https://github.com/seqan/seqan3/issues/1970#issuecomment-1098788971)
+
 ### 2022-03-28 (@smehringer)
 * Although `seqan3::floating_point` is slightly different than `std::floating_point` >= GCC10, it wasn't API stable so we will deprecate  the seqan3 concept
 * We will keep `seqan3::arithmetic`, `seqan3::implicitly_convertible_to`, `seqan3::explicitly_convertible_to`, `seqan3::builtin_character`, `seqan3::trivially_destructible`, `seqan3::trivially_copyable`, `seqan3::trivial`, `seqan3::standard_layout`, `seqan3::weakly_assignable_from` as their counter part does not exist in the stl (their usage should be checked)
