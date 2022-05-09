@@ -1,3 +1,7 @@
+### 2022-05-09 (@smehringer)
+* CTD format support (via TDL): For now, we will ignore the help_page specific functions like `add_list_item`,... . Subcommands will create individual export-help nodes (e.g. yara indexer --export-help CTD). The user has to call --export-help for each submodule. 
+* `views::join_with` and `views::zip` go into the [utility] folder because of their dependency on seqan3 detail functionality. Documentation will be kept to a minimum and the standard is being referenced.
+
 ### 2022-04-25 (@smehringer)
 * Since we already have GCC-12 support but need the upstream bugfix in range-v3 we will concentrate on becoming independent. See https://github.com/seqan/product_backlog/issues/124
 * We will improve the dna4 complement functionality and provide a piece of documentation for dna4_simdifyable (https://github.com/seqan/seqan3/issues/1970#issuecomment-1098788971)
