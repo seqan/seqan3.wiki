@@ -10,7 +10,7 @@
  * GraphViz
 
 # Useful bash commands
-- Access problems: `chmod a+rwx FILE` (all users -> read, write & execute permissions)
+- Access problems: `chmod a+rwX FILE` (all users -> read(r), write(w) & search of directories (X))
 - How much space do I use? `du -sh * | sort -rh`; or use `ncdu`
 - How much memory is my program using? `/usr/bin/time -v <your program>` and check the "Maximum resident set size"
 
