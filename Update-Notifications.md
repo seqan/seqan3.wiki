@@ -1,3 +1,5 @@
+# Outdated, find new version here: https://sharg.vercel.app/usr/html/about_update_notifications.html
+
 Outdated software is a huge issue in science workflows. Especially when the software is not part of the packaging provided by the operating system, it tends to be installed once and never updated.
 
 We provide update notifications as a convenient service to app users so that they immediately see when a new version is available. When we assume that an application is being run by its developer we nag the developer to also keep their checkout of the SeqAn library up-to-date. This ensures new features get to app developers faster, applications have fewer bugs, and we receive fewer bug reports on outdated versions.
