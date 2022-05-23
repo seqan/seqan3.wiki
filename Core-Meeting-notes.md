@@ -1,4 +1,4 @@
-### 2022-06-23 (@sgssgene)
+### 2022-06-23 (@SGSSGene)
 * PR on new seqan3::ranges::to fixes some other issues, which will have to be touched again in the future.
 * clang-format is assume. We decided to automatic generate for every PR an additional commit which formats the PR. Pro: no dev has to learn/use clang-format themself, always newest clang-format. Con: might give conflicts while pushing. We will see how this works and change our method if it doesn't work.
 * Discussing some problems about the CI with documentation deployment. (enrico suggest workaround)
