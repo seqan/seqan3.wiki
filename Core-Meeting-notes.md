@@ -1,3 +1,9 @@
+### 2022-06-23 (@sgssgene)
+* PR on new seqan3::ranges::to fixes some other issues, which will have to be touched again in the future.
+* clang-format is assume. We decided to automatic generate for every PR an additional commit which formats the PR. Pro: no dev has to learn/use clang-format themself, always newest clang-format. Con: might give conflicts while pushing. We will see how this works and change our method if it doesn't work.
+* Discussing some problems about the CI with documentation deployment. (enrico suggest workaround)
+
+
 ### 2022-05-09 (@smehringer)
 * CTD format support (via TDL): For now, we will ignore the help_page specific functions like `add_list_item`,... . Subcommands will create individual export-help nodes (e.g. yara indexer --export-help CTD). The user has to call --export-help for each submodule. 
 * `views::join_with` and `views::zip` go into the [utility] folder because of their dependency on seqan3 detail functionality. Documentation will be kept to a minimum and the standard is being referenced.
