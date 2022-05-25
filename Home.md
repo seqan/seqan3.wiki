@@ -8,7 +8,8 @@ Are you new to the SeqAn team? Take a look at the following pages to catch up on
  * [![Text us on Gitter](https://img.shields.io:/gitter/room/seqan/lobby?label=Text%20us&logo=gitter&logoColor=brightgreen)](https://gitter.im/seqan/Lobby)
 
 # Guidelines
- * [[Coding guideline]]
+ * [[Coding guideline]] -- clang-format takes care of most things
+ * [[Rebasing clang-format commits with git absorb]]
  * [[Documentation Guideline|Writing Documentation]]
  * [Git Guideline 🔗](http://docs.seqan.de/seqan/3-master-user/about_contributing.html)
  * [[Github Review Process]]
