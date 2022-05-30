@@ -1,4 +1,8 @@
-### 2022-06-23 (@SGSSGene)
+### 2022-05-30 (@SGSSGene)
+* Change clang format currently depends on PRs being on the current master to get the correct `changed files` names (to only run on changed files). This will be changed by rebasing a separate branch on current master automatically and take the `changed files` diff from there before running clang format. Dependency resolved.
+* sharg parser: To avoid 3 config classes we will only have one config class that needs to explicitly stated in the `parser.add_[...]` call. E.g. `add_option(v, sharg::config{.short_id = 'a'})`. See considerations here: https://github.com/seqan/sharg-parser/issues/76#issuecomment-1140978457
+
+### 2022-05-23 (@SGSSGene)
 * PR on new seqan3::ranges::to fixes some other issues, which will have to be touched again in the future.
 * clang-format is assume. We decided to automatic generate for every PR an additional commit which formats the PR. Pro: no dev has to learn/use clang-format themself, always newest clang-format. Con: might give conflicts while pushing. We will see how this works and change our method if it doesn't work.
 * Discussing some problems about the CI with documentation deployment. (enrico suggest workaround)
