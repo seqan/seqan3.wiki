@@ -18,7 +18,9 @@ cd Repos/cmp_benchmarks
 ```
 
 Results from 3.1.0 vs 3.2.0:
-* [significant_diffs.txt](https://github.com/seqan/seqan3/files/8919079/significant_diffs.txt)
-* [significant_decr.txt](https://github.com/seqan/seqan3/files/8919077/significant_decr.txt)
-* [significant_incr.txt](https://github.com/seqan/seqan3/files/8919081/significant_incr.txt)
+* [significant_diffs.txt](https://github.com/seqan/seqan3/files/8919079/significant_diffs.txt) - 
+[significant_diffs.csv](https://github.com/seqan/seqan3/files/8919105/significant_diffs.csv)
+* [significant_decr.txt](https://github.com/seqan/seqan3/files/8919077/significant_decr.txt) - [significant_decr.csv](https://github.com/seqan/seqan3/files/8919104/significant_decr.csv)
+* [significant_incr.txt](https://github.com/seqan/seqan3/files/8919081/significant_incr.txt) - 
+[significant_incr.csv](https://github.com/seqan/seqan3/files/8919106/significant_incr.csv)
 
