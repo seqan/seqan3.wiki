@@ -16,3 +16,9 @@ cd Repos/cmp_benchmarks
     -s ../seqan3/ -r ../../../Repos/seqan3/test/performance/ -o ../seqan3_cmp_benchmarks_results/ \
     -g /group/ag_abi/software/bin/g++-11.2
 ```
+
+Results from 3.1.0 vs 3.2.0:
+* [significant_diffs.txt](https://github.com/seqan/seqan3/files/8919079/significant_diffs.txt)
+* [significant_decr.txt](https://github.com/seqan/seqan3/files/8919077/significant_decr.txt)
+* [significant_incr.txt](https://github.com/seqan/seqan3/files/8919081/significant_incr.txt)
+
