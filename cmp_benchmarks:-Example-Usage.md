@@ -27,3 +27,7 @@ cd Repos/cmp_benchmarks
 * [significant_incr.txt](https://github.com/seqan/seqan3/files/8920284/significant_incr.txt) - [significant_incr.csv](https://github.com/seqan/seqan3/files/8920282/significant_incr.csv)
 
 
+## More details on usage:
+- https://github.com/wvandertoorn/cmp_benchmarks
+
+
