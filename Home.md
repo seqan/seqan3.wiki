@@ -14,6 +14,7 @@ Are you new to the SeqAn team? Take a look at the following pages to catch up on
  * [Git Guideline 🔗](http://docs.seqan.de/seqan/3-master-user/about_contributing.html)
  * [[Github Review Process]]
  * [[Important life hacks and useful tools|Useful Tools]]
+ * [[Tools using SeqAn]]
 
 # General Reading
 
@@ -30,7 +31,6 @@ Are you new to the SeqAn team? Take a look at the following pages to catch up on
  * [[SeqAn3 design decisions]]
  * [[Agile Project Execution]] -- Be an agile samurai ⚔️! 
  * [Good Code Reviews 🔗](https://arne-mertz.de/2017/12/code-reviews-why/) -- worth reading
-
 
 # Other links
  * [Weekly Todos 🔗](https://trello.com/b/r9hqtYLq/weekly-todos) -- Our Trello Board :question:
