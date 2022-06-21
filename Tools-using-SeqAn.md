@@ -1,0 +1,14 @@
+
+# Tools based on:
+## Seqan3
+- [Raptor](https://github.com/seqan/raptor) - A fast and space-efficient pre-filter for querying very large collections of nucleotide sequences
+- [iGenVar](https://github.com/seqan/iGenVar) - 
+- [Chopper](https://github.com/seqan/chopper) - partition your sequences
+- [Lambda3](https://github.com/seqan/lambda/tree/lambda3) - the Local Aligner for Massive Biological DatA
+- [Needle](https://github.com/seqan/needle) - A fast and space-efficient pre-filter for estimating the quantification of very large collections of nucleotide sequences
+- [Mars](https://github.com/seqan/mars) - Motif-based aligned RNA searcher
+- [Minions](https://github.com/seqan/minions) - Comparison between different methods to simplify sequence data
+
+## Seqan2
+- [Lambda](https://github.com/seqan/lambda) - the Local Aligner for Massive Biological DatA
+- [Lara](https://github.com/seqan/lara) - LaRA 2: Lagrangian Relaxed structural Alignment 
