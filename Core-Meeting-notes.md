@@ -15,6 +15,19 @@ Pro:
 
 *Resolution: we decided not to use HTS-Lib as a base for IO (single formats (e.g. CRAM) might be worth to use HTS-Lib, may as an extra Repo?)*
 
+*Discussing: File-Formats
+- Fasta: highest importance
+- Fastq: highest importance
+- EMBL: neutral
+- GenBank: neutral
+- Indexed Fasta: a little important
+- Sam/Bam: highest importance
+- Cram: (please, no!!!)
+- Indexed SAM: a litlte important
+- Vcf/Bcf: high importance
+- BED: neutral
+- GFF/GTF: neutral
+
 ### 2022-05-30 (@SGSSGene)
 * Change clang format currently depends on PRs being on the current master to get the correct `changed files` names (to only run on changed files). This will be changed by rebasing a separate branch on current master automatically and take the `changed files` diff from there before running clang format. Dependency resolved.
 * sharg parser: To avoid 3 config classes we will only have one config class that needs to explicitly stated in the `parser.add_[...]` call. E.g. `add_option(v, sharg::config{.short_id = 'a'})`. See considerations here: https://github.com/seqan/sharg-parser/issues/76#issuecomment-1140978457
