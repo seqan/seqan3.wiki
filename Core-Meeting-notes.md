@@ -32,6 +32,7 @@ Pro:
 - We need more intel, creating benchmarks
 - checking against seqan2
 - checking against hannes
+- will take a look closly at records (why is seqan3 so much slower than seqan2? maybe chunks?)
 
 ### 2022-05-30 (@SGSSGene)
 * Change clang format currently depends on PRs being on the current master to get the correct `changed files` names (to only run on changed files). This will be changed by rebasing a separate branch on current master automatically and take the `changed files` diff from there before running clang format. Dependency resolved.
