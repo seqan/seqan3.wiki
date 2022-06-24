@@ -36,6 +36,13 @@ Pro:
 - Timeplan: until the end of this month
 - Write a baseline benchmark, how fast could we load fasta/fastq (only id/seq) if we use no seqan3 and skip all conversion steps.
 
+*4. Discussing*: sharg-parser in seqan3
+- What to do with sharg-parser and namespace?
+- Having sharg wrapped in seqan3 leads to a lot of maintanance and confusing app code and documentation
+- For app developers has everything when cloning seqan3
+
+*Resolution: Keep sharg in its own namespace, will include as submodule in seqan3*
+
 ### 2022-05-30 (@SGSSGene)
 * Change clang format currently depends on PRs being on the current master to get the correct `changed files` names (to only run on changed files). This will be changed by rebasing a separate branch on current master automatically and take the `changed files` diff from there before running clang format. Dependency resolved.
 * sharg parser: To avoid 3 config classes we will only have one config class that needs to explicitly stated in the `parser.add_[...]` call. E.g. `add_option(v, sharg::config{.short_id = 'a'})`. See considerations here: https://github.com/seqan/sharg-parser/issues/76#issuecomment-1140978457
