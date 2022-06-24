@@ -1,3 +1,20 @@
+### 2022-06-24 (@SGSSGene)
+*Discussing: I/O - Using HTS-Lib*
+
+Contra:
+- Profiling wird schwieriger
+- 1 Monat einarbeitung
+- Hannes wirkt dem abgelehnt gegenüber
+- selber bauen - linken
+- HTS schwerer zu erweitern
+
+Pro:
+- Wir müssen nicht "selber" schreiben
+- Performance vielleicht besser als selbst geschrieben
+
+
+*Resolution: we decided not to use HTS-Lib as a base for IO (single formats (e.g. CRAM) might be worth to use HTS-Lib, may as an extra Repo?)*
+
 ### 2022-05-30 (@SGSSGene)
 * Change clang format currently depends on PRs being on the current master to get the correct `changed files` names (to only run on changed files). This will be changed by rebasing a separate branch on current master automatically and take the `changed files` diff from there before running clang format. Dependency resolved.
 * sharg parser: To avoid 3 config classes we will only have one config class that needs to explicitly stated in the `parser.add_[...]` call. E.g. `add_option(v, sharg::config{.short_id = 'a'})`. See considerations here: https://github.com/seqan/sharg-parser/issues/76#issuecomment-1140978457
