@@ -1,5 +1,5 @@
 ### 2022-06-24 (@SGSSGene)
-*Discussing: I/O - Using HTS-Lib*
+*1. Discussing*: _I/O - Using HTS-Lib_
 
 Contra:
 - Profiling wird schwieriger
@@ -15,7 +15,7 @@ Pro:
 
 *Resolution: we decided not to use HTS-Lib as a base for IO (single formats (e.g. CRAM) might be worth to use HTS-Lib, may as an extra Repo?)*
 
-*Discussing: File-Formats
+*2. Discussing*: _File-Formats_
 - Fasta: highest importance
 - Fastq: highest importance
 - EMBL: neutral
@@ -27,6 +27,11 @@ Pro:
 - Vcf/Bcf: high importance
 - BED: neutral
 - GFF/GTF: neutral
+
+*3. Discussing*: Hannes I/O design
+- We need more intel, creating benchmarks
+- checking against seqan2
+- checking against hannes
 
 ### 2022-05-30 (@SGSSGene)
 * Change clang format currently depends on PRs being on the current master to get the correct `changed files` names (to only run on changed files). This will be changed by rebasing a separate branch on current master automatically and take the `changed files` diff from there before running clang format. Dependency resolved.
