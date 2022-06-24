@@ -43,6 +43,8 @@ Pro:
 
 *Resolution: Keep sharg in its own namespace, will include as submodule in seqan3*
 
+*5. Topic*: CI adjustments
+- enrico is giving some hints on improving the script (cmakeversion, threads, compiler, --use-bottle)
 
 
 ### 2022-05-30 (@SGSSGene)
