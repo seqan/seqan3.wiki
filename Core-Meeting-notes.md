@@ -1,3 +1,7 @@
+### 2022-07-01 (@SGSSGene, participants: @eseiler, @SGSSGene)
+- Looking at the io-playground stuff
+- making a few optimizations for writting records
+
 ### 2022-06-24 (@SGSSGene)
 *1. Topic*: _I/O - Using HTS-Lib_
 
