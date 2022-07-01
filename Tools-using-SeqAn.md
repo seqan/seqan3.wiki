@@ -8,6 +8,7 @@
 - [Needle](https://github.com/seqan/needle) - A fast and space-efficient pre-filter for estimating the quantification of very large collections of nucleotide sequences
 - [Mars](https://github.com/seqan/mars) - Motif-based aligned RNA searcher
 - [Minions](https://github.com/seqan/minions) - Comparison between different methods to simplify sequence data
+- [RLM](https://github.com/sarahet/RLM) - Read level DNA methylation analysis of bisulfite converted sequencing data
 
 ## Seqan2
 - [Lambda](https://github.com/seqan/lambda) - the Local Aligner for Massive Biological DatA
