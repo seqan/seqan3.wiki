@@ -11,8 +11,8 @@
 - [RLM](https://github.com/sarahet/RLM) - Read level DNA methylation analysis of bisulfite converted sequencing data
 
 ## Seqan2
-- [Lambda](https://github.com/seqan/lambda) - the Local Aligner for Massive Biological DatA
+- [Lambda](https://github.com/seqan/lambda) - The Local Aligner for Massive Biological DatA
 - [Lara](https://github.com/seqan/lara) - LaRA 2: Lagrangian Relaxed structural Alignment
-- [Vaquita](https://github.com/seqan/vaquita) -  identifies structural variations using split-reads, discordant read-pairs, soft-clipped reads, and read-depth information
+- [Vaquita](https://github.com/seqan/vaquita) -  Identifies structural variations using split-reads, discordant read-pairs, soft-clipped reads, and read-depth information
 - [SLIMM](https://github.com/seqan/slimm) - Species Level Identification of Microbes from Metagenomes
 - [Anise & Basil](https://github.com/seqan/anise_basil) - Methods for the detection and assembly of novel sequence in high-throughput sequencing data 
