@@ -3,7 +3,7 @@
 ## Seqan3
 - [Raptor](https://github.com/seqan/raptor) - A fast and space-efficient pre-filter for querying very large collections of nucleotide sequences
 - [iGenVar](https://github.com/seqan/iGenVar) - A caller for all types of genetic variation: SNPs, indels and larger structural variations (insertions, deletions, inversions, translocations, CNVs, nested SVs). It uses both Illumina short reads and PacBio long reads for this purpose.
-- [Chopper](https://github.com/seqan/chopper) - partition your sequences
+- [Chopper](https://github.com/seqan/chopper) - A tool for partitioning a set of sequences into similar batches. 
 - [Lambda3](https://github.com/seqan/lambda/tree/lambda3) - the Local Aligner for Massive Biological DatA
 - [Needle](https://github.com/seqan/needle) - A fast and space-efficient pre-filter for estimating the quantification of very large collections of nucleotide sequences
 - [Mars](https://github.com/seqan/mars) - Motif-based aligned RNA searcher
