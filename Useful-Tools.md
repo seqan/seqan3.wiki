@@ -58,4 +58,11 @@ Run following steps to install gcc
   $ echo 'eval "$(/home/mi/$(whoami)/.linuxbrew/bin/brew shellenv)"' >> /home/mi/$(whoami)/.zprofile
   $ eval "$(/home/mi/$(whoami)/.linuxbrew/bin/brew shellenv)"
   $ brew install gcc
+  $ export CC=gcc-11
+  $ export CXX=g++-11
+  $ git clone https://github.com/seqan/raptor.git --recursive
+  $ mkdir raptor/build
+  $ cd raptor/build
+  $ cmake ..
+  $ make -j8
 ```
