@@ -35,3 +35,13 @@ You can also use a commit message template that looks like this:
 [INTERNAL] [I/O] [WIP] work in progress 
 ([NOP] not otherwise provided)
 ```
+
+# Using specific compiler on fu-servers:
+Example for raptor and gcc-11. The same should work for most other SeqAn3 tools and gcc versions:
+
+  git clone https://github.com/seqan/raptor.git --recursive
+  mkdir raptor/build
+  cd raptor/build
+  export CC=/group/ag_abi/software/bin/gcc-11
+  export CXX=/group/ag_abi/software/bin/g++-11
+  cmake ..
