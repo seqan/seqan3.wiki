@@ -47,3 +47,16 @@ Example for raptor and gcc-11. The same should work for most other SeqAn3 tools 
   cmake ..
   make -j8
 ```
+
+
+# Using Brew
+Run following steps to install gcc
+```
+  $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+     # -> Press Ctrl-D for local installation
+
+     # -> Hit Enter to continoue
+  $ echo 'eval "$(/home/mi/$(whoami)/.linuxbrew/bin/brew shellenv)"' >> /home/mi/$(whoami)/.zprofile
+  $ eval "$(/home/mi/$(whoami)/.linuxbrew/bin/brew shellenv)"
+  $ brew install gcc
+```
