@@ -54,7 +54,6 @@ Run following steps to install gcc
 ```
   $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
      # -> Press Ctrl-D for local installation
-
      # -> Hit Enter to continoue
   $ echo 'eval "$(/home/mi/$(whoami)/.linuxbrew/bin/brew shellenv)"' >> /home/mi/$(whoami)/.zprofile
   $ eval "$(/home/mi/$(whoami)/.linuxbrew/bin/brew shellenv)"
