@@ -50,7 +50,7 @@ Example for raptor and gcc-11. The same should work for most other SeqAn3 tools 
 
 
 # Using Brew
-Run following steps to install gcc
+Run following steps to install gcc and homebrew
 ```
   $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
      # -> Press Ctrl-D for local installation
@@ -58,6 +58,9 @@ Run following steps to install gcc
   $ echo 'eval "$(/home/mi/$(whoami)/.linuxbrew/bin/brew shellenv)"' >> /home/mi/$(whoami)/.zprofile
   $ eval "$(/home/mi/$(whoami)/.linuxbrew/bin/brew shellenv)"
   $ brew install gcc
+```
+Compiling a tool like raptor
+```
   $ export CC=gcc-11
   $ export CXX=g++-11
   $ git clone https://github.com/seqan/raptor.git --recursive
