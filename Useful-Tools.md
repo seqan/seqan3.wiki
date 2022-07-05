@@ -69,3 +69,16 @@ Compiling a tool like raptor
   $ cmake ..
   $ make -j8
 ```
+
+# Using WSL with ubuntu 20.04
+```
+sudo apt update
+sudo apt install git cmake gcc-10  g++-10 zlib1g-dev libbz2-dev gdb
+git clone https://github.com/seqan/raptor.git --recursive
+mkdir raptor/build
+cd raptor/build
+export CC=gcc-10
+export CXX=g++-10
+cmake ..    # or cmake .. -DCMAKE_BUILD_TYPE=Debug # or cmake .. -DCMAKE_BUILD_TYPE=Release
+make -j4 raptor
+```
