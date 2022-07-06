@@ -1,10 +1,16 @@
 ### 2022-07-06 (@eseiler, participants: @smehringer, @eseiler, @SGSSGene)
+- How to integrate BCF? Not supported by SeqAn2, implemented in b.i.o.
+- Use SeqAn2 (into contrib)
+- Get API right
+- Port to SeqAn3 afterwards
 
+- Make a list of SeqAn3/SeqAn2/b.i.o. API (options, etc.) for alignment, sequence, and variant files
+- Decide what we want and check if feasible
 
 
 ### 2022-07-01 (@SGSSGene, participants: @eseiler, @SGSSGene)
 - Looking at the io-playground stuff
-- making a few optimizations for writting records
+- making a few optimizations for writing records
 
 ### 2022-06-24 (@SGSSGene)
 *1. Topic*: _I/O - Using HTS-Lib_
