@@ -82,3 +82,4 @@ export CXX=g++-10
 cmake ..    # or cmake .. -DCMAKE_BUILD_TYPE=Debug # or cmake .. -DCMAKE_BUILD_TYPE=Release
 make -j4 raptor
 ```
+Additional info on how to use WSL with clion: https://www.jetbrains.com/help/clion/how-to-use-wsl-development-environment-in-product.html
