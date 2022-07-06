@@ -8,6 +8,9 @@
 - Make a list of SeqAn3/SeqAn2/b.i.o. API (what, not how) for alignment, sequence, and variant files
 - Decide what we want and check if feasible
 - @eseiler check includes
+- @smehringer alignment file API
+- @SGSSGene variant file API
+- whoever: sequence file API
 
 
 ### 2022-07-01 (@SGSSGene, participants: @eseiler, @SGSSGene)
