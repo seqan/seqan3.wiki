@@ -3,8 +3,9 @@
 - Use SeqAn2 (into contrib)
 - Get API right
 - Port to SeqAn3 afterwards
+<br>
 
-- Make a list of SeqAn3/SeqAn2/b.i.o. API (options, etc.) for alignment, sequence, and variant files
+- Make a list of SeqAn3/SeqAn2/b.i.o. API (what, not how) for alignment, sequence, and variant files
 - Decide what we want and check if feasible
 
 
