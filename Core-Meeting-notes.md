@@ -1,3 +1,7 @@
+### 2022-07-06 (@eseiler, participants: @smehringer, @eseiler, @SGSSGene)
+
+
+
 ### 2022-07-01 (@SGSSGene, participants: @eseiler, @SGSSGene)
 - Looking at the io-playground stuff
 - making a few optimizations for writting records
