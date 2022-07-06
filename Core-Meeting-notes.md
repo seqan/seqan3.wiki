@@ -5,7 +5,7 @@
 - Port to SeqAn3 afterwards
 <br>
 
-- Make a list of SeqAn3/SeqAn2/b.i.o. API (what, not how) for alignment, sequence, and variant files
+- [Make a list of SeqAn3/SeqAn2/b.i.o. API (what, not how) for alignment, sequence, and variant files](https://github.com/seqan/io-playground/tree/main/api)
 - Decide what we want and check if feasible
 - @eseiler check includes
 - @smehringer alignment file API
