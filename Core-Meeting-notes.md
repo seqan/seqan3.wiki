@@ -1,6 +1,6 @@
 ### 2022-07-11 (@SGSSGene, participants: @smehringer, @eseiler)
 Topic: I/O
-- 1. use complete seqan2 for io, 2. make everything work, 3. reduce seqan2
+- first, use complete seqan2 for io, 2. make everything work, 3. reduce seqan2
 - copy seqan2/include to contrib folder, putting seqan2 into new namespace.
 - Taking a look at io-playground/api/alignment.md
   - tunnel custom formats through seqan3 reader/writer (not important)
