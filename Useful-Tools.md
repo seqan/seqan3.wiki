@@ -54,9 +54,9 @@ Run following steps to install gcc and homebrew
 ```
   $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
      # -> Press Ctrl-D for local installation
-     # -> Hit Enter to continoue
-  $ echo 'eval "$(/home/mi/$(whoami)/.linuxbrew/bin/brew shellenv)"' >> /home/mi/$(whoami)/.zprofile
-  $ eval "$(/home/mi/$(whoami)/.linuxbrew/bin/brew shellenv)"
+     # -> Hit Enter to continue
+  $ echo 'eval "$(${HOME}/.linuxbrew/bin/brew shellenv)"' >> ${HOME}/.zprofile
+  $ eval "$(${HOME}/.linuxbrew/bin/brew shellenv)"
   $ brew install gcc
 ```
 Compiling a tool like raptor
