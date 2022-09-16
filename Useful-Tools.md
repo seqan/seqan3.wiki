@@ -1,9 +1,9 @@
  * [[SSH]] -- connecting with ssh to the fu-berlin servers
  * [[tmux]] -- Run Programs on the server without constant connection
+ * [[gdb]] -- gdb to debug your code (sometimes faster than printf)
  * [fzf 🔗](https://github.com/junegunn/fzf) -- quick file/folder selection, improve ctrl-r in shell and much more
  * [miniconda 🔗](https://docs.conda.io/en/latest/miniconda.html) -- install software in user space
  * [ncdu 🔗](https://dev.yorhel.nl/ncdu/man2) -- interactive disk usage; e.g. `ncdu -xr ~`
- * [[gdb]] -- gdb to debug your code (sometimes faster than printf)
  * [valgrind 🔗](https://valgrind.org/) -- tool to detect memory leaks and invalid reads before writes
  * [callgrind 🔗](https://valgrind.org/docs/manual/cl-manual.html)/[kcachegrind 🔗](http://kcachegrind.sourceforge.net/html/Home.html) -- runtime profiling and visualization
  * [massif 🔗](https://valgrind.org/docs/manual/ms-manual.html)/[massif-visualizer 🔗](https://apps.kde.org/de/massif-visualizer/) -- heap memory profiling and visualization
