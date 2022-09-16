@@ -1,5 +1,5 @@
  * [[SSH]] -- connecting with ssh to the fu-berlin servers
- * [tmux 🔗](https://github.com/tmux/tmux/wiki) -- same as screen but newer and cooler
+ * [[tmux]] -- Run Programs on the server without constant connection
  * [fzf 🔗](https://github.com/junegunn/fzf) -- quick file/folder selection, improve ctrl-r in shell and much more
  * [miniconda 🔗](https://docs.conda.io/en/latest/miniconda.html) -- install software in user space
  * [ncdu 🔗](https://dev.yorhel.nl/ncdu/man2) -- interactive disk usage; e.g. `ncdu -xr ~`
