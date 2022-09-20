@@ -15,7 +15,7 @@ Are you new to the SeqAn team? Take a look at the following pages to catch up on
  * [[Github Review Process]]
  * [[Important life hacks and useful tools|Useful Tools]]
  * [[Tools using SeqAn]]
- * [[Exporting to Galaxy]]
+ * [Adding a Tool to galaxy & conda 🔗](https://github.com/SGSSGene/raptor-galaxy)
 
 # General Reading
 
