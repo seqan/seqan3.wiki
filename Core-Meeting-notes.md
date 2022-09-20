@@ -1,3 +1,15 @@
+### 2022-09-20 (@smehringer, participants: @SGSSGene, @eseiler)
+Topic: I/O
+Let's fix the API. We have decided that:
+* we want a record class per file that has members (no tuples anymore, no selected fields)
+* we want that only specific types are modifyable, namely
+  * sequence_files: seq alphabet, qual alphabet
+  * sam/bam: seq alphabet, qual alphabet, sam_tag dictionary, cigar
+* we want everything that is configurable to be configured via designated initialisers of the file class itself
+* we will have a shallow record and deep record for each file
+* the shallow record will be light weight will views where possible
+* the deep record will have containers and be constructable form the shallow record
+
 ### 2022-07-11 (@SGSSGene, participants: @smehringer, @eseiler)
 Topic: I/O
 - first, use complete seqan2 for io, 2. make everything work, 3. reduce seqan2
