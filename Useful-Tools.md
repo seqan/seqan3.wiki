@@ -14,7 +14,8 @@
 - Access problems: `chmod a+rwX FILE` (all users -> read(r), write(w) & search of directories (X))
 - How much space do I use? `du -sh * | sort -rh`; or use `ncdu`
 - How much memory is my program using? `/usr/bin/time -v <your program>` and check the "Maximum resident set size"
-- Which files are being sourced? `/bin/bash -lixc exit 2>&1 | sed -n 's/^+* \(source\|\.\) //p'`
+- Which files are being sourced? `/bin/bash -lixc exit 2>&1 | sed -n 's/^+* \(source\|\.\) //p'` or for the extremists `echo exit | strace bash -li |& grep '^open'
+`
 
 Useful page to interpret bash commands:
 https://explainshell.com/explain?cmd=du+-sm+*+%7C+sort+-rh
