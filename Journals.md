@@ -1,1 +1,1 @@
-- https://joss.theoj.org/
+- https://joss.theoj.org/ - The Journal of Open Source Software
