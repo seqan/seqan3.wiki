@@ -41,4 +41,4 @@ Are you new to the SeqAn team? Take a look at the following pages to catch up on
  * Ideas on [[Git Repository Structure]] :question:
  * ~[[Continuous Integration]]~ -> sollte enrico neu schreiben
  * [[Archive 2021-10]]: Old Wiki
- * [Journals 🔗] -- Some Journals
+ * [[Journals]] -- Some Journals
