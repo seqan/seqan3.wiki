@@ -9,6 +9,7 @@
 - [Mars](https://github.com/seqan/mars) - Motif-based aligned RNA searcher
 - [Minions](https://github.com/seqan/minions) - Comparison between different methods to simplify sequence data
 - [RLM](https://github.com/sarahet/RLM) - Read level DNA methylation analysis of bisulfite converted sequencing data
+- [SeqAn3 Tools](https://github.com/SGSSGene/seqan3_tools) - Some helper tools/Demonstration of the library
 
 ## Seqan2
 - [Lambda](https://github.com/seqan/lambda) - The Local Aligner for Massive Biological DatA
