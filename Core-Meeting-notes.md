@@ -1,3 +1,11 @@
+### 2022-09-29 (@smehringer, participants: @SGSSGene, @eseiler)
+* we want that the sharg parser can handle input_validator `-` and `/dev/stdin`
+* we want that the sharg parser can handle output_validator `-` and `/dev/stdout`
+* we need to make the seqan3 IO files comptaible with the above
+* we will drop the restriction that input_validator must be a `is_regular_file` to also allow FIFO, sockets etc.
+* the expections and validator will be grouped in the documentation to avoid many classes on top level
+
+
 ### 2022-09-20 (@smehringer, participants: @SGSSGene, @eseiler)
 Topic: I/O
 Let's fix the API. We have decided that:
