@@ -1,3 +1,6 @@
+### 2022-09-29 (@SGSSGene, participants: @smehringer, @eseiler)
+* We discussed open seqan3 and sharg PRs, we closed the ones that are stale, these can be reopened if required. We also closed some that are superseeded by new PRs.
+
 ### 2022-09-29 (@smehringer, participants: @SGSSGene, @eseiler)
 * we want that the sharg parser can handle input_validator `-` and `/dev/stdin`
 * we want that the sharg parser can handle output_validator `-` and `/dev/stdout`
