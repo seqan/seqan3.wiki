@@ -1,3 +1,9 @@
+### 2022-010-24 (@SGSSGene, participants: @smehringer, @eseiler)
+* We discussed sharg-parser issues (--version, synopsis, filetype output)
+* @SGSSGene tests single header include (can we do a single header?)
+* discussed IO API stdin cashing with version checking
+* API sam_file, will keep c'tor as is, since other functionality than the alignment requires this
+
 ### 2022-09-29 (@SGSSGene, participants: @smehringer, @eseiler)
 * We discussed open seqan3 and sharg PRs, we closed the ones that are stale, these can be reopened if required. We also closed some that are superseeded by new PRs.
 
