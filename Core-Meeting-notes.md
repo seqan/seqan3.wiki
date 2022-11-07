@@ -1,4 +1,10 @@
-### 2022-010-24 (@SGSSGene, participants: @smehringer, @eseiler)
+### 2022-11-07 (@SGSSGene, participants: @smehringer, @eseiler)
+* Idea: We should reduce the number to reviewers to 1 core review
+  → knowledge transfer is not as large as we wished
+  → alternative we should engage in more pair programming and pair reviewing.
+
+
+### 2022-10-24 (@SGSSGene, participants: @smehringer, @eseiler)
 * We discussed sharg-parser issues (--version, synopsis, filetype output)
 * @SGSSGene tests single header include (can we do a single header?)
 * discussed IO API stdin cashing with version checking
