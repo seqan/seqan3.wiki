@@ -1,7 +1,8 @@
 ### 2022-11-07 (@SGSSGene, participants: @smehringer, @eseiler)
-* Idea: We should reduce the number to reviewers to 1 core review
-  → knowledge transfer is not as large as we wished
-  → alternative we should engage in more pair programming and pair reviewing.
+* Idea: We should reduce the number to reviewers to 1 single reviewer
+  + knowledge transfer is not as large as we wished
+  + alternative we should engage in more in pair programming and pair reviewing.
+  + find better tasks to engage more people
 
 
 ### 2022-10-24 (@SGSSGene, participants: @smehringer, @eseiler)
