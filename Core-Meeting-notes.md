@@ -1,7 +1,10 @@
+### 2022-11-08 Announcement text
+To the SeqAn Team, we had a core meeting about the review process that tend to take a lot of time (as we have all noticed on several occasions) and right now is again stalling us a little because our team is small. We have an idea how we could improve that we'd like to discuss with all of you next Monday. Namely, we might want to drop the first review and instead do a single review as pair-reviewing with a Core member (on a voluntary basis). We will present some pros and cons and can add entirely different ideas as they pop up. We'd ask you to think about what works and doesn't work for you in the current process, and how your ideal approach would look like.
+
 ### 2022-11-07 (@SGSSGene, participants: @smehringer, @eseiler)
-* Idea: We should reduce the number to reviewers to 1 single reviewer
+* Idea: We should reduce the number of reviewers to 1 single reviewer
   + knowledge transfer is not as large as we wished
-  + alternative we should engage in more in pair programming and pair reviewing.
+  + alternatively, we should engage in more in pair programming and pair reviewing.
   + find better tasks to engage more people
 
 
@@ -9,17 +12,17 @@
 * We discussed sharg-parser issues (--version, synopsis, filetype output)
 * @SGSSGene tests single header include (can we do a single header?)
 * discussed IO API stdin cashing with version checking
-* API sam_file, will keep c'tor as is, since other functionality than the alignment requires this
+* API sam_file, will keep ctor as is, since other functionality than the alignment requires this
 
 ### 2022-09-29 (@SGSSGene, participants: @smehringer, @eseiler)
-* We discussed open seqan3 and sharg PRs, we closed the ones that are stale, these can be reopened if required. We also closed some that are superseeded by new PRs.
+* We discussed open seqan3 and sharg PRs, we closed the ones that are stale, these can be reopened if required. We also closed some that are superseded by new PRs.
 
 ### 2022-09-29 (@smehringer, participants: @SGSSGene, @eseiler)
 * we want that the sharg parser can handle input_validator `-` and `/dev/stdin`
 * we want that the sharg parser can handle output_validator `-` and `/dev/stdout`
-* we need to make the seqan3 IO files comptaible with the above
+* we need to make the seqan3 IO files compatible with the above
 * we will drop the restriction that input_validator must be a `is_regular_file` to also allow FIFO, sockets etc.
-* the expections and validator will be grouped in the documentation to avoid many classes on top level
+* the expectations and validator will be grouped in the documentation to avoid many classes on top level
 
 
 ### 2022-09-20 (@smehringer, participants: @SGSSGene, @eseiler)
