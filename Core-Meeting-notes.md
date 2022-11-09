@@ -1,3 +1,7 @@
+2022-11-09 (@SGSSGene, participants: @smehringer, @eseiler)
+ - Discussed changes to PRs
+ - accepted the Announcement text suggested below.
+
 ### 2022-11-08 Announcement text
 
 To the SeqAn Team, 
