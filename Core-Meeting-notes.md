@@ -1,4 +1,4 @@
-2022-11-09 (@SGSSGene, participants: @smehringer, @eseiler)
+### 2022-11-09 (@SGSSGene, participants: @smehringer, @eseiler)
  - Discussed changes to PRs
  - accepted the Announcement text suggested below.
 
