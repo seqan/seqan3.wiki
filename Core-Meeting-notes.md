@@ -1,5 +1,7 @@
-### 2022-11-14 (XXX participants: @smehringer, @eseiler, @SGSSGene, @rrahn)
-
+### 2022-11-14 (@eseiler, participants: @smehringer, @SGSSGene, @rrahn)
+ - Discussed https://github.com/seqan/seqan3/pull/3102. Enrico will do more digging regarding what the Standard actually wants.
+ - Enrico will create a PR to enable advanced doxygen search on vercel. Will be ported to docs.seqan.de once IT changes settings.
+ - Discussed https://github.com/orgs/seqan/projects/13/views/1 Will sharg be included in seqan3?
 
 ### 2022-11-09 (@SGSSGene, participants: @smehringer, @eseiler)
  - Discussed changes to PRs
