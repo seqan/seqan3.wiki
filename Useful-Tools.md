@@ -6,6 +6,7 @@
  * [ncdu 🔗](https://dev.yorhel.nl/ncdu/man2) -- interactive disk usage; e.g. `ncdu -xr ~`
  * [valgrind 🔗](https://valgrind.org/) -- tool to detect memory leaks and invalid reads before writes
  * [callgrind 🔗](https://valgrind.org/docs/manual/cl-manual.html)/[kcachegrind 🔗](http://kcachegrind.sourceforge.net/html/Home.html) -- runtime profiling and visualization
+  * [perf 🔗](https://perf.wiki.kernel.org/index.php/Tutorial)/[hotspot 🔗](https://github.com/KDAB/hotspot) -- runtime profiling and visualization
  * [massif 🔗](https://valgrind.org/docs/manual/ms-manual.html)/[massif-visualizer 🔗](https://apps.kde.org/de/massif-visualizer/) -- heap memory profiling and visualization
  * GraphViz
  * [cmp benchmarks](https://github.com/wvandertoorn/cmp_benchmarks) -- The cmp_benchmarks.sh provides a wrapper around google/benchmark/tools/compare.py. It can be used to compare benchmarks between versions and to filter out significant differences in runtime. -> [[cmp_benchmarks:-Example-Usage]]
