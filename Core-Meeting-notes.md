@@ -1,6 +1,7 @@
-### 2022-11-14 (@smehringer, participants: @eseiler, @SGSSGene)
+### 2022-12-05 (@smehringer, participants: @eseiler, @SGSSGene)
  - Will sharg be included in seqan3? Conclusion: We chose 3. : `sharg` will not be part of seqan3 but seqan3 will refernece it in the documentation.
-
+ - We will disable `alphabetical sorting` for the brief description of members in doxygen. (https://github.com/seqan/sharg-parser/issues/166)
+ - 
 
 ### 2022-11-14 (@eseiler, participants: @smehringer, @SGSSGene, @rrahn)
  - Discussed https://github.com/seqan/seqan3/pull/3102. Enrico will do more digging regarding what the Standard actually wants.
