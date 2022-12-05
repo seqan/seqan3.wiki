@@ -1,6 +1,7 @@
 ### 2022-12-05 (@smehringer, participants: @eseiler, @SGSSGene)
- - Will Sharg be included in SeqAn3? Conclusion: We chose 3. Sharg will not be part of seqan3, but SeqAn3 will reference it in the documentation.
+ - Will Sharg be included in SeqAn3 (https://github.com/orgs/seqan/projects/13/views/1)? Conclusion: We chose 3. Sharg will not be part of seqan3, but SeqAn3 will reference it in the documentation.
  - We will disable `alphabetical sorting` for the brief description of members in doxygen. (https://github.com/seqan/sharg-parser/issues/166)
+ - The now unusable member functions `seqan3::sam_record::alignment` and `seqan3::sam_record::offset` will get a static_assert instead of the deprecation because they are technically not deprecatable because they don't work anymore. 
 
 ### 2022-11-14 (@eseiler, participants: @smehringer, @SGSSGene, @rrahn)
  - Discussed https://github.com/seqan/seqan3/pull/3102. Enrico will do more digging regarding what the Standard actually wants.
