@@ -25,9 +25,9 @@ The `~/.ssh/id_rsa.pub` is your public key. You can and have to give it to all s
 This can also be used for github.
 
 ## Installing SSH-Key
-To install your public ssh keys on __redwood__ and __login__ simply run:
+To install your public ssh keys on __compute12__ and __login__ simply run:
 ```
-$ ssh-copy-id redwood
+$ ssh-copy-id login
 ```
 You should be prompted if you trust the servers fingerprint. Afterwards
 you also get prompted with your user password
@@ -35,17 +35,17 @@ you also get prompted with your user password
 ## SSH into a server
 Now you can access the redwood server by running
 ```
-$ ssh redwood
+$ ssh compute12
 ```
 
 If you want to copy a file to the server, you can run
 ```
-$ scp somelocalfile redwood:
+$ scp somelocalfile compute12:
 ```
 
 Or if you want to copy a file from the server to your local machine run
 ```
-$ scp redwood:remotefile .
+$ scp compute12:remotefile .
 ```
 
 You can also add the "-r" option if you are copying directories.
