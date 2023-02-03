@@ -3,14 +3,14 @@
 ## SSH Config File
 At the FU-Berlin it is not possible to reach the [ComputeServers](http://www.mi.fu-berlin.de/w/IT/ComputeServer) directly.
 Instead, you have to log in to one of the log in servers and from there you have to jump to the server you are interested in.
-This can be simplified by setting up a `~/.ssh/config` file. In this case, it is a setup for the __redwood__ server:
+This can be simplified by setting up a `~/.ssh/config` file. In this case, it is a setup for the __compute12__ server:
 ```
-Host redwood
+Host compute12
     User yourUserNameAtFUBerlin
-    HostName redwood.imp.fu-berlin.de
-    ProxyJump yourUserNameAtFUBerlin@login.imp.fu-berlin.de
+    HostName compute.imp.fu-berlin.de
+    ProxyJump yourUserNameAtFUBerlin@andorra.imp.fu-berlin.de
 ```
-This file says that the name "redwood" is now pointing to "redwood.imp.fu-berlin.de" and to reach this server it has to jump over "login.imp.fu-berlin.de". Also use a certain User name when logging into the server.
+This file says that the name "compute12" is now pointing to "compute12.imp.fu-berlin.de" and to reach this server it has to jump over "andorra.imp.fu-berlin.de". Also use a certain Username when logging into the server.
 You can add as many of these "Host" entries to the file as you like.
 
 ## Creating a key pair
