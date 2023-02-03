@@ -7,7 +7,7 @@ This can be simplified by setting up a `~/.ssh/config` file. In this case, it is
 ```
 Host compute12
     User yourUserNameAtFUBerlin
-    HostName compute.imp.fu-berlin.de
+    HostName compute12.imp.fu-berlin.de
     ProxyJump yourUserNameAtFUBerlin@andorra.imp.fu-berlin.de
 ```
 This file says that the name "compute12" is now pointing to "compute12.imp.fu-berlin.de" and to reach this server it has to jump over "andorra.imp.fu-berlin.de". Also use a certain Username when logging into the server.
