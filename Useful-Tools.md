@@ -86,3 +86,7 @@ cmake ..    # or cmake .. -DCMAKE_BUILD_TYPE=Debug # or cmake .. -DCMAKE_BUILD_T
 make -j4 raptor
 ```
 Additional info on how to use WSL with clion: https://www.jetbrains.com/help/clion/how-to-use-wsl-development-environment-in-product.html
+
+# Links for using VScode
+https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh
+https://code.visualstudio.com/docs/remote/ssh
