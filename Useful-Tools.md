@@ -40,15 +40,20 @@ You can also use a commit message template that looks like this:
 ```
 
 # Using specific compiler on fu-servers:
-Example for raptor and gcc-11. The same should work for most other SeqAn3 tools and gcc versions:
+Example for raptor and gcc-12. The same should work for most other SeqAn3 tools and gcc versions:
 ```
   git clone https://github.com/seqan/raptor.git --recursive
   mkdir raptor/build
   cd raptor/build
-  export CC=/group/ag_abi/software/bin/gcc-11
-  export CXX=/group/ag_abi/software/bin/g++-11
+  export CC=/group/ag_abi/software/bin/gcc-12.3
+  export CXX=/group/ag_abi/software/bin/g++-12.3
   cmake ..
   make -j8
+```
+
+For one university project we did the following:
+```
+cmake .. "-DCMAKE_CXX_FLAGS=-Wl,-rpath -Wl,/import/GCC/12.2.1/lib64" -DCMAKE_CXX_COMPILER=/import/GCC/12.2.1/bin/g++
 ```
 
 
