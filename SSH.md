@@ -3,7 +3,7 @@
 ## SSH Config File
 At the FU-Berlin it is not possible to reach the [ComputeServers](http://www.mi.fu-berlin.de/w/IT/ComputeServer) directly.
 Instead, you have to log in to one of the log in servers and from there you have to jump to the server you are interested in.
-This can be simplified by setting up a `~/.ssh/config` file. In this case, it is a setup for the __compute12__ server:
+This can be simplified by setting up a `~/.ssh/config` file. In this case e.g.: __compute01.fub__ will be redirected to __compute01.imp.fu-berlin.de__ server:
 ```
 Host andorra.imp.fu-berlin.de
     User yourUserName
